@@ -1,110 +1,3 @@
-2026-11-27 04:04:47,372 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-11-27 04:06:09,905 [INFO] content_generator —   📌 핵심 요약 박스 삽입
-2026-11-27 04:06:09,905 [WARNING] content_generator — 컨텐츠 너무 짧음(393자, 최소 2500자) — 재시도 2/3
-2026-11-27 04:06:12,905 [INFO] content_generator —   AI 제공자: CLAUDE (시도 3/3)
-2026-11-27 04:06:12,906 [WARNING] config — anthropic SDK가 'temperature' 인자를 받지 않아 제외하고 재시도합니다
-2026-11-27 04:06:13,481 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-11-27 04:07:40,015 [WARNING] content_generator — JSON 자동 복구 후 파싱 성공
-2026-11-27 04:07:40,015 [INFO] content_generator —   📌 핵심 요약 박스 삽입
-2026-11-27 04:07:40,498 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-11-27 04:07:58,220 [WARNING] content_generator — 팩트체크 fix가 지시문 형태 — 적용 건너뜀: '일부 매체 보도에 따르면 16부작 편성이라는 이야기도 있었는데, 정확한 화수는 공식 채널에'
-2026-11-27 04:07:58,221 [INFO] content_generator — 팩트체크: 이슈 5건 발견, 4건 자동 수정 적용
-2026-11-27 04:07:58,221 [INFO] content_generator — 이미지 계획 3건 사용: ['two female lawyers courtroom drama', 'law firm office documents desk', 'star rating review graphic']
-2026-11-27 04:07:58,537 [WARNING] image_fetcher — 🚫 부적합 이미지 차단: 'hammer / libra / dish / justice / law / jurisdicti' (검색어 'two female lawyers courtroom drama')
-2026-11-27 04:07:58,538 [INFO] image_fetcher — 이미지 수집 성공: 'two female lawyers courtroom drama' → 제목='girl / face / beautiful / black and whit' (관련성=0.20)
-2026-11-27 04:07:58,778 [INFO] image_fetcher — 이미지 수집 성공: 'law firm office documents desk' → 제목='a book / paper / document / poetry / sid' (관련성=0.20)
-2026-11-27 04:07:59,031 [INFO] image_fetcher — 이미지 수집 성공: 'star rating review graphic' → 제목='criticism / write a review / review / st' (관련성=0.50)
-2026-11-27 04:08:03,328 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-11-27 04:08:03,329 [INFO] image_fetcher — 이미지 관련성 검증: 2개 제거, 1개 유지
-2026-11-27 04:08:03,577 [INFO] image_mirror — 🖼️ 이미지 자체 호스팅 1장 (docs/images)
-2026-11-27 04:08:03,577 [INFO] content_generator — 이미지 1장 수집 완료 (최소 1 / 최대 3)
-2026-11-27 04:08:03,583 [INFO] content_generator — 시리즈 포스트 생성 완료: '[3편] 굿파트너2 결말 총평과 별점, 16부작 완주 체크포인트' (2703자, 이미지 1개)
-2026-11-27 04:08:03,988 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-11-27 04:08:25,408 [INFO] adsense_validator — AdSense 검증 ⚠️ [REVIEW] 점수: 79/100 — '[3편] 굿파트너2 결말 총평과 별점, 16부작 완주 체크포인트'
-2026-11-27 04:08:25,408 [INFO] adsense_validator —   ⚠️ 원본성 및 품질: 글자 수(2703자)는 충족하나 '새로운 파트너로 거론되는 배우' 등 불확실한 추측성 서술과 일부 출처 나열식 문장이 섞여 해석의 깊이가 고르지 않음
-2026-11-27 04:08:25,408 [INFO] adsense_validator —   ⚠️ 구조 및 가독성: H2 5개로 개수는 충분하나 본문이 단락 구분 없이 이어지는 긴 블록 형태로 가독성 저하 우려
-2026-11-27 04:08:25,408 [INFO] adsense_validator —   ⚠️ 이미지 정책: 이미지 삽입 여부 확인 불가·본문에 이미지 언급 없음(이미지 부재는 fail 아님)
-2026-11-27 04:08:25,408 [INFO] adsense_validator —   ⚠️ AI 생성 의심도: '~라는 보도가 있었는데을 보면 ~라고 나옵니다' 같은 동일 정보 이중 반복 패턴이 두 차례 나타나 AI 템플릿 흔적이 의심됨
-2026-11-27 04:08:25,408 [WARNING] main —   ⚠️ [편 3] AdSense 검토 필요 — pending 저장 (점수: 79/100)
-2026-11-27 04:08:25,421 [INFO] dashboard_exporter —   검토 대기 저장: [3편] 굿파트너2 결말 총평과 별점, 16부작 완주 체크포인트 (8347자 HTML)
-2026-11-27 04:08:25,436 [INFO] pending_store — 검토 대기 저장: 목록 12건 / 보관 195건 / 본문 13건
-2026-11-27 04:08:25,436 [INFO] dashboard_exporter — 검토 대기 포스트 저장 완료: 1개 추가 (총 207개)
-2026-11-27 04:08:25,449 [INFO] dashboard_exporter — 실행 이력 저장 완료 (총 175개)
-2026-11-27 04:08:25,453 [INFO] dashboard_exporter — 분석 필드 유지: 52/61개 (등급·조회수·수익)
-2026-11-27 04:08:25,464 [INFO] dashboard_exporter —   시리즈: 50개 내보내기 완료
-2026-11-27 04:08:25,471 [INFO] dashboard_exporter —   SNS 데이터: 50개 내보내기 완료
-2026-11-27 04:08:25,872 [INFO] gsc_fetcher — GSC 데이터 수집 완료: 0개 쿼리 / 0개 카테고리
-2026-11-27 04:08:26,193 [INFO] gsc_fetcher — GSC 데이터 수집 완료: 0개 쿼리 / 0개 카테고리
-2026-11-27 04:08:26,194 [INFO] gsc_fetcher — GSC 대시보드 데이터 저장: /home/runner/work/cli/cli/blog-automation/../docs/data/gsc.json
-2026-11-27 04:08:26,196 [INFO] dashboard_exporter —   학습 이력: 11주 내보내기 완료
-2026-11-27 04:08:26,199 [INFO] dashboard_exporter —   수리 이력: 50건 내보내기 완료
-2026-11-27 04:08:26,289 [INFO] post_manager —   포스트 레지스트리: 전체 300개 (게시 263 / 실패 0 / 대기 21)
-2026-11-27 04:08:26,289 [INFO] dashboard_exporter — 대시보드 데이터 내보내기 완료 → /home/runner/work/cli/cli/blog-automation/../docs/data
-2026-11-27 04:08:26,289 [INFO] dashboard_exporter —   포스트: 61개 / 실행 이력: 120개 / 블로그: 3개
-2026-11-27 04:08:26,290 [INFO] main — 대시보드 데이터 업데이트 완료
-2026-11-27 04:08:26,290 [INFO] main — 
-============================================================
-2026-11-27 04:08:26,290 [INFO] main — [HOGU What?] 시리즈 완료: 0/3편 성공
-2026-11-27 04:08:26,290 [INFO] main — ============================================================
-2026-11-27 04:08:26,290 [INFO] main — 단독 포스트 대상 키워드 0개: []
-2026-11-27 04:08:26,302 [INFO] post_manager — run_history 마이그레이션: 1개 포스트 추가
-2026-11-27 04:08:26,302 [INFO] main — 
-============================================================
-2026-11-27 04:08:26,302 [INFO] main — [HOGU What?] 완료: 성공 0개 / 실패 0개
-2026-11-27 04:08:26,302 [INFO] main — ============================================================
-2026-11-27 04:08:26,313 [INFO] dashboard_exporter — 실행 이력 저장 완료 (총 176개)
-2026-11-27 04:08:26,317 [INFO] dashboard_exporter — 분석 필드 유지: 52/61개 (등급·조회수·수익)
-2026-11-27 04:08:26,327 [INFO] dashboard_exporter —   시리즈: 50개 내보내기 완료
-2026-11-27 04:08:26,334 [INFO] dashboard_exporter —   SNS 데이터: 50개 내보내기 완료
-2026-11-27 04:08:26,335 [INFO] gsc_fetcher — GSC 대시보드 데이터 저장: /home/runner/work/cli/cli/blog-automation/../docs/data/gsc.json
-2026-11-27 04:08:26,337 [INFO] dashboard_exporter —   학습 이력: 11주 내보내기 완료
-2026-11-27 04:08:26,340 [INFO] dashboard_exporter —   수리 이력: 50건 내보내기 완료
-2026-11-27 04:08:26,352 [INFO] post_manager —   포스트 레지스트리: 전체 300개 (게시 262 / 실패 1 / 대기 21)
-2026-11-27 04:08:26,352 [INFO] dashboard_exporter — 대시보드 데이터 내보내기 완료 → /home/runner/work/cli/cli/blog-automation/../docs/data
-2026-11-27 04:08:26,352 [INFO] dashboard_exporter —   포스트: 61개 / 실행 이력: 120개 / 블로그: 3개
-2026-11-27 04:08:26,353 [INFO] main — 대시보드 데이터 업데이트 완료
-2026-11-27 04:08:26,353 [INFO] main — 발행 시도 없음 — 처리할 키워드가 없었습니다
-2026-11-27 04:09:05,751 [WARNING] dotenv.main — python-dotenv could not parse statement starting at line 34
-2026-11-27 04:09:06,738 [INFO] main — ============================================================
-2026-11-27 04:09:06,738 [INFO] main — [HOGU 여행,스포츠,연예] 블로그 자동화 시작: 2026-11-27 04:09:06
-2026-11-27 04:09:06,738 [INFO] main — ============================================================
-2026-11-27 04:09:06,746 [INFO] keyword_collector — 타 블로그 최근 키워드 6개 중복 방지 코퍼스 합류
-2026-11-27 04:09:06,746 [INFO] keyword_collector — 포스팅 이력 코퍼스: 76개 항목 로드 (blog_id=blog2 중복 방지 기준)
-2026-11-27 04:09:06,746 [INFO] keyword_collector — 시즌 예약 키워드 12개 로드 (blog=blog2): ['할로윈 파티 집에서 준비하는 방법 꿀팁', '할로윈 코스튬 직접 만들어본 후기 공유', '2026 수능 끝나고 국내 여행지 추천 후기']...
-2026-11-27 04:09:13,082 [INFO] keyword_collector — Naver 실시간 뉴스 헤드라인 수집: 60개
-2026-11-27 04:09:25,605 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-11-27 04:09:25,613 [INFO] keyword_collector — Naver 뉴스 → 블로그 키워드 변환: 4개
-2026-11-27 04:09:25,613 [INFO] keyword_collector — 네이버 실시간 뉴스 키워드: 4개
-2026-11-27 04:09:26,720 [INFO] gsc_fetcher — GSC 데이터 수집 완료: 0개 쿼리 / 0개 카테고리
-2026-11-27 04:09:26,721 [INFO] gsc_fetcher — GSC 고성과 카테고리 순위: []
-2026-11-27 04:09:26,721 [INFO] keyword_collector — 시간대 기반 주제 우선순위 적용: noon → sports
-2026-11-27 04:09:26,724 [INFO] keyword_collector — 유사 주제 제외 9개: ['손흥민 토트넘 2026 최신 경기 분석과 전망', 'KBO 야구 직관 처음 가는 사람을 위한 준비물', '골프 비기너 첫 필드 나가기 전 준비 체크리스트', '할로윈 파티 집에서 준비하는 방법 꿀팁', '할로윈 코스튬 직접 만들어본 후기 공유']
-2026-11-27 04:09:26,725 [INFO] keyword_collector —   [season_scheduled] 2개: ['2026 수능 이후 할 일 리스트 추천', '빼빼로데이 2026 선물 추천 직접 해본 후기']
-2026-11-27 04:09:26,725 [INFO] keyword_collector — 최종 선정 키워드 2개: ['2026 수능 이후 할 일 리스트 추천', '빼빼로데이 2026 선물 추천 직접 해본 후기']
-2026-11-27 04:09:26,725 [INFO] main — 수집된 키워드 2개: ['2026 수능 이후 할 일 리스트 추천', '빼빼로데이 2026 선물 추천 직접 해본 후기']
-2026-11-27 04:09:26,730 [INFO] main — 자동 시리즈 대기 중 (마지막 시리즈 4일 전, 3일 후 활성화)
-2026-11-27 04:09:26,730 [INFO] main — 단독 포스트 대상 키워드 1개: ['2026 수능 이후 할 일 리스트 추천']
-2026-11-27 04:09:26,738 [INFO] main — 
-[1/1] 키워드: '2026 수능 이후 할 일 리스트 추천'
-2026-11-27 04:09:26,738 [INFO] content_generator — 포스트 생성 중: '2026 수능 이후 할 일 리스트 추천'
-2026-11-27 04:09:34,218 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-11-27 04:09:34,219 [INFO] research_collector — 검색 의도: 2026학년도 수능(2025년 11월 시행) 이후 수험생들이 해야 할 일들을 시기별로 정리해 추천받고자 함
-2026-11-27 04:09:57,116 [INFO] research_collector — 자료 조사: 8개 수집 (신뢰 도메인 4개) — '2026 수능 이후 할 일 리스트 추천'
-2026-11-27 04:10:10,608 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-11-27 04:10:10,609 [INFO] evidence_builder — 자료팩 생성: 사실 7개 — '2026 수능 이후 할 일 리스트 추천'
-2026-11-27 04:10:27,254 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-11-27 04:10:27,255 [INFO] source_validator — 출처 검증: 2/7개 통과, 등급 분포 {'A': 2, 'X': 5}
-2026-11-27 04:10:27,256 [INFO] content_generator —   AI 제공자: CLAUDE (시도 1/3)
-2026-11-27 04:10:27,259 [WARNING] config — anthropic SDK가 'temperature' 인자를 받지 않아 제외하고 재시도합니다
-2026-11-27 04:10:27,709 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-11-27 04:11:43,790 [INFO] content_generator —   📌 핵심 요약 박스 삽입
-2026-11-27 04:11:44,388 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-11-27 04:12:00,299 [INFO] content_generator — 팩트체크: 통과
-2026-11-27 04:12:00,299 [INFO] content_generator — 이미지 계획 2건 사용: ['young people concert crowd happy', 'basketball arena fans cheering']
-2026-11-27 04:12:00,519 [INFO] image_fetcher — 이미지 수집 성공: 'young people concert crowd happy' → 제목='band / music / live music / concert / cr' (관련성=0.60)
-2026-11-27 04:12:00,690 [INFO] image_fetcher — 이미지 수집 성공: 'basketball arena fans cheering' → 제목='stadium / sports / fans / arena / soccer' (관련성=0.75)
-2026-11-27 04:12:01,725 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-11-27 04:12:02,110 [INFO] image_mirror — 🖼️ 이미지 자체 호스팅 2장 (docs/images)
 2026-11-27 04:12:02,110 [INFO] content_generator — 이미지 2장 수집 완료 (최소 1 / 최대 3)
 2026-11-27 04:12:02,116 [INFO] content_generator — 이미지 2개 본문 삽입 완료
 2026-11-27 04:12:02,117 [INFO] content_generator — 포스트 생성 완료: '2026 수능 끝난 수험생 할 일 리스트, 드라마·콘서트·스포츠 직관으로 정리' (2689자, 이미지 2개)
@@ -605,3 +498,116 @@
 2026-11-28 04:08:58,874 [INFO] dashboard_exporter —   포스트: 62개 / 실행 이력: 120개 / 블로그: 3개
 2026-11-28 04:08:58,875 [INFO] main — 대시보드 데이터 업데이트 완료
 2026-11-28 04:08:58,876 [INFO] main — 발행 요약: 게시 1건 / 검토 대기 0건 / 실패 0건
+2026-11-29 02:58:40,369 [WARNING] dotenv.main — python-dotenv could not parse statement starting at line 34
+2026-11-29 02:58:41,634 [INFO] main — ============================================================
+2026-11-29 02:58:41,635 [INFO] main — [HOGU 여행,스포츠,연예] 블로그 자동화 시작: 2026-11-29 02:58:41
+2026-11-29 02:58:41,635 [INFO] main — ============================================================
+2026-11-29 02:58:41,652 [INFO] keyword_collector — 타 블로그 최근 키워드 4개 중복 방지 코퍼스 합류
+2026-11-29 02:58:41,652 [INFO] keyword_collector — 포스팅 이력 코퍼스: 187개 항목 로드 (blog_id=blog2 중복 방지 기준)
+2026-11-29 02:58:41,657 [INFO] keyword_collector — 행사가 지난 시즌 예약 키워드 21개 제외: ['2026 추석 연휴 볼만한 영화 추천 방법', '10월 신작 드라마 OTT 비교 정리', '2026 가을 드라마 편성표 추천']...
+2026-11-29 02:58:48,099 [INFO] keyword_collector — Naver 실시간 뉴스 헤드라인 수집: 60개
+2026-11-29 02:58:53,333 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-11-29 02:58:53,349 [INFO] keyword_collector — Naver 뉴스 → 블로그 키워드 변환: 4개
+2026-11-29 02:58:53,349 [INFO] keyword_collector — 네이버 실시간 뉴스 키워드: 4개
+2026-11-29 02:58:53,966 [INFO] gsc_fetcher — GSC 데이터 수집 완료: 0개 쿼리 / 0개 카테고리
+2026-11-29 02:58:53,966 [INFO] gsc_fetcher — GSC 고성과 카테고리 순위: []
+2026-11-29 02:58:53,967 [INFO] keyword_collector — 시간대 기반 주제 우선순위 적용: noon → sports
+2026-11-29 02:58:53,987 [INFO] keyword_collector — 유사 주제 제외 13개: ['손흥민 토트넘 2026 최신 경기 분석과 전망', 'KBO 야구 직관 처음 가는 사람을 위한 준비물', '골프 비기너 첫 필드 나가기 전 준비 체크리스트', 'AI 호텔 컨시어지 서비스 도입 현황과 활용법', '가을 단풍 골프장 추천 TOP 코스 비교']
+2026-11-29 02:58:53,988 [INFO] keyword_collector —   [fallback] 2개: ['전주 한옥마을 사람 적은 시간대와 숨은 맛집', '남해 여행 봄에 가면 좋은 이유와 준비물']
+2026-11-29 02:58:53,988 [INFO] keyword_collector — 최종 선정 키워드 2개: ['전주 한옥마을 사람 적은 시간대와 숨은 맛집', '남해 여행 봄에 가면 좋은 이유와 준비물']
+2026-11-29 02:58:53,988 [INFO] main — 수집된 키워드 2개: ['전주 한옥마을 사람 적은 시간대와 숨은 맛집', '남해 여행 봄에 가면 좋은 이유와 준비물']
+2026-11-29 02:58:53,994 [INFO] main — 자동 시리즈 대기 중 (마지막 시리즈 6일 전, 1일 후 활성화)
+2026-11-29 02:58:53,994 [INFO] main — 단독 포스트 대상 키워드 1개: ['전주 한옥마을 사람 적은 시간대와 숨은 맛집']
+2026-11-29 02:58:54,007 [INFO] main — 
+[1/1] 키워드: '전주 한옥마을 사람 적은 시간대와 숨은 맛집'
+2026-11-29 02:58:54,007 [INFO] content_generator — 포스트 생성 중: '전주 한옥마을 사람 적은 시간대와 숨은 맛집'
+2026-11-29 02:59:00,814 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-11-29 02:59:00,815 [INFO] research_collector — 검색 의도: 전주 한옥마을을 혼잡 없이 여유롭게 즐기고 싶은 사람들이 방문 시간대와 현지인 맛집 정보를 찾는 의도
+2026-11-29 02:59:16,558 [INFO] research_collector — 자료 조사: 8개 수집 (신뢰 도메인 0개) — '전주 한옥마을 사람 적은 시간대와 숨은 맛집'
+2026-11-29 02:59:33,151 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-11-29 02:59:33,153 [INFO] evidence_builder — 자료팩 생성: 사실 5개 — '전주 한옥마을 사람 적은 시간대와 숨은 맛집'
+2026-11-29 02:59:43,217 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-11-29 02:59:43,218 [INFO] source_validator — 출처 검증: 5/5개 통과, 등급 분포 {'D': 5}
+2026-11-29 02:59:43,220 [INFO] evidence_builder — 자료팩: 중요 사실 5개 제외 (A/B 등급 출처 없음)
+2026-11-29 02:59:43,220 [INFO] content_generator —   AI 제공자: CLAUDE (시도 1/3)
+2026-11-29 02:59:43,225 [WARNING] config — anthropic SDK가 'temperature' 인자를 받지 않아 제외하고 재시도합니다
+2026-11-29 02:59:43,579 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-11-29 03:00:50,913 [INFO] content_generator —   📌 핵심 요약 박스 삽입
+2026-11-29 03:00:50,914 [WARNING] content_generator — 컨텐츠 너무 짧음(2433자, 최소 2500자) — 재시도 1/3
+2026-11-29 03:00:53,914 [INFO] content_generator —   AI 제공자: CLAUDE (시도 2/3)
+2026-11-29 03:00:53,914 [WARNING] config — anthropic SDK가 'temperature' 인자를 받지 않아 제외하고 재시도합니다
+2026-11-29 03:00:54,534 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-11-29 03:02:08,313 [INFO] content_generator —   📌 핵심 요약 박스 삽입
+2026-11-29 03:02:08,739 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-11-29 03:02:16,557 [INFO] content_generator — 팩트체크: 통과
+2026-11-29 03:02:16,558 [INFO] content_generator — 이미지 계획 3건 사용: ['jeonju hanok village morning street', 'jeonju hanok village crowd', 'korean alley restaurant traditional']
+2026-11-29 03:02:16,714 [INFO] image_fetcher — 이미지 수집 성공: 'jeonju hanok village morning street' → 제목='korean folk village / forest / trees / n' (관련성=0.40)
+2026-11-29 03:02:16,974 [INFO] image_fetcher — 대체 이미지 수집: 'jeonju hanok village crowd' → 제목='traditional village / roof tiles / tile ' (관련성=0.75)
+2026-11-29 03:02:16,974 [INFO] image_fetcher — 이미지 수집 성공: 'jeonju hanok village crowd' → 제목='traditional village / roof tiles / tile ' (관련성=0.75)
+2026-11-29 03:02:17,146 [INFO] image_fetcher — 이미지 수집 성공: 'korean alley restaurant traditional' → 제목='asia / asian / south korea / korean / bu' (관련성=0.50)
+2026-11-29 03:02:20,457 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-11-29 03:02:20,458 [INFO] image_fetcher — 이미지 관련성 검증: 1개 제거, 2개 유지
+2026-11-29 03:02:20,817 [INFO] image_mirror — 🖼️ 이미지 자체 호스팅 2장 (docs/images)
+2026-11-29 03:02:20,817 [INFO] content_generator — 이미지 2장 수집 완료 (최소 1 / 최대 3)
+2026-11-29 03:02:20,824 [INFO] content_generator — 이미지 2개 본문 삽입 완료
+2026-11-29 03:02:20,826 [INFO] content_generator — 포스트 생성 완료: '전주 한옥마을 사람 적은 시간대와 숨은 맛집, 후기로 정리해봤습니다' (2538자, 이미지 2개)
+2026-11-29 03:02:21,221 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-11-29 03:02:40,939 [INFO] adsense_validator — AdSense 검증 ✅ [UPLOAD] 점수: 90/100 — '전주 한옥마을 사람 적은 시간대와 숨은 맛집, 후기로 정리해봤습'
+2026-11-29 03:02:40,939 [INFO] adsense_validator —   ⚠️ 구조 및 가독성: H2 5개로 기준 충족하나 일부 단락이 500자 이상으로 길게 이어짐
+2026-11-29 03:02:40,939 [INFO] adsense_validator —   ⚠️ 이미지 정책: Pixabay 출처 명시로 저작권 문제는 없으나 alt텍스트 확인 불가해 보수적으로 warn
+2026-11-29 03:02:40,942 [INFO] internal_linker — 내부 링크 후보 5개 발견
+2026-11-29 03:02:40,949 [INFO] internal_linker —   [1/5] '후기와' -> https://hogugolfntraval.blogspot.com/2026/11/blog-post_24.ht
+2026-11-29 03:02:40,953 [INFO] internal_linker — 내부 링크 1개 삽입 완료
+2026-11-29 03:02:40,953 [INFO] main —   제목: 전주 한옥마을 사람 적은 시간대와 숨은 맛집, 후기로 정리해봤습니다
+2026-11-29 03:02:40,953 [INFO] main —   이미지: 2개 삽입
+2026-11-29 03:02:40,953 [INFO] main —   글자 수: 2538자
+2026-11-29 03:02:41,503 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-11-29 03:03:00,724 [INFO] adsense_validator — AdSense 검증 ⚠️ [REVIEW] 점수: 79/100 — '전주 한옥마을 사람 적은 시간대와 숨은 맛집, 후기로 정리해봤습'
+2026-11-29 03:03:00,724 [INFO] adsense_validator —   ⚠️ 원본성 및 품질: 2538자로 분량은 충족하나 후기 종합·테이블화 수준의 재구성이 많아 독창적 해석 깊이는 중간 수준
+2026-11-29 03:03:00,724 [INFO] adsense_validator —   ⚠️ 구조 및 가독성: H2 5개로 구조는 양호하나 도입부 등 500자 이상의 긴 단락이 다수 존재
+2026-11-29 03:03:00,724 [INFO] adsense_validator —   ⚠️ 이미지 정책: Pixabay 출처 명시로 저작권 문제는 없으나 정책상 기본 warn 처리
+2026-11-29 03:03:00,724 [INFO] adsense_validator —   ⚠️ AI 생성 의심도: '핵심 요약' 중복 제시 및 '~후기가 많습니다' 반복 패턴 등 전형적 AI 서술 구조 감지
+2026-11-29 03:03:00,724 [WARNING] main —   ⚠️ AdSense 기준 미달 (점수: 79/100, 권장: review) — 자동 수정 시도
+2026-11-29 03:03:00,724 [WARNING] main —      🟡 [원본성 및 품질] 2538자로 분량은 충족하나 후기 종합·테이블화 수준의 재구성이 많아 독창적 해석 깊이는 중간 수준
+2026-11-29 03:03:00,724 [WARNING] main —      🟡 [구조 및 가독성] H2 5개로 구조는 양호하나 도입부 등 500자 이상의 긴 단락이 다수 존재
+2026-11-29 03:03:00,724 [WARNING] main —      🟡 [이미지 정책] Pixabay 출처 명시로 저작권 문제는 없으나 정책상 기본 warn 처리
+2026-11-29 03:03:00,724 [INFO] adsense_validator — AdSense 자동 수정 시작 — 점수: 79/100, fail: 0개, warn: 4개
+2026-11-29 03:03:00,734 [WARNING] dotenv.main — python-dotenv could not parse statement starting at line 34
+2026-11-29 03:03:00,740 [INFO] adsense_validator —   🖼️ 출처 표기 동기화 2건
+2026-11-29 03:03:01,125 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-11-29 03:04:24,774 [INFO] adsense_validator — 자동 수정 완료 — 글자 수: 2538자 → 3812자 (+1274자)
+2026-11-29 03:04:24,774 [INFO] main —   🔧 자동 수정 완료 — 재검증 시작
+2026-11-29 03:04:25,251 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-11-29 03:04:39,815 [INFO] adsense_validator — AdSense 검증 ⚠️ [REVIEW] 점수: 74/100 — '전주 한옥마을 사람 적은 시간대와 숨은 맛집, 후기로 정리해봤습'
+2026-11-29 03:04:39,815 [INFO] adsense_validator —   ⚠️ 원본성 및 품질: 표와 비교 분석으로 재구성했으나 구체적 기관명·날짜·1차 데이터 없이 후기 종합 수준에 머묾
+2026-11-29 03:04:39,815 [INFO] adsense_validator —   ⚠️ 구조 및 가독성: H2 5개로 구조는 양호하나 일부 단락이 500자 이상으로 길게 이어짐
+2026-11-29 03:04:39,815 [INFO] adsense_validator —   ⚠️ E-E-A-T 신뢰도: 출처 5개 포함되었으나 본문 내 기관명·시점 명시가 모호하고 '관련 자료', '인터뷰' 등 추상적 인용 위주
+2026-11-29 03:04:39,815 [INFO] adsense_validator —   ⚠️ 이미지 정책: Pixabay 출처로 저작권 문제는 없으나 alt 텍스트 명시 여부 불명확
+2026-11-29 03:04:39,815 [INFO] adsense_validator —   ⚠️ AI 생성 의심도: '정리해봤습니다', '짚고 넘어가야 할 부분' 등 전형적 요약식 문구와 이모지 소제목 패턴이 반복됨
+2026-11-29 03:04:39,815 [WARNING] main —   ⚠️ 자동 수정 후에도 기준 미달 (점수: 74/100) — pending 저장
+2026-11-29 03:04:39,815 [WARNING] main —   ⚠️ AdSense 기준 미달 — pending 저장: '전주 한옥마을 사람 적은 시간대와 숨은 맛집, 후기로 정리해봤습니다' (점수: 74/100, 권장: review)
+2026-11-29 03:04:39,838 [INFO] dashboard_exporter —   검토 대기 저장: 전주 한옥마을 사람 적은 시간대와 숨은 맛집, 후기로 정리해봤습니다 (13719자 HTML)
+2026-11-29 03:04:39,856 [INFO] pending_store — 검토 대기 저장: 목록 12건 / 보관 196건 / 본문 14건
+2026-11-29 03:04:39,856 [INFO] dashboard_exporter — 검토 대기 포스트 저장 완료: 1개 추가 (총 208개)
+2026-11-29 03:04:39,856 [INFO] main — 
+============================================================
+2026-11-29 03:04:39,856 [INFO] main — [HOGU 여행,스포츠,연예] 완료: 성공 1개 / 실패 0개
+2026-11-29 03:04:39,857 [INFO] main — ============================================================
+2026-11-29 03:04:39,871 [INFO] dashboard_exporter — 실행 이력 저장 완료 (총 182개)
+2026-11-29 03:04:39,877 [INFO] dashboard_exporter — 분석 필드 유지: 43/57개 (등급·조회수·수익)
+2026-11-29 03:04:39,890 [INFO] dashboard_exporter —   시리즈: 50개 내보내기 완료
+2026-11-29 03:04:39,953 [INFO] dashboard_exporter —   SNS 데이터: 50개 내보내기 완료
+2026-11-29 03:04:40,320 [INFO] gsc_fetcher — GSC 데이터 수집 완료: 0개 쿼리 / 0개 카테고리
+2026-11-29 03:04:40,766 [INFO] gsc_fetcher — GSC 데이터 수집 완료: 0개 쿼리 / 0개 카테고리
+2026-11-29 03:04:40,767 [INFO] gsc_fetcher — GSC 대시보드 데이터 저장: /home/runner/work/cli/cli/blog-automation/../docs/data/gsc.json
+2026-11-29 03:04:40,770 [INFO] dashboard_exporter —   학습 이력: 11주 내보내기 완료
+2026-11-29 03:04:40,774 [INFO] dashboard_exporter —   수리 이력: 50건 내보내기 완료
+2026-11-29 03:04:40,791 [INFO] post_manager —   포스트 레지스트리: 전체 300개 (게시 261 / 실패 0 / 대기 22)
+2026-11-29 03:04:40,791 [INFO] dashboard_exporter — 대시보드 데이터 내보내기 완료 → /home/runner/work/cli/cli/blog-automation/../docs/data
+2026-11-29 03:04:40,791 [INFO] dashboard_exporter —   포스트: 57개 / 실행 이력: 120개 / 블로그: 3개
+2026-11-29 03:04:40,792 [INFO] main — 대시보드 데이터 업데이트 완료
+2026-11-29 03:04:40,793 [WARNING] main — ============================================================
+2026-11-29 03:04:40,793 [WARNING] main — ⚠️ 게시 0건 — 생성은 됐지만 1건 모두 검토 대기로 빠졌습니다
+2026-11-29 03:04:40,793 [WARNING] main —    품질 기준(ADSENSE_MIN_SCORE) 미달이거나 글자 수 미달입니다
+2026-11-29 03:04:40,793 [WARNING] main —    품질 게이트가 의도대로 막은 것입니다 — 대시보드 검토 대기에서 확인하세요
+2026-11-29 03:04:40,793 [WARNING] main — ============================================================

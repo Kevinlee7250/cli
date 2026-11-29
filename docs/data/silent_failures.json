@@ -1,0 +1,108 @@
+{
+  "checkedAt": "2026-11-29T08:38:54.017038+00:00",
+  "problems": 0,
+  "checks": [
+    {
+      "kind": "freshness",
+      "file": "index_status.json",
+      "at": "2026-11-29T04:42:58.654781+00:00",
+      "ageHours": 3.9,
+      "limitHours": 48,
+      "status": "ok",
+      "by": "gsc-indexing.yml 매일"
+    },
+    {
+      "kind": "freshness",
+      "file": "gsc_diagnosis.json",
+      "at": "2026-11-29T04:37:46.497834+00:00",
+      "ageHours": 4.0,
+      "limitHours": 48,
+      "status": "ok",
+      "by": "gsc-indexing.yml 매일"
+    },
+    {
+      "kind": "freshness",
+      "file": "sitemap_status.json",
+      "at": "2026-11-29T04:37:49.417848+00:00",
+      "ageHours": 4.0,
+      "limitHours": 48,
+      "status": "ok",
+      "by": "gsc-indexing.yml·blog-run.yml 매일"
+    },
+    {
+      "kind": "freshness",
+      "file": "live_posts.json",
+      "at": "2026-11-29T03:13:12.723335+00:00",
+      "ageHours": 5.4,
+      "limitHours": 48,
+      "status": "ok",
+      "by": "blog-run.yml 매일"
+    },
+    {
+      "kind": "freshness",
+      "file": "alerts.json",
+      "at": "2026-11-29T01:25:07.569187+00:00",
+      "ageHours": 7.2,
+      "limitHours": 48,
+      "status": "ok",
+      "by": "alert-watchdog.yml 매일"
+    },
+    {
+      "kind": "freshness",
+      "file": "auth_health.json",
+      "at": "2026-11-29T03:14:11.264134+00:00",
+      "ageHours": 5.4,
+      "limitHours": 192,
+      "status": "ok",
+      "by": "auto-repair.yml 매주 일"
+    },
+    {
+      "kind": "freshness",
+      "file": "required_pages.json",
+      "at": "2026-11-25T05:19:01.624418+00:00",
+      "ageHours": 99.3,
+      "limitHours": 192,
+      "status": "ok",
+      "by": "adsense-audit.yml 매주 화"
+    },
+    {
+      "kind": "freshness",
+      "file": "weekly_brief.json",
+      "at": "2026-11-23T04:48:10.347288+00:00",
+      "ageHours": 147.8,
+      "limitHours": 192,
+      "status": "ok",
+      "by": "weekly-brief.yml 매주 월"
+    },
+    {
+      "kind": "runs",
+      "blogId": "blog1",
+      "lastRunAt": "2026-11-28T03:51:42.838099+00:00",
+      "ageHours": 28.8,
+      "zeroStreak": 0,
+      "lastOutcome": "published",
+      "errors7d": 1,
+      "status": "ok"
+    },
+    {
+      "kind": "runs",
+      "blogId": "blog2",
+      "lastRunAt": "2026-11-29T03:04:39.860619+00:00",
+      "ageHours": 5.6,
+      "zeroStreak": 1,
+      "lastOutcome": "held",
+      "errors7d": 0,
+      "status": "ok"
+    },
+    {
+      "kind": "runs",
+      "blogId": "blog3",
+      "lastRunAt": "2026-11-29T03:13:02.297753+00:00",
+      "ageHours": 5.4,
+      "zeroStreak": 0,
+      "lastOutcome": "published",
+      "errors7d": 0,
+      "status": "ok"
+    }
+  ]
+}

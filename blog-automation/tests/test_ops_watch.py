@@ -18,9 +18,16 @@ def _post(blog, html):
 
 
 def test_unregistered_blog_coupang_link_is_flagged():
-    """2026-11-29: blog2 KBO 직관 글(공개 중)에 쿠팡 링크 — blog2는 파트너스 미등록 채널."""
-    r = L.check_post(_post("blog2", AFF + DISC))
+    """2026-11-29: blog2 KBO 직관 글에 쿠팡 링크가 있었는데 blog2는 당시 미등록 채널이었다.
+    같은 날 blog2·blog3를 등록했으므로, 등록 목록에 없는 블로그로 규칙만 고정한다."""
+    r = L.check_post(_post("blog9", AFF + DISC))
     assert [i["rule"] for i in r["issues"]] == ["R1"]
+
+
+def test_blog2_blog3_are_registered_since_2026_11_29():
+    """오너 지시 #31685·#31718: hogugolfntraval(blog2)·hoguasset(blog3) 쿠팡파트너스 등록."""
+    assert {"blog1", "blog2", "blog3"} <= L.COUPANG_REGISTERED
+    assert L.check_post(_post("blog2", AFF + DISC)) is None
 
 
 def test_registered_blog_with_disclosure_passes():

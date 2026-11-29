@@ -1,0 +1,54 @@
+name: 👀 실시간 감시 (04 업무 변화 · 예약 무실행) — DRY-RUN
+
+# AIOPS-106 설계안 v1 · 2026-11-29 오너 승인 #32684 · 2-1단계 DRY-RUN(1주).
+# 읽기 전용입니다. 04 DB·저장소·예약을 바꾸지 않고, 알림(Issue)도 보내지 않습니다.
+# 결과는 실행 요약(Summary)과 Actions 캐시의 스냅숏에만 남습니다.
+#
+# 30분마다(:07·:37 — 정각 혼잡 회피). GitHub 예약은 몇 시간 늦을 수 있으므로
+# 이 감시의 생존은 Claude 결재 알림 예약이 '마지막 성공 실행 시각'으로 따로 봅니다.
+on:
+  schedule:
+    - cron: '7,37 * * * *'
+  workflow_dispatch:
+
+# 최소 권한: 워크플로 실행 기록 읽기만. 2-2단계(Issue 알림)에서 issues: write를 추가합니다.
+permissions:
+  actions: read
+  contents: read
+
+concurrency:
+  group: realtime-watch
+  cancel-in-progress: false
+
+jobs:
+  watch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: 코드 체크아웃 (감시 스크립트만)
+        uses: actions/checkout@v5
+        with:
+          ref: latest
+          sparse-checkout: blog-automation/realtime_watch.py
+          sparse-checkout-cone-mode: false
+
+      - name: 직전 스냅숏 불러오기
+        uses: actions/cache/restore@v4
+        with:
+          path: watch_state
+          key: realtime-watch-${{ github.run_id }}
+          restore-keys: realtime-watch-
+
+      - name: 감시 (DRY-RUN)
+        env:
+          WATCH_MODE: dry-run
+          NOTION_WATCH_TOKEN: ${{ secrets.NOTION_WATCH_TOKEN }}
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python3 blog-automation/realtime_watch.py --state watch_state/snapshot.json
+
+      - name: 스냅숏 저장
+        if: always()
+        uses: actions/cache/save@v4
+        with:
+          path: watch_state
+          key: realtime-watch-${{ github.run_id }}

@@ -10,9 +10,10 @@ HOGUWHAT 03 업무 매뉴얼이 정한 제휴 링크 규칙은 사람이 글마�
 
 규칙 (2026-11-29 기준 · 03 업무 매뉴얼)
 ────────────────────────────────────────
-  R1 미등록 채널 쿠팡 링크 — 쿠팡파트너스에 등록되지 않은 블로그(blog2·blog3)에
-     쿠팡 제휴 링크가 있으면 위반. 등록 채널은 hoguwhat.com·hoguwhat1.blogspot.com
-     (= blog1)뿐입니다(03 「쿠팡파트너스 등록 채널 현황」 2026-11-27).
+  R1 미등록 채널 쿠팡 링크 — 쿠팡파트너스에 등록되지 않은 블로그에 쿠팡 제휴
+     링크가 있으면 위반. 2026-11-29부터 Blogger 3개(blog1·blog2·blog3) 모두 등록
+     채널입니다(03 「쿠팡파트너스 등록 채널 현황」, 오너 지시 #31685·#31718로
+     hogugolfntraval·hoguasset 추가). 새 블로그를 붙이면 등록 전까지 R1에 걸립니다.
   R2 채널별 제휴 고정 — Blogger는 쿠팡 채널이므로 네이버 제휴 링크(크리에이터샵·
      브랜드커넥트·쇼핑커넥트·naver.me)가 있으면 위반(#28696, 한 콘텐츠 제휴처 1개).
   R3 대가성 고지 — 쿠팡 제휴 링크가 있는데 고지 문구가 없으면 위반.
@@ -44,7 +45,9 @@ logger = logging.getLogger(__name__)
 
 #: 쿠팡파트너스 등록 채널(블로그 ID). 03 매뉴얼 등록 채널 현황이 원본입니다.
 #: 등록을 추가하면 여기와 매뉴얼을 함께 고칩니다.
-COUPANG_REGISTERED = {"blog1"}
+#: 2026-11-29: blog2(hogugolfntraval)·blog3(hoguasset) 등록 — 이전에는 blog1뿐이라
+#: 두 블로그의 쿠팡 링크 글 65건(2026-10-08 백업 기준)이 R1로 잡혔습니다.
+COUPANG_REGISTERED = {"blog1", "blog2", "blog3"}
 
 #: 쿠팡 '제휴' 링크 — 파트너스 단축 링크·위젯. 일반 상품 주소(coupang.com/vp/...)는
 #: 제휴가 아니므로 R1·R3·R4 대상이 아니고 정보로만 셉니다.
@@ -136,7 +139,7 @@ def main() -> int:
     posts, meta = post_sources.load(args.source, args.backup, [args.blog] if args.blog else None)
     result = audit(posts)
     report = {"checkedAt": datetime.now(timezone.utc).isoformat(), **meta,
-              "rules": {"R1": "미등록 채널(blog2·blog3) 쿠팡 제휴 링크",
+              "rules": {"R1": "쿠팡파트너스 미등록 채널의 쿠팡 제휴 링크",
                         "R2": "Blogger(쿠팡 채널)에 네이버 제휴 링크",
                         "R3": "쿠팡 제휴 링크 있는데 대가성 고지 없음",
                         "R4": "쿠팡 제휴 글의 금지 표현(최저가·오늘만·품절임박)"},

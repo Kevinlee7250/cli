@@ -1,126 +1,3 @@
-2026-11-28 03:45:44,257 [INFO] content_generator — 이미지 1장 수집 완료 (최소 1 / 최대 3)
-2026-11-28 03:45:44,260 [INFO] content_generator — 이미지 1개 본문 삽입 완료
-2026-11-28 03:45:44,261 [INFO] content_generator — 포스트 생성 완료: '넷플릭스 티빙 웨이브 구독료·콘텐츠 비교 정리' (3617자, 이미지 1개)
-2026-11-28 03:45:44,856 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-11-28 03:46:02,509 [INFO] adsense_validator — AdSense 검증 ✅ [UPLOAD] 점수: 84/100 — '넷플릭스 티빙 웨이브 구독료·콘텐츠 비교 정리'
-2026-11-28 03:46:02,509 [INFO] adsense_validator —   ⚠️ 구조 및 가독성: H2 7개로 구조는 양호하나 일부 단락이 500자 이상으로 길어 가독성이 다소 떨어짐
-2026-11-28 03:46:02,509 [INFO] adsense_validator —   ⚠️ 이미지 정책: Pixabay 출처 이미지 1장만 존재하며 alt 텍스트 명시 여부 불분명해 보강 필요
-2026-11-28 03:46:02,509 [INFO] adsense_validator —   ⚠️ AI 생성 의심도: 📌💡💬 이모지 박스와 '정리하면' 등 전형적 AI 블로그 포맷 패턴이 반복돼 다소 기계적 인상
-2026-11-28 03:46:02,511 [INFO] internal_linker — 내부 링크 후보 5개 발견
-2026-11-28 03:46:02,512 [INFO] internal_linker —   [1/5] '디즈니플러스' -> https://hogugolfntraval.blogspot.com/2026/11/ott-vs.html
-2026-11-28 03:46:02,513 [INFO] internal_linker —   [2/5] '해외여행' -> https://www.hoguwhat.com/2026/11/0.html
-2026-11-28 03:46:02,516 [INFO] internal_linker —   [3/5] '확인하는' -> https://www.hoguwhat.com/2026/11/ost.html
-2026-11-28 03:46:02,516 [INFO] internal_linker — 내부 링크 3개 삽입 완료
-2026-11-28 03:46:02,516 [INFO] main —   제목: 넷플릭스 티빙 웨이브 구독료·콘텐츠 비교 정리
-2026-11-28 03:46:02,516 [INFO] main —   이미지: 1개 삽입
-2026-11-28 03:46:02,516 [INFO] main —   글자 수: 3617자
-2026-11-28 03:46:03,293 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-11-28 03:46:22,553 [WARNING] config — 응답이 max_tokens로 잘림 — 이어쓰기 요청
-2026-11-28 03:46:23,402 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-11-28 03:46:25,822 [INFO] adsense_validator — AdSense 검증 ✅ [UPLOAD] 점수: 90/100 — '넷플릭스 티빙 웨이브 구독료·콘텐츠 비교 정리'
-2026-11-28 03:46:25,822 [INFO] adsense_validator —   ⚠️ 이미지 정책: Pixabay 출처 이미지 1개만 포함되어 저작권 문제는 없으나 이미지 수가 적어 warn 처리
-2026-11-28 03:46:25,822 [INFO] adsense_validator —   ⚠️ AI 생성 의심도: '이 글에서는 ~정리해보겠습니다', '정리하면' 등 전형적 AI 요약 패턴과 이모지 요약 박스 구성이 반복돼 템플릿화된 느낌을 줌
-2026-11-28 03:46:25,822 [INFO] main —   ✅ AdSense 검증 통과 (점수: 90/100) — 업로드
-2026-11-28 03:46:26,206 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-11-28 03:47:43,837 [WARNING] config — 응답이 max_tokens로 잘림 — 이어쓰기 요청
-2026-11-28 03:47:44,263 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-11-28 03:48:38,602 [INFO] final_editor —   ✏️ 제목 최종 교정: '넷플릭스 티빙 웨이브 구독료·콘텐츠 비교 정리' → '넷플릭스 vs 티빙 vs 웨이브 구독료·콘텐츠 비교 가이드'
-2026-11-28 03:48:38,602 [INFO] final_editor —   ✏️ 메타 설명 교정 (122자)
-2026-11-28 03:48:38,603 [INFO] final_editor —   ✅ 3차 최종 편집 완료 — 긴 문단을 2~4문장 단위로 분리하고, 요약 박스·비교 표·주의사항·자료 정리 메모·FAQ·작성자 메모를 템플릿 형식에 맞게 재구성했습니다. 제목·메타설명·슬러그를 SEO 기준에 맞춰 정리하고 이미지 3컷의 위치와 구체적인 alt 텍스트를 제안했습니다.
-2026-11-28 03:48:38,747 [INFO] related_posts — 내려간 글 3편을 관련 포스트 후보에서 제외
-2026-11-28 03:48:38,748 [INFO] related_posts — 관련 포스트 3개 섹션 생성
-2026-11-28 03:48:38,748 [INFO] blogger_uploader — 업로드 대상 블로그: HOGU What? (blog_id=4782599180249292575)
-2026-11-28 03:48:39,399 [INFO] blogger_uploader — 업로드 성공: https://www.hoguwhat.com/2026/11/vs-vs.html
-2026-11-28 03:48:39,408 [INFO] main —   ✅ 업로드 성공: https://www.hoguwhat.com/2026/11/vs-vs.html
-2026-11-28 03:48:39,410 [INFO] main —   📱 소셜 콘텐츠 스위치 꺼짐 — 생성 건너뜀
-2026-11-28 03:48:39,415 [WARNING] dotenv.main — python-dotenv could not parse statement starting at line 34
-2026-11-28 03:48:39,415 [INFO] comment_manager — 
-🌱 씨앗 댓글 작성: '넷플릭스 vs 티빙 vs 웨이브 구독료·콘텐츠 비교 가이드'
-2026-11-28 03:48:39,796 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-11-28 03:48:42,615 [INFO] comment_manager —   생성된 댓글: 글 잘 읽었습니다! 추가로 팁 하나 드리자면, 넷플릭스·티빙·웨이브 모두 매달 구독하는 대신 보고 싶은 시즌이나 몰아보기 끝나면 바로 해지하고 ...
-2026-11-28 03:51:42,834 [WARNING] comment_manager —   ⚠️ 댓글 게시 실패 [404]: <!DOCTYPE html>
-<html lang=en>
-  <meta charset=utf-8>
-  <meta name=viewport content="initial-scale=1, minimum-scale=1, width=device-width">
-  <title>Error 404 (Not Found)!!1</title>
-  <style>
-    *{ma — 큐잉
-2026-11-28 03:51:42,835 [INFO] comment_manager —   📥 댓글 큐잉: pending_comments.json (1개)
-2026-11-28 03:51:42,835 [INFO] main — 
-============================================================
-2026-11-28 03:51:42,835 [INFO] main — [HOGU What?] 완료: 성공 1개 / 실패 0개
-2026-11-28 03:51:42,835 [INFO] main — ============================================================
-2026-11-28 03:51:42,844 [INFO] dashboard_exporter — 실행 이력 저장 완료 (총 179개)
-2026-11-28 03:51:42,849 [INFO] dashboard_exporter — 분석 필드 유지: 49/60개 (등급·조회수·수익)
-2026-11-28 03:51:42,857 [INFO] dashboard_exporter —   시리즈: 50개 내보내기 완료
-2026-11-28 03:51:42,864 [INFO] dashboard_exporter —   SNS 데이터: 50개 내보내기 완료
-2026-11-28 03:51:43,600 [INFO] gsc_fetcher — GSC 데이터 수집 완료: 0개 쿼리 / 0개 카테고리
-2026-11-28 03:51:44,180 [INFO] gsc_fetcher — GSC 데이터 수집 완료: 0개 쿼리 / 0개 카테고리
-2026-11-28 03:51:44,182 [INFO] gsc_fetcher — GSC 대시보드 데이터 저장: /home/runner/work/cli/cli/blog-automation/../docs/data/gsc.json
-2026-11-28 03:51:44,183 [INFO] dashboard_exporter —   학습 이력: 11주 내보내기 완료
-2026-11-28 03:51:44,185 [INFO] dashboard_exporter —   수리 이력: 50건 내보내기 완료
-2026-11-28 03:51:44,197 [INFO] post_manager —   포스트 레지스트리: 전체 300개 (게시 262 / 실패 0 / 대기 21)
-2026-11-28 03:51:44,197 [INFO] dashboard_exporter — 대시보드 데이터 내보내기 완료 → /home/runner/work/cli/cli/blog-automation/../docs/data
-2026-11-28 03:51:44,197 [INFO] dashboard_exporter —   포스트: 60개 / 실행 이력: 120개 / 블로그: 3개
-2026-11-28 03:51:44,198 [INFO] main — 대시보드 데이터 업데이트 완료
-2026-11-28 03:51:44,199 [INFO] main — 발행 요약: 게시 1건 / 검토 대기 0건 / 실패 0건
-2026-11-28 03:52:30,307 [WARNING] dotenv.main — python-dotenv could not parse statement starting at line 34
-2026-11-28 03:52:31,882 [INFO] main — ============================================================
-2026-11-28 03:52:31,882 [INFO] main — [HOGU 여행,스포츠,연예] 블로그 자동화 시작: 2026-11-28 03:52:31
-2026-11-28 03:52:31,882 [INFO] main — ============================================================
-2026-11-28 03:52:31,894 [INFO] keyword_collector — 타 블로그 최근 키워드 6개 중복 방지 코퍼스 합류
-2026-11-28 03:52:31,894 [INFO] keyword_collector — 포스팅 이력 코퍼스: 64개 항목 로드 (blog_id=blog2 중복 방지 기준)
-2026-11-28 03:52:32,002 [INFO] keyword_collector — 행사가 지난 시즌 예약 키워드 21개 제외: ['2026 추석 연휴 볼만한 영화 추천 방법', '10월 신작 드라마 OTT 비교 정리', '2026 가을 드라마 편성표 추천']...
-2026-11-28 03:52:37,385 [INFO] keyword_collector — Naver 실시간 뉴스 헤드라인 수집: 60개
-2026-11-28 03:52:44,265 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-11-28 03:52:44,281 [INFO] keyword_collector — Naver 뉴스 → 블로그 키워드 변환: 4개
-2026-11-28 03:52:44,281 [INFO] keyword_collector — 네이버 실시간 뉴스 키워드: 4개
-2026-11-28 03:52:45,221 [INFO] gsc_fetcher — GSC 데이터 수집 완료: 0개 쿼리 / 0개 카테고리
-2026-11-28 03:52:45,222 [INFO] gsc_fetcher — GSC 고성과 카테고리 순위: []
-2026-11-28 03:52:45,223 [INFO] keyword_collector — 시간대 기반 주제 우선순위 적용: noon → sports
-2026-11-28 03:52:45,228 [INFO] keyword_collector — 유사 주제 제외 4개: ['손흥민 토트넘 2026 최신 경기 분석과 전망', 'KBO 야구 직관 처음 가는 사람을 위한 준비물', '골프 비기너 첫 필드 나가기 전 준비 체크리스트', '가을 단풍 골프장 추천 베스트 코스']
-2026-11-28 03:52:45,228 [INFO] keyword_collector —   [naver_realtime] 2개: ['호텔 AI 컨시어지 서비스 비교 2026', '11월 말 마트 할인 특가 총정리']
-2026-11-28 03:52:45,228 [INFO] keyword_collector — 최종 선정 키워드 2개: ['호텔 AI 컨시어지 서비스 비교 2026', '11월 말 마트 할인 특가 총정리']
-2026-11-28 03:52:45,228 [INFO] main — 수집된 키워드 2개: ['호텔 AI 컨시어지 서비스 비교 2026', '11월 말 마트 할인 특가 총정리']
-2026-11-28 03:52:45,235 [INFO] main — 자동 시리즈 대기 중 (마지막 시리즈 5일 전, 2일 후 활성화)
-2026-11-28 03:52:45,235 [INFO] main — 단독 포스트 대상 키워드 1개: ['호텔 AI 컨시어지 서비스 비교 2026']
-2026-11-28 03:52:45,246 [INFO] main — 
-[1/1] 키워드: '호텔 AI 컨시어지 서비스 비교 2026'
-2026-11-28 03:52:45,246 [INFO] content_generator — 포스트 생성 중: '호텔 AI 컨시어지 서비스 비교 2026'
-2026-11-28 03:52:52,694 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-11-28 03:52:52,695 [INFO] research_collector — 검색 의도: 2026년 기준 호텔업계에서 도입 중인 AI 컨시어지 서비스들의 기능, 가격, 성능을 비교하여 선택 정보를 
-2026-11-28 03:53:03,478 [INFO] research_collector — 자료 조사: 8개 수집 (신뢰 도메인 3개) — '호텔 AI 컨시어지 서비스 비교 2026'
-2026-11-28 03:53:10,956 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-11-28 03:53:10,957 [INFO] evidence_builder — 자료팩 생성: 사실 3개 — '호텔 AI 컨시어지 서비스 비교 2026'
-2026-11-28 03:53:16,014 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-11-28 03:53:16,015 [INFO] source_validator — 출처 검증: 0/3개 통과, 등급 분포 {'X': 3}
-2026-11-28 03:53:16,017 [INFO] evidence_builder — 자료팩: 중요 사실 3개 제외 (A/B 등급 출처 없음)
-2026-11-28 03:53:16,017 [INFO] content_generator —   AI 제공자: CLAUDE (시도 1/3)
-2026-11-28 03:53:16,023 [WARNING] config — anthropic SDK가 'temperature' 인자를 받지 않아 제외하고 재시도합니다
-2026-11-28 03:53:16,385 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-11-28 03:54:56,556 [INFO] content_generator —   📌 핵심 요약 박스 삽입
-2026-11-28 03:54:56,996 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-11-28 03:55:10,654 [INFO] content_generator — 팩트체크: 통과
-2026-11-28 03:55:10,654 [INFO] content_generator — 이미지 계획 2건 사용: ['hotel lobby digital concierge kiosk', 'hotel app chatbot checkin screen']
-2026-11-28 03:55:10,907 [INFO] image_fetcher — 이미지 수집 성공: 'hotel lobby digital concierge kiosk' → 제목='receptionists / phone call / hotel / rec' (관련성=0.40)
-2026-11-28 03:55:11,044 [INFO] image_fetcher — 이미지 수집 성공: 'hotel app chatbot checkin screen' → 제목='bed / hotel / luxurious / bedroom / hote' (관련성=0.20)
-2026-11-28 03:55:13,002 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-11-28 03:55:13,003 [INFO] image_fetcher — 이미지 관련성 검증: 1개 제거, 1개 유지
-2026-11-28 03:55:13,291 [INFO] image_mirror — 🖼️ 이미지 자체 호스팅 1장 (docs/images)
-2026-11-28 03:55:13,291 [INFO] content_generator — 이미지 1장 수집 완료 (최소 1 / 최대 3)
-2026-11-28 03:55:13,297 [INFO] content_generator — 이미지 1개 본문 삽입 완료
-2026-11-28 03:55:13,299 [INFO] content_generator — 포스트 생성 완료: '호텔 AI 컨시어지 서비스 비교 2026, 체인별 차이와 확인 체크리스트' (2768자, 이미지 1개)
-2026-11-28 03:55:14,489 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-11-28 03:55:35,113 [INFO] adsense_validator — AdSense 검증 ✅ [UPLOAD] 점수: 84/100 — '호텔 AI 컨시어지 서비스 비교 2026, 체인별 차이와 확인 '
-2026-11-28 03:55:35,113 [INFO] adsense_validator —   ⚠️ 구조 및 가독성: H2 5개로 구조는 양호하나 일부 단락(체인별 비교, 이용자 후기 섹션)이 500자를 넘어 다소 김
-2026-11-28 03:55:35,113 [INFO] adsense_validator —   ⚠️ 이미지 정책: Pixabay 라이선스 이미지 1개 포함되어 저작권 위반은 없으나 이미지 수가 적어 warn 처리
-2026-11-28 03:55:35,114 [INFO] adsense_validator —   ⚠️ AI 생성 의심도: 각 섹션 말미에 '~해보겠습니다' 식 예고형 전환 문구가 반복되어 다소 정형화된 패턴이 보임
-2026-11-28 03:55:35,117 [INFO] internal_linker — 내부 링크 후보 5개 발견
-2026-11-28 03:55:35,125 [INFO] internal_linker — 내부 링크 삽입 대상 텍스트 없음 (키워드 미등장)
-2026-11-28 03:55:35,125 [INFO] main —   제목: 호텔 AI 컨시어지 서비스 비교 2026, 체인별 차이와 확인 체크리스트
-2026-11-28 03:55:35,125 [INFO] main —   이미지: 1개 삽입
-2026-11-28 03:55:35,125 [INFO] main —   글자 수: 2768자
-2026-11-28 03:55:35,839 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
 2026-11-28 03:55:57,444 [INFO] adsense_validator — AdSense 검증 ✅ [UPLOAD] 점수: 90/100 — '호텔 AI 컨시어지 서비스 비교 2026, 체인별 차이와 확인 '
 2026-11-28 03:55:57,444 [INFO] adsense_validator —   ⚠️ 이미지 정책: Pixabay 라이선스 이미지 1장 사용으로 저작권 문제는 없으나 이미지 수 적어 기본 warn 처리
 2026-11-28 03:55:57,444 [INFO] adsense_validator —   ⚠️ AI 생성 의심도: '그렇다면~살펴보겠습니다' 식 반복 전환구와 이중 요약박스 등 정형화된 AI 패턴이 다소 보임
@@ -621,3 +498,198 @@
 2026-11-30 03:17:14,317 [INFO] dashboard_exporter —   포스트: 55개 / 실행 이력: 120개 / 블로그: 3개
 2026-11-30 03:17:14,317 [INFO] main — 대시보드 데이터 업데이트 완료
 2026-11-30 03:17:14,318 [INFO] main — 발행 요약: 게시 1건 / 검토 대기 0건 / 실패 0건
+2026-11-30 03:18:08,013 [WARNING] dotenv.main — python-dotenv could not parse statement starting at line 34
+2026-11-30 03:18:09,451 [INFO] main — ============================================================
+2026-11-30 03:18:09,451 [INFO] main — [HOGU 여행,스포츠,연예] 블로그 자동화 시작: 2026-11-30 03:18:09
+2026-11-30 03:18:09,451 [INFO] main — ============================================================
+2026-11-30 03:18:09,468 [INFO] keyword_collector — 타 블로그 최근 키워드 8개 중복 방지 코퍼스 합류
+2026-11-30 03:18:09,468 [INFO] keyword_collector — 포스팅 이력 코퍼스: 185개 항목 로드 (blog_id=blog2 중복 방지 기준)
+2026-11-30 03:18:09,489 [INFO] keyword_collector — 행사가 지난 시즌 예약 키워드 21개 제외: ['2026 추석 연휴 볼만한 영화 추천 방법', '10월 신작 드라마 OTT 비교 정리', '2026 가을 드라마 편성표 추천']...
+2026-11-30 03:18:15,201 [INFO] keyword_collector — Naver 실시간 뉴스 헤드라인 수집: 60개
+2026-11-30 03:18:20,643 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-11-30 03:18:20,659 [INFO] keyword_collector — Naver 뉴스 → 블로그 키워드 변환: 4개
+2026-11-30 03:18:20,659 [INFO] keyword_collector — 네이버 실시간 뉴스 키워드: 4개
+2026-11-30 03:18:21,545 [INFO] gsc_fetcher — GSC 데이터 수집 완료: 0개 쿼리 / 0개 카테고리
+2026-11-30 03:18:21,546 [INFO] gsc_fetcher — GSC 고성과 카테고리 순위: []
+2026-11-30 03:18:21,546 [INFO] keyword_collector — 시간대 기반 주제 우선순위 적용: noon → sports
+2026-11-30 03:18:21,553 [INFO] keyword_collector — 유사 주제 제외 4개: ['손흥민 토트넘 2026 최신 경기 분석과 전망', 'KBO 야구 직관 처음 가는 사람을 위한 준비물', '골프 비기너 첫 필드 나가기 전 준비 체크리스트', '호텔 AI 컨시어지 서비스 비교 후기']
+2026-11-30 03:18:21,554 [INFO] keyword_collector —   [naver_realtime] 2개: ['겨울 골프 여행지 추천 BEST 2026', 'OTT 통합 구독 서비스 비교 추천']
+2026-11-30 03:18:21,554 [INFO] keyword_collector — 최종 선정 키워드 2개: ['겨울 골프 여행지 추천 BEST 2026', 'OTT 통합 구독 서비스 비교 추천']
+2026-11-30 03:18:21,554 [INFO] main — 수집된 키워드 2개: ['겨울 골프 여행지 추천 BEST 2026', 'OTT 통합 구독 서비스 비교 추천']
+2026-11-30 03:18:21,560 [INFO] main — 자동 시리즈 조건 충족 (마지막 시리즈: 7일 전)
+2026-11-30 03:18:25,868 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-11-30 03:18:25,869 [INFO] series_planner — 자동 시리즈 키워드 선정: '겨울 골프 여행지 추천 BEST 2026'
+2026-11-30 03:18:25,870 [INFO] main — [자동 시리즈] '겨울 골프 여행지 추천 BEST 2026' 3편 기획 시작 (이후 단독 포스트 0개)
+2026-11-30 03:18:25,870 [INFO] main — ============================================================
+2026-11-30 03:18:25,870 [INFO] main — [HOGU 여행,스포츠,연예] 시리즈 모드 시작: '겨울 골프 여행지 추천 BEST 2026' 3편
+2026-11-30 03:18:25,870 [INFO] main — ============================================================
+2026-11-30 03:18:31,258 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-11-30 03:18:31,259 [INFO] series_planner — [blog1] 시리즈 기획 완료: '겨울 골프 여행지 추천 BEST 2026 자료로 정리한 시리즈' 3편
+2026-11-30 03:18:31,262 [INFO] main — 시리즈 기획 완료: '겨울 골프 여행지 추천 BEST 2026 자료로 정리한 시리즈'
+2026-11-30 03:18:31,262 [INFO] main —   편 1: [1편] 겨울 골프여행, 다들 실패하는 이유
+2026-11-30 03:18:31,262 [INFO] main —   편 2: [2편] 동남아 vs 괌·사이판 비용 비교 2026
+2026-11-30 03:18:31,262 [INFO] main —   편 3: [3편] 2026 겨울 골프여행지 최종 총평
+2026-11-30 03:18:31,262 [INFO] main — 
+--- [1/3편] '겨울 골프여행 실패 후기' 생성 중 ---
+2026-11-30 03:18:31,263 [INFO] content_generator — 시리즈 포스트 생성: '겨울 골프여행 실패 후기' (1/3편)
+2026-11-30 03:18:36,898 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-11-30 03:18:36,900 [INFO] research_collector — 검색 의도: 겨울철 골프여행을 떠났다가 실패하거나 불편을 겪은 경험을 공유하여 독자들이 같은 실수를 피하도록 돕는 정보성
+2026-11-30 03:19:22,757 [INFO] research_collector — 자료 조사: 8개 수집 (신뢰 도메인 4개) — '겨울 골프여행 실패 후기'
+2026-11-30 03:19:32,921 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-11-30 03:19:32,922 [INFO] evidence_builder — 자료팩 생성: 사실 7개 — '겨울 골프여행 실패 후기'
+2026-11-30 03:19:46,046 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-11-30 03:19:46,047 [INFO] source_validator — 출처 검증: 6/7개 통과, 등급 분포 {'B': 3, 'C': 2, 'X': 1, 'D': 1}
+2026-11-30 03:19:46,049 [INFO] evidence_builder — 자료팩: 중요 사실 2개 제외 (A/B 등급 출처 없음)
+2026-11-30 03:19:46,049 [INFO] content_generator —   AI 제공자: CLAUDE (시도 1/3)
+2026-11-30 03:19:46,055 [WARNING] config — anthropic SDK가 'temperature' 인자를 받지 않아 제외하고 재시도합니다
+2026-11-30 03:19:46,466 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-11-30 03:20:29,793 [INFO] content_generator —   📌 핵심 요약 박스 삽입
+2026-11-30 03:20:29,793 [WARNING] content_generator — 컨텐츠 너무 짧음(373자, 최소 2500자) — 재시도 1/3
+2026-11-30 03:20:32,793 [INFO] content_generator —   AI 제공자: CLAUDE (시도 2/3)
+2026-11-30 03:20:32,794 [WARNING] config — anthropic SDK가 'temperature' 인자를 받지 않아 제외하고 재시도합니다
+2026-11-30 03:20:33,254 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-11-30 03:21:56,392 [INFO] content_generator —   📌 핵심 요약 박스 삽입
+2026-11-30 03:21:56,830 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-11-30 03:22:09,412 [INFO] content_generator — 팩트체크: 이슈 3건 발견, 3건 자동 수정 적용
+2026-11-30 03:22:09,412 [INFO] content_generator — 이미지 계획 3건 사용: ['frosty golf course winter', 'golf course closed sign winter', 'checking travel booking terms laptop']
+2026-11-30 03:22:09,582 [INFO] image_fetcher — 이미지 수집 성공: 'frosty golf course winter' → 제목='golf / golf ball / golf course / grass /' (관련성=0.50)
+2026-11-30 03:22:09,958 [INFO] image_fetcher — 대체 이미지 수집: 'golf course closed sign winter' → 제목='golf / golf ball / golfing / hole / golf' (관련성=0.40)
+2026-11-30 03:22:09,959 [INFO] image_fetcher — 이미지 수집 성공: 'golf course closed sign winter' → 제목='golf / golf ball / golfing / hole / golf' (관련성=0.40)
+2026-11-30 03:22:10,190 [INFO] image_fetcher — 이미지 수집 성공: 'checking travel booking terms laptop' → 제목='hotel / reception / entrance hall / inpu' (관련성=0.40)
+2026-11-30 03:22:15,123 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-11-30 03:22:15,761 [INFO] image_mirror — 🖼️ 이미지 자체 호스팅 3장 (docs/images)
+2026-11-30 03:22:15,761 [INFO] content_generator — 이미지 3장 수집 완료 (최소 1 / 최대 3)
+2026-11-30 03:22:15,771 [INFO] content_generator — 시리즈 포스트 생성 완료: '[1편] 겨울 골프여행 실패 후기, 예약 전 꼭 체크할 것들' (2611자, 이미지 3개)
+2026-11-30 03:22:16,181 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-11-30 03:22:34,703 [INFO] adsense_validator — AdSense 검증 ✅ [UPLOAD] 점수: 90/100 — '[1편] 겨울 골프여행 실패 후기, 예약 전 꼭 체크할 것들'
+2026-11-30 03:22:34,703 [INFO] adsense_validator —   ⚠️ 구조 및 가독성: H2 6개로 구조는 좋으나 500자 이상 길게 이어지는 단락이 다수 존재
+2026-11-30 03:22:34,703 [INFO] adsense_validator —   ⚠️ 이미지 정책: Pixabay 출처로 저작권 문제는 없으나 alt 텍스트 적용 여부가 본문상 확인되지 않음
+2026-11-30 03:22:35,214 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-11-30 03:23:55,362 [WARNING] config — 응답이 max_tokens로 잘림 — 이어쓰기 요청
+2026-11-30 03:23:55,807 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-11-30 03:24:51,259 [WARNING] final_editor —   ⚠️ 3차 최종 편집 건너뜀 (무시): 'list' object has no attribute 'get'
+2026-11-30 03:24:51,261 [WARNING] main —   ⛔ [편 1] 품질 보류 — pending 저장: 근거 없는 경험 주장 2건 — [body/1인칭 경험 주장] 저도 이번 시리즈를 준비하면서 자료를 뒤지다 보니, 겨울 골프여행 실패 후기라고 검색하면 생각보다 비슷한 패턴이 계속 반복된다는 걸 알게 됐어요.
+2026-11-30 03:24:54,266 [INFO] main — 
+--- [2/3편] '동남아 괌 겨울 골프 비용 비교 2026' 생성 중 ---
+2026-11-30 03:24:54,266 [INFO] content_generator — 시리즈 포스트 생성: '동남아 괌 겨울 골프 비용 비교 2026' (2/3편)
+2026-11-30 03:25:02,950 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-11-30 03:25:02,951 [INFO] research_collector — 검색 의도: 2026년 겨울 시즌 동남아시아(태국, 베트남, 필리핀 등)와 괌 골프 여행의 비용을 비교하여 최적의 골프 
+2026-11-30 03:25:14,392 [INFO] research_collector — 자료 조사: 8개 수집 (신뢰 도메인 0개) — '동남아 괌 겨울 골프 비용 비교 2026'
+2026-11-30 03:25:25,832 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-11-30 03:25:25,833 [INFO] evidence_builder — 자료팩 생성: 사실 6개 — '동남아 괌 겨울 골프 비용 비교 2026'
+2026-11-30 03:25:41,609 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-11-30 03:25:41,610 [INFO] source_validator — 출처 검증: 3/6개 통과, 등급 분포 {'C': 2, 'X': 3, 'D': 1}
+2026-11-30 03:25:41,610 [INFO] evidence_builder — 자료팩: 중요 사실 3개 제외 (A/B 등급 출처 없음)
+2026-11-30 03:25:41,611 [INFO] content_generator —   AI 제공자: CLAUDE (시도 1/3)
+2026-11-30 03:25:41,611 [WARNING] config — anthropic SDK가 'temperature' 인자를 받지 않아 제외하고 재시도합니다
+2026-11-30 03:25:42,005 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-11-30 03:26:45,133 [INFO] content_generator —   📌 핵심 요약 박스 삽입
+2026-11-30 03:26:45,133 [WARNING] content_generator — 컨텐츠 너무 짧음(405자, 최소 2500자) — 재시도 1/3
+2026-11-30 03:26:48,134 [INFO] content_generator —   AI 제공자: CLAUDE (시도 2/3)
+2026-11-30 03:26:48,134 [WARNING] config — anthropic SDK가 'temperature' 인자를 받지 않아 제외하고 재시도합니다
+2026-11-30 03:26:48,698 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-11-30 03:27:57,833 [INFO] content_generator —   📌 핵심 요약 박스 삽입
+2026-11-30 03:27:58,319 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-11-30 03:28:09,599 [INFO] content_generator — 팩트체크: 이슈 3건 발견, 3건 자동 수정 적용
+2026-11-30 03:28:09,599 [INFO] content_generator — 이미지 계획 3건 사용: ['tropical golf course resort', 'golf travel luggage comparison', 'southeast asia golf caddy']
+2026-11-30 03:28:09,782 [INFO] image_fetcher — 이미지 수집 성공: 'tropical golf course resort' → 제목='jamaica / resort / golf / sea / sand / b' (관련성=1.00)
+2026-11-30 03:28:10,051 [INFO] image_fetcher — 이미지 수집 성공: 'golf travel luggage comparison' → 제목='globe trotter / traveller / globe / map ' (관련성=0.25)
+2026-11-30 03:28:10,190 [INFO] image_fetcher — 이미지 수집 성공: 'southeast asia golf caddy' → 제목='fireworks / ancient / asia / charm / bur' (관련성=0.50)
+2026-11-30 03:28:10,784 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-11-30 03:28:10,785 [INFO] image_fetcher — 이미지 관련성 검증: 2개 제거, 1개 유지
+2026-11-30 03:28:10,967 [INFO] image_mirror — 🖼️ 이미지 자체 호스팅 1장 (docs/images)
+2026-11-30 03:28:10,967 [INFO] content_generator — 이미지 1장 수집 완료 (최소 1 / 최대 3)
+2026-11-30 03:28:10,972 [INFO] content_generator — 시리즈 포스트 생성 완료: '[2편] 동남아 vs 괌·사이판 겨울 골프 비용 비교 2026' (2739자, 이미지 1개)
+2026-11-30 03:28:11,544 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-11-30 03:28:32,863 [INFO] adsense_validator — AdSense 검증 ✅ [UPLOAD] 점수: 84/100 — '[2편] 동남아 vs 괌·사이판 겨울 골프 비용 비교 2026'
+2026-11-30 03:28:32,863 [INFO] adsense_validator —   ⚠️ 구조 및 가독성: H2 8개로 구조는 양호하나 일부 단락(그린피·캐디피 설명 부분)이 500자 이상으로 길게 이어짐
+2026-11-30 03:28:32,863 [INFO] adsense_validator —   ⚠️ 이미지 정책: Pixabay 라이선스 이미지 1개 포함되나 alt 텍스트 명시 여부 불명확
+2026-11-30 03:28:32,863 [INFO] adsense_validator —   ⚠️ AI 생성 의심도: 각 섹션 끝마다 '~넘어가 볼게요' 식 전환 문구가 반복되어 다소 정형화된 패턴이 보임
+2026-11-30 03:28:33,385 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-11-30 03:29:21,216 [INFO] final_editor —   ✏️ 제목 최종 교정: '[2편] 동남아 vs 괌·사이판 겨울 골프 비용 비교 2026' → '동남아 vs 괌·사이판 겨울 골프 비용 비교 2026년 총정리'
+2026-11-30 03:29:21,216 [INFO] final_editor —   ✏️ 메타 설명 교정 (125자)
+2026-11-30 03:29:21,216 [INFO] final_editor —   ✅ 3차 최종 편집 완료 — 제목·메타설명·슬러그를 SEO 기준에 맞춰 재정리하고, 긴 문단을 2~4문장 단위로 분할했으며 요약 박스·비교표·FAQ·자료 정리 메모·주의사항·작성자 메모·내부 링크 제안을 구조화해 발행 준비를 완료했습니다.
+2026-11-30 03:29:21,217 [WARNING] main —   ⛔ [편 2] 품질 보류 — pending 저장: 근거 없는 경험 주장 1건 — [body/1인칭 경험 주장] 저도 자료를 찾아보기 전엔 괌 그린피가 동남아보다 항상 비쌀 거라고 막연히 생각했는데, 막상 비교해보니 생각보다 단순하지 않았어요.
+2026-11-30 03:29:24,221 [INFO] main — 
+--- [3/3편] '겨울 골프 여행지 추천 2026 총정리' 생성 중 ---
+2026-11-30 03:29:24,221 [INFO] content_generator — 시리즈 포스트 생성: '겨울 골프 여행지 추천 2026 총정리' (3/3편)
+2026-11-30 03:29:31,164 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-11-30 03:29:31,167 [INFO] research_collector — 검색 의도: 2026년 겨울에 골프를 즐기기 좋은 국내외 여행지와 관련 정보를 찾기 위함
+2026-11-30 03:29:44,143 [INFO] research_collector — 자료 조사: 8개 수집 (신뢰 도메인 3개) — '겨울 골프 여행지 추천 2026 총정리'
+2026-11-30 03:29:57,640 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-11-30 03:29:57,642 [INFO] evidence_builder — 자료팩 생성: 사실 4개 — '겨울 골프 여행지 추천 2026 총정리'
+2026-11-30 03:30:04,738 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-11-30 03:30:04,739 [INFO] source_validator — 출처 검증: 4/4개 통과, 등급 분포 {'B': 3, 'C': 1}
+2026-11-30 03:30:04,739 [INFO] evidence_builder — 자료팩: 중요 사실 1개 제외 (A/B 등급 출처 없음)
+2026-11-30 03:30:04,740 [INFO] content_generator —   AI 제공자: CLAUDE (시도 1/3)
+2026-11-30 03:30:04,740 [WARNING] config — anthropic SDK가 'temperature' 인자를 받지 않아 제외하고 재시도합니다
+2026-11-30 03:30:05,129 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-11-30 03:31:13,511 [INFO] content_generator —   📌 핵심 요약 박스 삽입
+2026-11-30 03:31:14,185 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-11-30 03:31:27,578 [WARNING] content_generator — 팩트체크 치환이 중복 문구 생성 — 건너뜀: '최근 보도한 골프장 동계 휴·개장 현황 자료를 보면'
+2026-11-30 03:31:27,578 [WARNING] content_generator — 팩트체크 치환이 중복 문구 생성 — 건너뜀: '같은 자료군에서 보도된 내용을 보면'
+2026-11-30 03:31:27,579 [INFO] content_generator — 팩트체크: 이슈 5건 발견, 3건 자동 수정 적용
+2026-11-30 03:31:27,579 [INFO] content_generator — 이미지 계획 3건 사용: ['winter golf course snow', 'golfer winter fairway', 'golf travel bag airport']
+2026-11-30 03:31:27,746 [INFO] image_fetcher — 이미지 수집 성공: 'winter golf course snow' → 제목='winter / lake / tree / golf course / col' (관련성=1.00)
+2026-11-30 03:31:27,881 [INFO] image_fetcher — 이미지 수집 성공: 'golfer winter fairway' → 제목='golf / golfer / sand / sport / woman / g' (관련성=0.33)
+2026-11-30 03:31:28,058 [INFO] image_fetcher — 이미지 수집 성공: 'golf travel bag airport' → 제목='golf / golf ball / sport / golf course /' (관련성=0.25)
+2026-11-30 03:31:32,402 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-11-30 03:31:32,403 [INFO] image_fetcher — 이미지 관련성 검증: 1개 제거, 2개 유지
+2026-11-30 03:31:32,822 [INFO] image_mirror — 🖼️ 이미지 자체 호스팅 2장 (docs/images)
+2026-11-30 03:31:32,822 [INFO] content_generator — 이미지 2장 수집 완료 (최소 1 / 최대 3)
+2026-11-30 03:31:32,829 [INFO] content_generator — 시리즈 포스트 생성 완료: '[3편] 겨울 골프 여행지 추천 2026 총정리, 국내외 비교' (2819자, 이미지 2개)
+2026-11-30 03:31:33,252 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-11-30 03:31:53,702 [INFO] adsense_validator — AdSense 검증 ✅ [UPLOAD] 점수: 90/100 — '[3편] 겨울 골프 여행지 추천 2026 총정리, 국내외 비교'
+2026-11-30 03:31:53,702 [INFO] adsense_validator —   ⚠️ 이미지 정책: Pixabay 라이선스 이미지 1장 포함되어 저작권 위반은 없으나 alt 텍스트 명시 여부 불명확하고 이미지 수가 적음
+2026-11-30 03:31:53,702 [INFO] adsense_validator —   ⚠️ AI 생성 의심도: 각 섹션 말미에 '그럼 ~짚어볼게요' 식 전환 문구가 반복되어 템플릿화된 AI 작성 패턴 의심
+2026-11-30 03:31:54,222 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-11-30 03:33:07,284 [WARNING] config — 응답이 max_tokens로 잘림 — 이어쓰기 요청
+2026-11-30 03:33:07,859 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-11-30 03:33:54,126 [INFO] final_editor —   ✏️ 제목 최종 교정: '[3편] 겨울 골프 여행지 추천 2026 총정리, 국내외 비교' → '겨울 골프 여행지 추천 2026 총정리, 국내외 가격 비교'
+2026-11-30 03:33:54,126 [INFO] final_editor —   ✏️ 메타 설명 교정 (145자)
+2026-11-30 03:33:54,126 [INFO] final_editor —   ✅ 3차 최종 편집 완료 — 긴 문단을 2~4문장 단위로 분리하고, 그린피 비교 표와 유형별 결론 표를 추가했으며, FAQ·주의사항·자료 정리 메모·작성자 메모를 신설 템플릿에 맞춰 정리했습니다.
+2026-11-30 03:33:54,127 [WARNING] main —   ⛔ [편 3] 품질 보류 — pending 저장: 근거 없는 경험 주장 3건 — [body/1인칭 경험 주장] "겨울엔 국내 골프장이 다 문을 닫는다"는 말, 저도 이 시리즈를 조사하기 전까진 그런 줄 알았어요.
+2026-11-30 03:33:54,201 [INFO] dashboard_exporter —   검토 대기 저장: [1편] 겨울 골프여행 실패 후기, 예약 전 꼭 체크할 것들 (10675자 HTML)
+2026-11-30 03:33:54,201 [INFO] dashboard_exporter —   검토 대기 저장: 동남아 vs 괌·사이판 겨울 골프 비용 비교 2026년 총정리 (10854자 HTML)
+2026-11-30 03:33:54,201 [INFO] dashboard_exporter —   검토 대기 저장: 겨울 골프 여행지 추천 2026 총정리, 국내외 가격 비교 (10923자 HTML)
+2026-11-30 03:33:54,222 [INFO] pending_store — 검토 대기 저장: 목록 13건 / 보관 198건 / 본문 17건
+2026-11-30 03:33:54,222 [INFO] dashboard_exporter — 검토 대기 포스트 저장 완료: 3개 추가 (총 211개)
+2026-11-30 03:33:54,239 [INFO] dashboard_exporter — 실행 이력 저장 완료 (총 186개)
+2026-11-30 03:33:54,244 [INFO] dashboard_exporter — 분석 필드 유지: 38/58개 (등급·조회수·수익)
+2026-11-30 03:33:54,257 [INFO] dashboard_exporter —   시리즈: 50개 내보내기 완료
+2026-11-30 03:33:54,267 [INFO] dashboard_exporter —   SNS 데이터: 50개 내보내기 완료
+2026-11-30 03:33:54,647 [INFO] gsc_fetcher — GSC 데이터 수집 완료: 0개 쿼리 / 0개 카테고리
+2026-11-30 03:33:55,082 [INFO] gsc_fetcher — GSC 데이터 수집 완료: 0개 쿼리 / 0개 카테고리
+2026-11-30 03:33:55,083 [INFO] gsc_fetcher — GSC 대시보드 데이터 저장: /home/runner/work/cli/cli/blog-automation/../docs/data/gsc.json
+2026-11-30 03:33:55,086 [INFO] dashboard_exporter —   학습 이력: 12주 내보내기 완료
+2026-11-30 03:33:55,090 [INFO] dashboard_exporter —   수리 이력: 50건 내보내기 완료
+2026-11-30 03:33:55,104 [INFO] post_manager —   포스트 레지스트리: 전체 300개 (게시 261 / 실패 0 / 대기 22)
+2026-11-30 03:33:55,105 [INFO] dashboard_exporter — 대시보드 데이터 내보내기 완료 → /home/runner/work/cli/cli/blog-automation/../docs/data
+2026-11-30 03:33:55,105 [INFO] dashboard_exporter —   포스트: 58개 / 실행 이력: 120개 / 블로그: 3개
+2026-11-30 03:33:55,105 [INFO] main — 대시보드 데이터 업데이트 완료
+2026-11-30 03:33:55,105 [INFO] main — 
+============================================================
+2026-11-30 03:33:55,105 [INFO] main — [HOGU 여행,스포츠,연예] 시리즈 완료: 0/3편 성공
+2026-11-30 03:33:55,105 [INFO] main — ============================================================
+2026-11-30 03:33:55,106 [INFO] main — 단독 포스트 대상 키워드 0개: []
+2026-11-30 03:33:55,121 [INFO] post_manager — run_history 마이그레이션: 3개 포스트 추가
+2026-11-30 03:33:55,121 [INFO] main — 
+============================================================
+2026-11-30 03:33:55,121 [INFO] main — [HOGU 여행,스포츠,연예] 완료: 성공 0개 / 실패 0개
+2026-11-30 03:33:55,121 [INFO] main — ============================================================
+2026-11-30 03:33:55,134 [INFO] dashboard_exporter — 실행 이력 저장 완료 (총 187개)
+2026-11-30 03:33:55,139 [INFO] dashboard_exporter — 분석 필드 유지: 38/58개 (등급·조회수·수익)
+2026-11-30 03:33:55,150 [INFO] dashboard_exporter —   시리즈: 50개 내보내기 완료
+2026-11-30 03:33:55,160 [INFO] dashboard_exporter —   SNS 데이터: 50개 내보내기 완료
+2026-11-30 03:33:55,161 [INFO] gsc_fetcher — GSC 대시보드 데이터 저장: /home/runner/work/cli/cli/blog-automation/../docs/data/gsc.json
+2026-11-30 03:33:55,163 [INFO] dashboard_exporter —   학습 이력: 12주 내보내기 완료
+2026-11-30 03:33:55,167 [INFO] dashboard_exporter —   수리 이력: 50건 내보내기 완료
+2026-11-30 03:33:55,182 [INFO] post_manager —   포스트 레지스트리: 전체 300개 (게시 258 / 실패 3 / 대기 22)
+2026-11-30 03:33:55,182 [INFO] dashboard_exporter — 대시보드 데이터 내보내기 완료 → /home/runner/work/cli/cli/blog-automation/../docs/data
+2026-11-30 03:33:55,182 [INFO] dashboard_exporter —   포스트: 58개 / 실행 이력: 120개 / 블로그: 3개
+2026-11-30 03:33:55,183 [INFO] main — 대시보드 데이터 업데이트 완료
+2026-11-30 03:33:55,183 [WARNING] main — ============================================================
+2026-11-30 03:33:55,183 [WARNING] main — ⚠️ 게시 0건 — 생성은 됐지만 3건 모두 검토 대기로 빠졌습니다
+2026-11-30 03:33:55,183 [WARNING] main —    품질 기준(ADSENSE_MIN_SCORE) 미달이거나 글자 수 미달입니다
+2026-11-30 03:33:55,184 [WARNING] main —    품질 게이트가 의도대로 막은 것입니다 — 대시보드 검토 대기에서 확인하세요
+2026-11-30 03:33:55,184 [WARNING] main — ============================================================

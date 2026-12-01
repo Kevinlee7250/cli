@@ -4,6 +4,7 @@
 않았습니다. 실행은 오너 승인 뒤에 합니다.
 """
 
+import json
 from datetime import datetime, timezone
 
 import link_policy_audit as L
@@ -69,3 +70,39 @@ def test_stale_file_is_reported(tmp_path, monkeypatch):
     monkeypatch.setattr(S, "FRESHNESS", [("index_status.json", "checked_at", S.DAY * 2, "테스트")])
     out = S.check_freshness(datetime(2026, 11, 19, tzinfo=timezone.utc))
     assert out[0]["status"] == "stale"
+
+
+def _blog2_check(tmp_path, monkeypatch, rows):
+    (tmp_path / "runs.json").write_text(json.dumps(rows), encoding="utf-8")
+    monkeypatch.setattr(S.post_sources, "DOCS_DATA", str(tmp_path))
+    now = datetime(2026, 11, 30, 9, 45, tzinfo=timezone.utc)
+    return next(c for c in S.check_runs(now) if c["blogId"] == "blog2")
+
+
+def _run(at, outcome, uploaded=0, pending=0):
+    return {"blogId": "blog2", "runAt": at, "outcome": outcome,
+            "bloggerUploaded": uploaded, "pendingReview": pending, "errors": 0}
+
+
+def test_held_runs_do_not_count_toward_zero_streak(tmp_path, monkeypatch):
+    """2026-11-30 18:45 ops-watch 실패: blog2는 품질 검사 보류 2회와 생성 0건 1회였는데
+    연속 0건 3회로 판정됐습니다(AIOPS-122)."""
+    c = _blog2_check(tmp_path, monkeypatch, [
+        _run("2026-11-30T12:33:55+09:00", "idle"),
+        _run("2026-11-30T12:33:54+09:00", "held", pending=3),
+        _run("2026-11-29T12:04:39+09:00", "held", pending=1),
+        _run("2026-11-28T12:59:43+09:00", "published", uploaded=1),
+    ])
+    assert (c["status"], c["zeroStreak"], c["heldStreak"]) == ("ok", 1, 2)
+
+
+def test_zero_runs_without_hold_still_alert(tmp_path, monkeypatch):
+    """보류가 아닌 0건이 2회 이어지면, 사이에 보류가 끼어 있어도 계속 잡습니다."""
+    c = _blog2_check(tmp_path, monkeypatch, [
+        _run("2026-11-30T12:00:00+09:00", "idle"),
+        _run("2026-11-29T18:00:00+09:00", "held", pending=1),
+        _run("2026-11-29T12:00:00+09:00", "idle"),
+        _run("2026-11-28T12:00:00+09:00", "published", uploaded=1),
+    ])
+    assert (c["status"], c["zeroStreak"], c["heldStreak"]) == ("zero_streak", 2, 1)
+

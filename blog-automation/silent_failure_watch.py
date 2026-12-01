@@ -13,7 +13,8 @@
      정해진 시간보다 오래됐는지. 기준은 그 파일을 쓰는 워크플로 예약 주기의
      2배(매일 → 48시간, 매주 → 8일)입니다.
   2. 블로그별 발행 — docs/data/runs.json 의 블로그별 마지막 실행이 48시간을
-     넘었는지, 최근 실행이 연속으로 0건(발행 없음)인지.
+     넘었는지, 최근 실행이 연속으로 0건(발행 없음)인지. 품질 검사 보류(held)
+     실행은 연속 0건에 세지 않고 heldStreak으로 따로 적습니다.
   3. 최근 실행 오류 — 최근 7일 실행 중 errors > 0.
 
 이 도구는 GitHub Actions 위에서 돌므로, Actions 전체가 꺼지면 이 도구도 돌지
@@ -38,6 +39,7 @@ import sys
 from datetime import datetime, timedelta, timezone
 
 import post_sources
+from dashboard_exporter import outcome_of_run
 
 logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(message)s")
 logger = logging.getLogger(__name__)
@@ -120,16 +122,23 @@ def check_runs(now: datetime) -> list[dict]:
             out.append({"kind": "runs", "blogId": blog, "status": "no_runs"})
             continue
         last = parse_ts(mine[0]["runAt"])
-        streak = 0
+        # 마지막 발행 이후의 실행 중 품질 보류(held: 생성됐지만 검토 대기, 오류 0)는
+        # 따로 세고 streak에서 뺍니다(AIOPS-122, 2026-11-30 blog2). 보류는 streak를
+        # 끊지도 않습니다. 오류가 있는 실행(failed)과 48시간 무실행(stale)은 그대로 잡힙니다.
+        streak = held_streak = 0
         for r in mine:
             if (r.get("bloggerUploaded") or 0) > 0:
                 break
+            if outcome_of_run(r) == "held":
+                held_streak += 1
+                continue
             streak += 1
         recent_err = [r for r in mine if now - parse_ts(r["runAt"]) <= 7 * DAY and (r.get("errors") or 0) > 0]
         age = now - last
         status = "stale" if age > RUN_MAX_AGE else "zero_streak" if streak >= ZERO_STREAK else "ok"
         out.append({"kind": "runs", "blogId": blog, "lastRunAt": last.isoformat(),
                     "ageHours": round(age.total_seconds() / 3600, 1), "zeroStreak": streak,
+                    "heldStreak": held_streak,
                     "lastOutcome": mine[0].get("outcome", ""), "errors7d": len(recent_err),
                     "status": status})
     return out

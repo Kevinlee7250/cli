@@ -286,12 +286,6 @@ def run(apply_changes: bool, expire_days: int, revalidate_limit: int) -> dict:
 
 
 def main() -> int:
-    # [임시] AIOPS-123 교체 원고 5편 재채점 (오너 승인 2026-12-03 19:35) — 실행 직후 원복
-    try:
-        import aiops123_rescore
-        return aiops123_rescore.main()
-    except ImportError:
-        pass
     parser = argparse.ArgumentParser(description="검토 대기 글 정리·재검증")
     parser.add_argument("--apply", action="store_true", help="실제로 파일에 반영 (기본: 리포트만)")
     parser.add_argument("--expire-days", type=int, default=DEFAULT_EXPIRE_DAYS,

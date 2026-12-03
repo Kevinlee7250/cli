@@ -1,115 +1,3 @@
-2026-12-01 10:26:51,155 [WARNING] dotenv.main — python-dotenv could not parse statement starting at line 34
-2026-12-01 10:26:51,159 [INFO] adsense_validator —   🖼️ 출처 표기 동기화 1건
-2026-12-01 10:26:51,531 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-01 10:29:04,170 [INFO] adsense_validator — 자동 수정 완료 — 글자 수: 3287자 → 4342자 (+1055자)
-2026-12-01 10:29:04,170 [INFO] main —   🔧 자동 수정 완료 — 재검증 시작
-2026-12-01 10:29:04,601 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-01 10:29:22,974 [INFO] adsense_validator — AdSense 검증 ✅ [UPLOAD] 점수: 84/100 — '2026 연말 개봉 영화 추천 후기 종합 비교'
-2026-12-01 10:29:22,974 [INFO] adsense_validator —   ⚠️ 광고 배치 적합성: 광고 슬롯 0개로 정책 위반은 아니나 수익화 목적상 광고가 전혀 배치되지 않아 비효율적
-2026-12-01 10:29:22,974 [INFO] adsense_validator —   ⚠️ 이미지 정책: '자체 제작 이미지' 1건 언급되나 alt텍스트·출처 세부사항 불명확, 전반적 이미지 정보 부족
-2026-12-01 10:29:22,974 [INFO] adsense_validator —   ⚠️ AI 생성 의심도: '~습니다'체 일관 반복과 '다음 작품은 ~ 짚어보겠습니다' 식 전환 문구 패턴이 AI 생성 흔적을 다소 드러냄
-2026-12-01 10:29:22,974 [INFO] main —   ✅ 자동 수정 후 AdSense 통과 (점수: 67 → 84/100)
-2026-12-01 10:29:22,974 [INFO] main —   ✅ AdSense 검증 통과 (점수: 84/100) — 업로드
-2026-12-01 10:29:23,338 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-01 10:30:10,474 [WARNING] final_editor —   ⚠️ 경험 주장 제목이라 교체하지 않음: '2026 연말 개봉 영화 추천 솔직 후기 비교 총정리'
-2026-12-01 10:30:10,474 [INFO] final_editor —   ✏️ 메타 설명 교정 (123자)
-2026-12-01 10:30:10,474 [INFO] final_editor —   ✅ 3차 최종 편집 완료 — 제목·메타설명·슬러그를 글자 수 기준에 맞게 정리하고, 긴 문단을 모바일 친화적으로 분할했으며, 이미지 3종의 위치와 구체적 alt 텍스트, 내부링크 주제, 참고자료 출처를 명확히 정리했습니다.
-2026-12-01 10:30:10,597 [INFO] related_posts — 내려간 글 3편을 관련 포스트 후보에서 제외
-2026-12-01 10:30:10,599 [INFO] related_posts — 관련 포스트 3개 섹션 생성
-2026-12-01 10:30:10,599 [INFO] blogger_uploader — 업로드 대상 블로그: HOGU What? (blog_id=4782599180249292575)
-2026-12-01 10:30:11,575 [INFO] blogger_uploader — 업로드 성공: https://www.hoguwhat.com/2026/12/2026.html
-2026-12-01 10:30:11,586 [INFO] main —   ✅ 업로드 성공: https://www.hoguwhat.com/2026/12/2026.html
-2026-12-01 10:30:11,589 [INFO] main —   📱 소셜 콘텐츠 스위치 꺼짐 — 생성 건너뜀
-2026-12-01 10:30:11,594 [WARNING] dotenv.main — python-dotenv could not parse statement starting at line 34
-2026-12-01 10:30:11,595 [INFO] comment_manager — 
-🌱 씨앗 댓글 작성: '2026 연말 개봉 영화 추천 후기 종합 비교'
-2026-12-01 10:30:12,185 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-01 10:30:14,573 [INFO] comment_manager —   생성된 댓글: 《폭설》처럼 인물 관계가 복잡하게 얽히는 영화는 개봉 초반보다 2주차쯤 보시는 것도 팁이에요. 스포 없는 후기들이 더 많이 쌓여서 내 취향에 맞...
-2026-12-01 10:33:14,726 [WARNING] comment_manager —   ⚠️ 댓글 게시 실패 [404]: <!DOCTYPE html>
-<html lang=en>
-  <meta charset=utf-8>
-  <meta name=viewport content="initial-scale=1, minimum-scale=1, width=device-width">
-  <title>Error 404 (Not Found)!!1</title>
-  <style>
-    *{ma — 큐잉
-2026-12-01 10:33:14,727 [INFO] comment_manager —   📥 댓글 큐잉: pending_comments.json (1개)
-2026-12-01 10:33:14,727 [INFO] main — 
-============================================================
-2026-12-01 10:33:14,727 [INFO] main — [HOGU What?] 완료: 성공 1개 / 실패 0개
-2026-12-01 10:33:14,727 [INFO] main — ============================================================
-2026-12-01 10:33:14,739 [INFO] dashboard_exporter — 실행 이력 저장 완료 (총 190개)
-2026-12-01 10:33:14,744 [INFO] dashboard_exporter — 분석 필드 유지: 58/59개 (등급·조회수·수익)
-2026-12-01 10:33:14,756 [INFO] dashboard_exporter —   시리즈: 50개 내보내기 완료
-2026-12-01 10:33:14,807 [INFO] dashboard_exporter —   SNS 데이터: 50개 내보내기 완료
-2026-12-01 10:33:15,155 [INFO] gsc_fetcher — GSC 데이터 수집 완료: 0개 쿼리 / 0개 카테고리
-2026-12-01 10:33:15,497 [INFO] gsc_fetcher — GSC 데이터 수집 완료: 0개 쿼리 / 0개 카테고리
-2026-12-01 10:33:15,498 [INFO] gsc_fetcher — GSC 대시보드 데이터 저장: /home/runner/work/cli/cli/blog-automation/../docs/data/gsc.json
-2026-12-01 10:33:15,500 [INFO] dashboard_exporter —   학습 이력: 12주 내보내기 완료
-2026-12-01 10:33:15,503 [INFO] dashboard_exporter —   수리 이력: 50건 내보내기 완료
-2026-12-01 10:33:15,518 [INFO] post_manager —   포스트 레지스트리: 전체 300개 (게시 258 / 실패 0 / 대기 25)
-2026-12-01 10:33:15,518 [INFO] dashboard_exporter — 대시보드 데이터 내보내기 완료 → /home/runner/work/cli/cli/blog-automation/../docs/data
-2026-12-01 10:33:15,518 [INFO] dashboard_exporter —   포스트: 59개 / 실행 이력: 120개 / 블로그: 3개
-2026-12-01 10:33:15,518 [INFO] main — 대시보드 데이터 업데이트 완료
-2026-12-01 10:33:15,519 [INFO] main — 발행 요약: 게시 1건 / 검토 대기 0건 / 실패 0건
-2026-12-01 10:34:11,468 [WARNING] dotenv.main — python-dotenv could not parse statement starting at line 34
-2026-12-01 10:34:12,412 [INFO] main — ============================================================
-2026-12-01 10:34:12,412 [INFO] main — [HOGU 여행,스포츠,연예] 블로그 자동화 시작: 2026-12-01 10:34:12
-2026-12-01 10:34:12,412 [INFO] main — ============================================================
-2026-12-01 10:34:12,424 [INFO] keyword_collector — 타 블로그 최근 키워드 6개 중복 방지 코퍼스 합류
-2026-12-01 10:34:12,424 [INFO] keyword_collector — 포스팅 이력 코퍼스: 184개 항목 로드 (blog_id=blog2 중복 방지 기준)
-2026-12-01 10:34:12,474 [INFO] keyword_collector — 행사가 지난 시즌 예약 키워드 21개 제외: ['2026 추석 연휴 볼만한 영화 추천 방법', '10월 신작 드라마 OTT 비교 정리', '2026 가을 드라마 편성표 추천']...
-2026-12-01 10:34:16,955 [INFO] keyword_collector — Naver 실시간 뉴스 헤드라인 수집: 60개
-2026-12-01 10:34:25,371 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-01 10:34:25,380 [INFO] keyword_collector — Naver 뉴스 → 블로그 키워드 변환: 4개
-2026-12-01 10:34:25,380 [INFO] keyword_collector — 네이버 실시간 뉴스 키워드: 4개
-2026-12-01 10:34:26,299 [INFO] gsc_fetcher — GSC 데이터 수집 완료: 0개 쿼리 / 0개 카테고리
-2026-12-01 10:34:26,300 [INFO] gsc_fetcher — GSC 고성과 카테고리 순위: []
-2026-12-01 10:34:26,301 [INFO] keyword_collector — 시간대 기반 주제 우선순위 적용: evening → drama
-2026-12-01 10:34:26,314 [INFO] keyword_collector — 유사 주제 제외 13개: ['호텔 AI 컨시어지 서비스 추천 2026', '가을 단풍 골프장 베스트 코스 추천', '12월 마트 할인 정보 총정리 이마트 롯데아울렛', 'OTT 구독료 비교 2026 SK브로드밴드 Btv맥스', '제주도 여행 현지인처럼 즐기는 방법 솔직 후기']
-2026-12-01 10:34:26,317 [INFO] keyword_collector —   [fallback] 2개: ['통영 여행 2박3일 실제 여행 경비 공개', '태국 방콕 처음 가는 사람이 꼭 알아야 할 것']
-2026-12-01 10:34:26,317 [INFO] keyword_collector — 최종 선정 키워드 2개: ['통영 여행 2박3일 실제 여행 경비 공개', '태국 방콕 처음 가는 사람이 꼭 알아야 할 것']
-2026-12-01 10:34:26,317 [INFO] main — 수집된 키워드 2개: ['통영 여행 2박3일 실제 여행 경비 공개', '태국 방콕 처음 가는 사람이 꼭 알아야 할 것']
-2026-12-01 10:34:26,322 [INFO] main — 자동 시리즈 대기 중 (마지막 시리즈 1일 전, 6일 후 활성화)
-2026-12-01 10:34:26,322 [INFO] main — 단독 포스트 대상 키워드 1개: ['통영 여행 2박3일 실제 여행 경비 공개']
-2026-12-01 10:34:26,330 [INFO] main — 
-[1/1] 키워드: '통영 여행 2박3일 실제 여행 경비 공개'
-2026-12-01 10:34:26,330 [INFO] content_generator — 포스트 생성 중: '통영 여행 2박3일 실제 여행 경비 공개'
-2026-12-01 10:34:30,844 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-01 10:34:30,845 [INFO] research_collector — 검색 의도: 통영 2박3일 여행 실제 비용을 구체적으로 알고 예산을 계획하려는 의도
-2026-12-01 10:34:39,548 [INFO] research_collector — 자료 조사: 8개 수집 (신뢰 도메인 3개) — '통영 여행 2박3일 실제 여행 경비 공개'
-2026-12-01 10:34:56,271 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-01 10:34:56,272 [INFO] evidence_builder — 자료팩 생성: 사실 4개 — '통영 여행 2박3일 실제 여행 경비 공개'
-2026-12-01 10:34:57,324 [WARNING] urllib3.connection — Failed to parse headers (url=https://jigutour.co.kr:443/itemview.html?tid=551053): [MissingHeaderBodySeparatorDefect()], unparsed data: 'P3P : CP="ALL CURa ADMa DEVa TAIa OUR BUS IND PHY ONL UNI PUR FIN COM NAV INT DEM CNT STA POL HEA PRE LOC OTC"\r\nLast-Modified: Tue, 01 Dec 2026 10:34:57 GMT\r\nCache-Control: post-check=0, pre-check=0\r\nContent-Encoding: gzip\r\n\r\n'
-Traceback (most recent call last):
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/urllib3/connection.py", line 641, in getresponse
-    assert_header_parsing(httplib_response.msg)
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/urllib3/util/response.py", line 88, in assert_header_parsing
-    raise HeaderParsingError(defects=defects, unparsed_data=unparsed_data)
-urllib3.exceptions.HeaderParsingError: [MissingHeaderBodySeparatorDefect()], unparsed data: 'P3P : CP="ALL CURa ADMa DEVa TAIa OUR BUS IND PHY ONL UNI PUR FIN COM NAV INT DEM CNT STA POL HEA PRE LOC OTC"\r\nLast-Modified: Tue, 01 Dec 2026 10:34:57 GMT\r\nCache-Control: post-check=0, pre-check=0\r\nContent-Encoding: gzip\r\n\r\n'
-2026-12-01 10:35:03,887 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-01 10:35:03,888 [INFO] source_validator — 출처 검증: 2/4개 통과, 등급 분포 {'X': 2, 'C': 1, 'B': 1}
-2026-12-01 10:35:03,889 [INFO] evidence_builder — 자료팩: 중요 사실 1개 제외 (A/B 등급 출처 없음)
-2026-12-01 10:35:03,889 [INFO] content_generator —   AI 제공자: CLAUDE (시도 1/3)
-2026-12-01 10:35:03,894 [WARNING] config — anthropic SDK가 'temperature' 인자를 받지 않아 제외하고 재시도합니다
-2026-12-01 10:35:04,390 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-01 10:36:50,526 [INFO] content_generator —   📌 핵심 요약 박스 삽입
-2026-12-01 10:36:50,990 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-01 10:37:13,880 [WARNING] content_generator — 팩트체크 치환이 중복 문구 생성 — 건너뜀: '연합뉴스가 보도한 내용을 보면'
-2026-12-01 10:37:13,880 [WARNING] content_generator — 팩트체크 치환이 중복 문구 생성 — 건너뜀: '40만원대 중반에서 60만원대 초반 사이로 폭이 넓게 나오는데'
-2026-12-01 10:37:13,880 [WARNING] content_generator — 팩트체크 치환이 중복 문구 생성 — 건너뜀: '2명 기준 6만원 이상으로 올라갈 수 있다는 후기가 많습니다'
-2026-12-01 10:37:13,880 [INFO] content_generator — 팩트체크: 이슈 4건 발견, 1건 자동 수정 적용
-2026-12-01 10:37:13,880 [INFO] content_generator — 이미지 계획 2건 사용: ['Tongyeong Dongpirang mural village', 'travel budget notebook receipts']
-2026-12-01 10:37:14,577 [INFO] image_fetcher — 이미지 수집 성공: 'Tongyeong Dongpirang mural village' → 제목='windmill / ocean / glow / in the evening' (관련성=0.25)
-2026-12-01 10:37:15,266 [INFO] image_fetcher — 이미지 수집 성공: 'travel budget notebook receipts' → 제목='notepad / glasses / travel / planning / ' (관련성=0.25)
-2026-12-01 10:37:16,976 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-01 10:37:17,777 [INFO] image_mirror — 🖼️ 이미지 자체 호스팅 2장 (docs/images)
-2026-12-01 10:37:17,777 [INFO] content_generator — 이미지 2장 수집 완료 (최소 1 / 최대 3)
-2026-12-01 10:37:17,782 [INFO] content_generator — 이미지 2개 본문 삽입 완료
-2026-12-01 10:37:17,783 [INFO] content_generator — 포스트 생성 완료: '통영 여행 2박3일 경비, 실제로 얼마나 드는지 항목별로 정리' (2652자, 이미지 2개)
-2026-12-01 10:37:18,222 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-01 10:37:40,626 [WARNING] config — 응답이 max_tokens로 잘림 — 이어쓰기 요청
-2026-12-01 10:37:41,017 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-01 10:37:42,229 [INFO] adsense_validator — AdSense 검증 ✅ [UPLOAD] 점수: 90/100 — '통영 여행 2박3일 경비, 실제로 얼마나 드는지 항목별로 정리'
 2026-12-01 10:37:42,229 [INFO] adsense_validator —   ⚠️ 이미지 정책: Pixabay 라이선스 출처는 명확하나 alt 텍스트 적용 여부 본문상 확인 불가
 2026-12-01 10:37:42,230 [INFO] adsense_validator —   ⚠️ AI 생성 의심도: '~라는 후기가 많습니다/평가가 많습니다' 식 반복 어구와 핵심요약 박스 중복 등 정형화된 AI 합성 패턴이 보임
 2026-12-01 10:37:42,232 [INFO] internal_linker — 내부 링크 후보 5개 발견
@@ -610,3 +498,113 @@ urllib3.exceptions.HeaderParsingError: [MissingHeaderBodySeparatorDefect()], unp
 2026-12-02 17:58:50,501 [INFO] main —   - [blog2] HOGU 여행,스포츠,연예
 2026-12-02 17:58:50,501 [INFO] main —   - [blog3] 금융NEWS
 2026-12-02 17:58:50,505 [INFO] main — 오늘 처리할 발행 예약 편이 없습니다
+2026-12-03 21:18:59,822 [WARNING] dotenv.main — python-dotenv could not parse statement starting at line 34
+2026-12-03 21:19:01,163 [INFO] main — ============================================================
+2026-12-03 21:19:01,163 [INFO] main — [HOGU What?] 블로그 자동화 시작: 2026-12-03 21:19:01
+2026-12-03 21:19:01,163 [INFO] main — ============================================================
+2026-12-03 21:19:01,178 [INFO] keyword_collector — 타 블로그 최근 키워드 6개 중복 방지 코퍼스 합류
+2026-12-03 21:19:01,178 [INFO] keyword_collector — 포스팅 이력 코퍼스: 167개 항목 로드 (blog_id=blog1 중복 방지 기준)
+2026-12-03 21:19:01,194 [INFO] keyword_collector — 행사가 지난 시즌 예약 키워드 21개 제외: ['2026 추석 연휴 볼만한 영화 추천 방법', '10월 신작 드라마 OTT 비교 정리', '2026 가을 드라마 편성표 추천']...
+2026-12-03 21:19:01,194 [INFO] keyword_collector — 시즌 예약 키워드 7개 로드 (blog=blog1): ['겨울방학 가족 영화 저렴하게 보는 법', '연말영화시즌 드라마 추천 베스트5', '2026 크리스마스 영화 예매 꿀팁 후기']...
+2026-12-03 21:19:05,503 [INFO] keyword_collector — Naver 실시간 뉴스 헤드라인 수집: 40개
+2026-12-03 21:19:11,260 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-03 21:19:11,270 [INFO] keyword_collector — Naver 뉴스 → 블로그 키워드 변환: 4개
+2026-12-03 21:19:11,270 [INFO] keyword_collector — 네이버 실시간 뉴스 키워드: 4개
+2026-12-03 21:19:11,601 [INFO] keyword_collector — 고CPC 키워드 1개 주입 (blog_id=blog1): ['드라마 OST 저작권 유튜브 사용 가능 여부 직접 확인']
+2026-12-03 21:19:12,285 [INFO] gsc_fetcher — GSC 데이터 수집 완료: 0개 쿼리 / 0개 카테고리
+2026-12-03 21:19:12,286 [INFO] gsc_fetcher — GSC 고성과 카테고리 순위: []
+2026-12-03 21:19:12,287 [INFO] keyword_collector — 시간대 기반 주제 우선순위 적용: morning → travel
+2026-12-03 21:19:12,292 [INFO] keyword_collector —   [naver_realtime] 2개: ['엔저 시대 일본 여행 경비 절약하는 방법 2026', '연말연시 해외여행 항공권 호텔 할인 정보 총정리']
+2026-12-03 21:19:12,292 [INFO] keyword_collector — 최종 선정 키워드 2개: ['엔저 시대 일본 여행 경비 절약하는 방법 2026', '연말연시 해외여행 항공권 호텔 할인 정보 총정리']
+2026-12-03 21:19:12,292 [INFO] main — 수집된 키워드 2개: ['엔저 시대 일본 여행 경비 절약하는 방법 2026', '연말연시 해외여행 항공권 호텔 할인 정보 총정리']
+2026-12-03 21:19:12,297 [INFO] main — 자동 시리즈 대기 중 (마지막 시리즈 6일 전, 1일 후 활성화)
+2026-12-03 21:19:12,298 [INFO] main — 단독 포스트 대상 키워드 1개: ['엔저 시대 일본 여행 경비 절약하는 방법 2026']
+2026-12-03 21:19:12,308 [INFO] main — 
+[1/1] 키워드: '엔저 시대 일본 여행 경비 절약하는 방법 2026'
+2026-12-03 21:19:12,308 [INFO] content_generator — 포스트 생성 중: '엔저 시대 일본 여행 경비 절약하는 방법 2026'
+2026-12-03 21:19:19,781 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-03 21:19:19,782 [INFO] research_collector — 검색 의도: 엔저 상황에서 2026년 일본 여행 시 환율 이점을 활용해 경비를 절약하는 구체적인 방법을 찾고자 함
+2026-12-03 21:19:47,243 [INFO] research_collector — 자료 조사: 8개 수집 (신뢰 도메인 5개) — '엔저 시대 일본 여행 경비 절약하는 방법 2026'
+2026-12-03 21:19:56,233 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-03 21:19:56,234 [INFO] evidence_builder — 자료팩 생성: 사실 5개 — '엔저 시대 일본 여행 경비 절약하는 방법 2026'
+2026-12-03 21:20:13,526 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-03 21:20:13,527 [INFO] source_validator — 출처 검증: 1/5개 통과, 등급 분포 {'C': 1, 'X': 4}
+2026-12-03 21:20:13,529 [INFO] evidence_builder — 자료팩: 중요 사실 1개 제외 (A/B 등급 출처 없음)
+2026-12-03 21:20:13,530 [INFO] content_generator —   AI 제공자: CLAUDE (시도 1/3)
+2026-12-03 21:20:13,534 [WARNING] config — anthropic SDK가 'temperature' 인자를 받지 않아 제외하고 재시도합니다
+2026-12-03 21:20:14,109 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-03 21:21:38,992 [INFO] content_generator —   📌 핵심 요약 박스 삽입
+2026-12-03 21:21:39,622 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-03 21:21:50,804 [INFO] content_generator — 팩트체크: 이슈 2건 발견, 2건 자동 수정 적용
+2026-12-03 21:21:50,804 [INFO] content_generator — 이미지 계획 2건 사용: ['japan airport currency exchange', 'travel card japanese yen']
+2026-12-03 21:21:51,016 [INFO] image_fetcher — 이미지 수집 성공: 'japan airport currency exchange' → 제목='airport / tokyo / haneda / ana / jet / t' (관련성=0.50)
+2026-12-03 21:21:51,364 [INFO] image_fetcher — 이미지 수집 성공: 'travel card japanese yen' → 제목='kimono / girls / japan / japanese / trav' (관련성=0.50)
+2026-12-03 21:21:54,392 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-03 21:21:54,393 [INFO] image_fetcher — 이미지 관련성 검증: 관련 이미지 없음 — 전체 제거
+2026-12-03 21:21:54,393 [INFO] image_fetcher — IMGBB_API_KEY 없음 — AI 생성 이미지 호스팅 불가, SVG 썸네일로 폴백
+2026-12-03 21:21:54,393 [INFO] image_fetcher — 제목 썸네일 생성: '엔저 시대 일본 여행 경비 절약법 2026' (data URI, 978B)
+2026-12-03 21:21:54,451 [INFO] image_mirror — 🖼️ 이미지 자체 호스팅 1장 (docs/images)
+2026-12-03 21:21:54,451 [INFO] content_generator — 이미지 1장 수집 완료 (최소 1 / 최대 3)
+2026-12-03 21:21:54,456 [INFO] content_generator — 이미지 1개 본문 삽입 완료
+2026-12-03 21:21:54,457 [INFO] content_generator — 포스트 생성 완료: '엔저 시대 일본 여행 경비 절약법 2026' (3111자, 이미지 1개)
+2026-12-03 21:21:55,089 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-03 21:22:14,970 [INFO] adsense_validator — AdSense 검증 ✅ [UPLOAD] 점수: 90/100 — '엔저 시대 일본 여행 경비 절약법 2026'
+2026-12-03 21:22:14,970 [INFO] adsense_validator —   ⚠️ 이미지 정책: 이미지 1개만 언급되고 '직접 제작'으로 저작권 문제는 없으나 수량이 적고 alt텍스트 정보 불명확
+2026-12-03 21:22:14,970 [INFO] adsense_validator —   ⚠️ AI 생성 의심도: '~라는 후기가 많습니다', '정리하면 아래와 같습니다' 등 유사 문구 반복 및 단계별 나열 패턴이 다소 기계적
+2026-12-03 21:22:14,973 [INFO] internal_linker — 내부 링크 후보 5개 발견
+2026-12-03 21:22:14,976 [INFO] internal_linker —   [1/5] '트래블로그' -> https://www.hoguwhat.com/2026/11/0.html
+2026-12-03 21:22:14,978 [INFO] internal_linker —   [2/5] '서비스' -> https://hogugolfntraval.blogspot.com/2026/11/ai-2026.html
+2026-12-03 21:22:14,981 [INFO] internal_linker — 내부 링크 2개 삽입 완료
+2026-12-03 21:22:14,981 [INFO] main —   제목: 엔저 시대 일본 여행 경비 절약법 2026
+2026-12-03 21:22:14,981 [INFO] main —   이미지: 1개 삽입
+2026-12-03 21:22:14,981 [INFO] main —   글자 수: 3111자
+2026-12-03 21:22:15,466 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-03 21:22:33,189 [INFO] adsense_validator — AdSense 검증 ✅ [UPLOAD] 점수: 84/100 — '엔저 시대 일본 여행 경비 절약법 2026'
+2026-12-03 21:22:33,189 [INFO] adsense_validator —   ⚠️ 구조 및 가독성: H2 6개로 기준 충족하나 1~5단계가 구분 없이 한 단락에 몰려있어 가독성 저하
+2026-12-03 21:22:33,189 [INFO] adsense_validator —   ⚠️ 이미지 정책: 이미지 1장('직접 제작' 표기)만 있고 alt텍스트 여부 불명확, 3100자 분량 대비 이미지 부족
+2026-12-03 21:22:33,189 [INFO] adsense_validator —   ⚠️ AI 생성 의심도: 단계별/표 형식의 정형화된 구조와 '~살펴보겠습니다' 같은 전형적 전환구가 반복되어 AI 작성 패턴이 다소 느껴짐
+2026-12-03 21:22:33,189 [INFO] main —   ✅ AdSense 검증 통과 (점수: 84/100) — 업로드
+2026-12-03 21:22:33,707 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-03 21:23:42,258 [WARNING] config — 응답이 max_tokens로 잘림 — 이어쓰기 요청
+2026-12-03 21:23:42,886 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-03 21:24:40,623 [WARNING] config — 응답이 max_tokens로 잘림 — 이어쓰기 요청
+2026-12-03 21:24:41,182 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-03 21:25:16,929 [WARNING] final_editor —   ⚠️ 3차 최종 편집 건너뜀 (무시): 'list' object has no attribute 'get'
+2026-12-03 21:25:17,047 [INFO] related_posts — 내려간 글 3편을 관련 포스트 후보에서 제외
+2026-12-03 21:25:17,048 [INFO] related_posts — 관련 포스트 3개 섹션 생성
+2026-12-03 21:25:17,049 [INFO] blogger_uploader — ⚠️ 고위험(YMYL) 주제 업로드: '엔저 시대 일본 여행 경비 절약하는 방법 2026' — 면책·팩트체크 확인 권장
+2026-12-03 21:25:17,049 [INFO] blogger_uploader — 업로드 대상 블로그: HOGU What? (blog_id=4782599180249292575)
+2026-12-03 21:25:17,746 [INFO] blogger_uploader — 업로드 성공: https://www.hoguwhat.com/2026/12/2026_0129338447.html
+2026-12-03 21:25:17,756 [INFO] main —   ✅ 업로드 성공: https://www.hoguwhat.com/2026/12/2026_0129338447.html
+2026-12-03 21:25:17,760 [INFO] main —   📱 소셜 콘텐츠 스위치 꺼짐 — 생성 건너뜀
+2026-12-03 21:25:17,766 [WARNING] dotenv.main — python-dotenv could not parse statement starting at line 34
+2026-12-03 21:25:17,769 [INFO] comment_manager — 
+🌱 씨앗 댓글 작성: '엔저 시대 일본 여행 경비 절약법 2026'
+2026-12-03 21:25:18,785 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-03 21:25:21,576 [INFO] comment_manager —   생성된 댓글: 한 가지 팁 더 드리자면, 편의점 ATM(세븐일레븐, 로손)에서 해외카드로 엔화 인출할 때 수수료랑 환율 우대가 트래블카드보다 불리한 경우가 많...
+2026-12-03 21:28:21,719 [WARNING] comment_manager —   ⚠️ 댓글 게시 실패 [404]: <!DOCTYPE html>
+<html lang=en>
+  <meta charset=utf-8>
+  <meta name=viewport content="initial-scale=1, minimum-scale=1, width=device-width">
+  <title>Error 404 (Not Found)!!1</title>
+  <style>
+    *{ma — 큐잉
+2026-12-03 21:28:21,720 [INFO] comment_manager —   📥 댓글 큐잉: pending_comments.json (1개)
+2026-12-03 21:28:21,720 [INFO] main — 
+============================================================
+2026-12-03 21:28:21,721 [INFO] main — [HOGU What?] 완료: 성공 1개 / 실패 0개
+2026-12-03 21:28:21,721 [INFO] main — ============================================================
+2026-12-03 21:28:21,797 [INFO] dashboard_exporter — 실행 이력 저장 완료 (총 196개)
+2026-12-03 21:28:21,801 [INFO] dashboard_exporter — 분석 필드 유지: 53/60개 (등급·조회수·수익)
+2026-12-03 21:28:21,812 [INFO] dashboard_exporter —   시리즈: 50개 내보내기 완료
+2026-12-03 21:28:21,820 [INFO] dashboard_exporter —   SNS 데이터: 50개 내보내기 완료
+2026-12-03 21:28:22,473 [INFO] gsc_fetcher — GSC 데이터 수집 완료: 0개 쿼리 / 0개 카테고리
+2026-12-03 21:28:23,177 [INFO] gsc_fetcher — GSC 데이터 수집 완료: 0개 쿼리 / 0개 카테고리
+2026-12-03 21:28:23,178 [INFO] gsc_fetcher — GSC 대시보드 데이터 저장: /home/runner/work/cli/cli/blog-automation/../docs/data/gsc.json
+2026-12-03 21:28:23,181 [INFO] dashboard_exporter —   학습 이력: 12주 내보내기 완료
+2026-12-03 21:28:23,184 [INFO] dashboard_exporter —   수리 이력: 50건 내보내기 완료
+2026-12-03 21:28:23,196 [INFO] post_manager —   포스트 레지스트리: 전체 300개 (게시 258 / 실패 0 / 대기 26)
+2026-12-03 21:28:23,196 [INFO] dashboard_exporter — 대시보드 데이터 내보내기 완료 → /home/runner/work/cli/cli/blog-automation/../docs/data
+2026-12-03 21:28:23,196 [INFO] dashboard_exporter —   포스트: 60개 / 실행 이력: 120개 / 블로그: 3개
+2026-12-03 21:28:23,197 [INFO] main — 대시보드 데이터 업데이트 완료
+2026-12-03 21:28:23,197 [INFO] main — 발행 요약: 게시 1건 / 검토 대기 0건 / 실패 0건

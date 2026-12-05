@@ -1,118 +1,3 @@
-2026-12-04 10:54:59,032 [INFO] keyword_collector — 최종 선정 키워드 2개: ['겨울방학 가족 영화 저렴하게 보는 법', '연말영화시즌 드라마 추천 베스트5']
-2026-12-04 10:54:59,032 [INFO] main — 수집된 키워드 2개: ['겨울방학 가족 영화 저렴하게 보는 법', '연말영화시즌 드라마 추천 베스트5']
-2026-12-04 10:54:59,039 [INFO] main — 자동 시리즈 조건 충족 (마지막 시리즈: 7일 전)
-2026-12-04 10:55:02,023 [INFO] keyword_collector — 드라마 뉴스 헤드라인 수집: 40개
-2026-12-04 10:55:05,676 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-04 10:55:05,677 [INFO] keyword_collector — 화제 드라마 감지: ['구기동 프렌즈2', '보스의 노골적 취향', '재혼황후']
-2026-12-04 10:55:05,678 [INFO] main — [자동 드라마 시리즈] '구기동 프렌즈2' 감지 — 리뷰 시리즈 기획 시작
-2026-12-04 10:55:10,070 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-04 10:55:10,071 [INFO] series_planner — 드라마 시리즈 기획 완료: '구기동 프렌즈2 드라마 리뷰 시리즈' 3편
-2026-12-04 10:55:10,071 [INFO] main — [자동 시리즈] '구기동 프렌즈2' 3편 기획 시작 (이후 단독 포스트 0개)
-2026-12-04 10:55:10,071 [INFO] main — ============================================================
-2026-12-04 10:55:10,071 [INFO] main — [HOGU What?] 시리즈 모드 시작: '구기동 프렌즈2' 3편
-2026-12-04 10:55:10,071 [INFO] main — ============================================================
-2026-12-04 10:55:10,075 [INFO] main — 시리즈 기획 완료: '구기동 프렌즈2 드라마 리뷰 시리즈'
-2026-12-04 10:55:10,075 [INFO] main —   편 1: 구기동 프렌즈2 첫인상 솔직 리뷰
-2026-12-04 10:55:10,075 [INFO] main —   편 2: 구기동 프렌즈2 등장인물 완벽 분석
-2026-12-04 10:55:10,075 [INFO] main —   편 3: 구기동 프렌즈2 결말 총평 및 별점
-2026-12-04 10:55:10,075 [INFO] main — 
---- [1/3편] '구기동 프렌즈2 첫인상 리뷰' 생성 중 ---
-2026-12-04 10:55:10,075 [INFO] content_generator — 시리즈 포스트 생성: '구기동 프렌즈2 첫인상 리뷰' (1/3편)
-2026-12-04 10:55:15,764 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-04 10:55:15,765 [INFO] research_collector — 검색 의도: 구기동 프렌즈2 매장(또는 제품)의 첫 방문/첫 사용 경험과 전반적인 느낌이 궁금해서 검색
-2026-12-04 10:55:36,018 [INFO] research_collector — 자료 조사: 8개 수집 (신뢰 도메인 1개) — '구기동 프렌즈2 첫인상 리뷰'
-2026-12-04 10:55:55,922 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-04 10:55:55,923 [INFO] evidence_builder — 자료팩 생성: 사실 4개 — '구기동 프렌즈2 첫인상 리뷰'
-2026-12-04 10:56:01,651 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-04 10:56:01,652 [INFO] source_validator — 출처 검증: 1/4개 통과, 등급 분포 {'X': 3, 'D': 1}
-2026-12-04 10:56:01,654 [INFO] evidence_builder — 자료팩: 중요 사실 1개 제외 (A/B 등급 출처 없음)
-2026-12-04 10:56:01,654 [INFO] content_generator —   AI 제공자: CLAUDE (시도 1/3)
-2026-12-04 10:56:01,660 [WARNING] config — anthropic SDK가 'temperature' 인자를 받지 않아 제외하고 재시도합니다
-2026-12-04 10:56:02,025 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-04 10:57:34,022 [WARNING] content_generator — JSON 자동 복구 후 파싱 성공
-2026-12-04 10:57:34,023 [INFO] content_generator —   📌 핵심 요약 박스 삽입
-2026-12-04 10:57:34,023 [WARNING] content_generator — 컨텐츠 너무 짧음(2198자, 최소 2500자) — 재시도 1/3
-2026-12-04 10:57:37,023 [INFO] content_generator —   AI 제공자: CLAUDE (시도 2/3)
-2026-12-04 10:57:37,024 [WARNING] config — anthropic SDK가 'temperature' 인자를 받지 않아 제외하고 재시도합니다
-2026-12-04 10:57:38,409 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-04 10:59:32,690 [INFO] content_generator —   📌 핵심 요약 박스 삽입
-2026-12-04 10:59:32,691 [WARNING] content_generator — 컨텐츠 너무 짧음(2413자, 최소 2500자) — 재시도 2/3
-2026-12-04 10:59:35,691 [INFO] content_generator —   AI 제공자: CLAUDE (시도 3/3)
-2026-12-04 10:59:35,691 [WARNING] config — anthropic SDK가 'temperature' 인자를 받지 않아 제외하고 재시도합니다
-2026-12-04 10:59:36,123 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-04 11:00:55,653 [INFO] content_generator —   📌 핵심 요약 박스 삽입
-2026-12-04 11:00:55,656 [WARNING] content_generator — 제목 정책 위반 — 재시도 소진, 표현 제거 후 진행: '[1편] 구기동 프렌즈2 첫인상 솔직 리뷰, 알아야 할 것들' → '[1편] 구기동 프렌즈2 첫인상 평가 정리, 알아야 할 것들'
-2026-12-04 11:00:56,132 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-04 11:01:09,112 [INFO] content_generator — 팩트체크: 통과
-2026-12-04 11:01:09,112 [INFO] content_generator — 이미지 계획 3건 사용: ['drama poster search laptop', 'quiet seoul alley hillside', 'person choosing streaming show']
-2026-12-04 11:01:09,308 [INFO] image_fetcher — 이미지 수집 성공: 'drama poster search laptop' → 제목='blank / frame / desk / simple / mockup /' (관련성=0.50)
-2026-12-04 11:01:09,465 [INFO] image_fetcher — 이미지 수집 성공: 'quiet seoul alley hillside' → 제목='business / bar / restaurant / shield / n' (관련성=0.25)
-2026-12-04 11:01:09,964 [INFO] image_fetcher — 이미지 수집 성공: 'person choosing streaming show' → 제목='night photograph / flashlight / ray / st' (관련성=0.25)
-2026-12-04 11:01:12,837 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-04 11:01:12,838 [INFO] image_fetcher — 이미지 관련성 검증: 1개 제거, 2개 유지
-2026-12-04 11:01:13,365 [INFO] image_mirror — 🖼️ 이미지 자체 호스팅 2장 (docs/images)
-2026-12-04 11:01:13,366 [INFO] content_generator — 이미지 2장 수집 완료 (최소 1 / 최대 3)
-2026-12-04 11:01:13,375 [INFO] content_generator — 시리즈 포스트 생성 완료: '[1편] 구기동 프렌즈2 첫인상 평가 정리, 알아야 할 것들' (2551자, 이미지 2개)
-2026-12-04 11:01:14,144 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-04 11:01:35,591 [WARNING] config — 응답이 max_tokens로 잘림 — 이어쓰기 요청
-2026-12-04 11:01:36,822 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-04 11:01:37,553 [INFO] adsense_validator — AdSense 검증 ⚠️ [REVIEW] 점수: 74/100 — '[1편] 구기동 프렌즈2 첫인상 평가 정리, 알아야 할 것들'
-2026-12-04 11:01:37,553 [INFO] adsense_validator —   ⚠️ 원본성 및 품질: 글자 수는 2551자로 기준 충족하나 내용 대부분이 제목에서 유추한 추정·일반론으로 구체적 사실·수치 확인이 부족함
-2026-12-04 11:01:37,553 [INFO] adsense_validator —   ⚠️ 구조 및 가독성: H2 5개로 개수는 적절하나 섹션 내 단락이 길게 이어져 가독성이 다소 떨어짐
-2026-12-04 11:01:37,553 [INFO] adsense_validator —   ⚠️ E-E-A-T 신뢰도: 3개 출처 언급되나 본문에 노출된 것은 이미지 출처뿐이고 드라마 정보 자체에 대한 구체적 기관·시점 인용이 부족함
-2026-12-04 11:01:37,553 [INFO] adsense_validator —   ⚠️ 이미지 정책: Pixabay 라이선스 이미지로 저작권 위반은 없으나 정책상 이미지 포함 글도 기본 warn 처리
-2026-12-04 11:01:37,553 [INFO] adsense_validator —   ⚠️ AI 생성 의심도: '~것으로 추정됩니다', '다음 섹션에서 짚어볼게요' 등 유사 전환 문구가 반복되어 다소 정형화된 패턴이 보임
-2026-12-04 11:01:37,553 [WARNING] main —   ⚠️ [편 1] AdSense 검토 필요 — pending 저장 (점수: 74/100)
-2026-12-04 11:01:37,556 [INFO] main — 
---- [2/3편] '구기동 프렌즈2 등장인물 분석' 생성 중 ---
-2026-12-04 11:01:37,556 [INFO] content_generator — 시리즈 포스트 생성: '구기동 프렌즈2 등장인물 분석' (2/3편)
-2026-12-04 11:01:42,125 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-04 11:01:42,126 [INFO] research_collector — 검색 의도: 구기동 프렌즈2에 등장하는 인물들의 특징과 관계를 알고 싶어하는 검색
-2026-12-04 11:02:05,518 [INFO] research_collector — 자료 조사: 8개 수집 (신뢰 도메인 3개) — '구기동 프렌즈2 등장인물 분석'
-2026-12-04 11:02:21,349 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-04 11:02:21,350 [INFO] evidence_builder — 자료팩 생성: 사실 7개 — '구기동 프렌즈2 등장인물 분석'
-2026-12-04 11:02:28,141 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-04 11:02:28,142 [INFO] source_validator — 출처 검증: 7/7개 통과, 등급 분포 {'B': 5, 'D': 2}
-2026-12-04 11:02:29,500 [INFO] content_generator — [시리즈] 드라마/영화 참고 리뷰 데이터 수집 완료: '구기동 프렌즈2 등장인물 분석'
-2026-12-04 11:02:29,501 [INFO] evidence_builder — 자료팩: 중요 사실 2개 제외 (A/B 등급 출처 없음)
-2026-12-04 11:02:29,501 [INFO] content_generator —   AI 제공자: CLAUDE (시도 1/3)
-2026-12-04 11:02:29,501 [WARNING] config — anthropic SDK가 'temperature' 인자를 받지 않아 제외하고 재시도합니다
-2026-12-04 11:02:30,382 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-04 11:03:20,105 [INFO] content_generator —   📌 핵심 요약 박스 삽입
-2026-12-04 11:03:20,105 [WARNING] content_generator — 컨텐츠 너무 짧음(328자, 최소 2500자) — 재시도 1/3
-2026-12-04 11:03:23,106 [INFO] content_generator —   AI 제공자: CLAUDE (시도 2/3)
-2026-12-04 11:03:23,106 [WARNING] config — anthropic SDK가 'temperature' 인자를 받지 않아 제외하고 재시도합니다
-2026-12-04 11:03:23,640 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-04 11:04:02,570 [INFO] content_generator —   📌 핵심 요약 박스 삽입
-2026-12-04 11:04:02,570 [WARNING] content_generator — 컨텐츠 너무 짧음(353자, 최소 2500자) — 재시도 2/3
-2026-12-04 11:04:05,570 [INFO] content_generator —   AI 제공자: CLAUDE (시도 3/3)
-2026-12-04 11:04:05,570 [WARNING] config — anthropic SDK가 'temperature' 인자를 받지 않아 제외하고 재시도합니다
-2026-12-04 11:04:06,034 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-04 11:05:36,967 [ERROR] content_generator — JSON 복구 후 dict가 아닌 타입 반환: <class 'list'>
-2026-12-04 11:05:36,967 [ERROR] main — 편 2 생성 실패 — 건너뜀
-2026-12-04 11:05:36,971 [INFO] main — 
---- [3/3편] '구기동 프렌즈2 결말 총평' 생성 중 ---
-2026-12-04 11:05:36,971 [INFO] content_generator — 시리즈 포스트 생성: '구기동 프렌즈2 결말 총평' (3/3편)
-2026-12-04 11:05:41,370 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-04 11:05:41,371 [INFO] research_collector — 검색 의도: 구기동 프렌즈2의 결말 내용과 작품에 대한 전반적인 평가를 확인하려는 의도
-2026-12-04 11:05:53,868 [INFO] research_collector — 자료 조사: 8개 수집 (신뢰 도메인 2개) — '구기동 프렌즈2 결말 총평'
-2026-12-04 11:06:06,131 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-04 11:06:06,132 [INFO] evidence_builder — 자료팩 생성: 사실 5개 — '구기동 프렌즈2 결말 총평'
-2026-12-04 11:06:21,047 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-04 11:06:21,048 [INFO] source_validator — 출처 검증: 5/5개 통과, 등급 분포 {'B': 3, 'C': 2}
-2026-12-04 11:06:22,572 [INFO] content_generator — [시리즈] 드라마/영화 참고 리뷰 데이터 수집 완료: '구기동 프렌즈2 결말 총평'
-2026-12-04 11:06:22,572 [INFO] evidence_builder — 자료팩: 중요 사실 2개 제외 (A/B 등급 출처 없음)
-2026-12-04 11:06:22,573 [INFO] content_generator —   AI 제공자: CLAUDE (시도 1/3)
-2026-12-04 11:06:22,573 [WARNING] config — anthropic SDK가 'temperature' 인자를 받지 않아 제외하고 재시도합니다
-2026-12-04 11:06:23,302 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-04 11:07:37,643 [INFO] content_generator —   📌 핵심 요약 박스 삽입
-2026-12-04 11:07:37,644 [WARNING] content_generator — 컨텐츠 너무 짧음(323자, 최소 2500자) — 재시도 1/3
-2026-12-04 11:07:40,644 [INFO] content_generator —   AI 제공자: CLAUDE (시도 2/3)
-2026-12-04 11:07:40,644 [WARNING] config — anthropic SDK가 'temperature' 인자를 받지 않아 제외하고 재시도합니다
-2026-12-04 11:07:41,643 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-04 11:09:15,865 [INFO] content_generator —   📌 핵심 요약 박스 삽입
-2026-12-04 11:09:15,866 [WARNING] content_generator — 컨텐츠 너무 짧음(2388자, 최소 2500자) — 재시도 2/3
-2026-12-04 11:09:18,866 [INFO] content_generator —   AI 제공자: CLAUDE (시도 3/3)
 2026-12-04 11:09:18,867 [WARNING] config — anthropic SDK가 'temperature' 인자를 받지 않아 제외하고 재시도합니다
 2026-12-04 11:09:19,456 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
 2026-12-04 11:10:48,289 [INFO] content_generator —   📌 핵심 요약 박스 삽입
@@ -613,3 +498,113 @@
 2026-12-05 03:36:42,221 [INFO] dashboard_exporter —   포스트: 63개 / 실행 이력: 120개 / 블로그: 3개
 2026-12-05 03:36:42,221 [INFO] main — 대시보드 데이터 업데이트 완료
 2026-12-05 03:36:42,222 [INFO] main — 발행 요약: 게시 1건 / 검토 대기 0건 / 실패 0건
+2026-12-05 03:37:32,614 [WARNING] dotenv.main — python-dotenv could not parse statement starting at line 34
+2026-12-05 03:37:34,085 [INFO] main — ============================================================
+2026-12-05 03:37:34,085 [INFO] main — [금융NEWS] 블로그 자동화 시작: 2026-12-05 03:37:34
+2026-12-05 03:37:34,085 [INFO] main — ============================================================
+2026-12-05 03:37:34,103 [INFO] keyword_collector — 타 블로그 최근 키워드 12개 중복 방지 코퍼스 합류
+2026-12-05 03:37:34,103 [INFO] keyword_collector — 포스팅 이력 코퍼스: 240개 항목 로드 (blog_id=blog3 중복 방지 기준)
+2026-12-05 03:37:34,128 [INFO] keyword_collector — 행사가 지난 시즌 예약 키워드 35개 제외: ['2026 추석 연휴 볼만한 영화 추천 방법', '10월 신작 드라마 OTT 비교 정리', '2026 가을 드라마 편성표 추천']...
+2026-12-05 03:37:38,159 [INFO] keyword_collector — Naver 실시간 뉴스 헤드라인 수집: 40개
+2026-12-05 03:37:45,073 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-05 03:37:45,088 [INFO] keyword_collector — Naver 뉴스 → 블로그 키워드 변환: 4개
+2026-12-05 03:37:45,088 [INFO] keyword_collector — 네이버 실시간 뉴스 키워드: 4개
+2026-12-05 03:37:45,453 [INFO] keyword_collector — 고CPC 키워드 1개 주입 (blog_id=blog3): ['주택담보대출 금리 최저 은행 2026 직접 발품 팔아 비교']
+2026-12-05 03:37:45,922 [INFO] gsc_fetcher — GSC 데이터 수집 완료: 0개 쿼리 / 0개 카테고리
+2026-12-05 03:37:45,923 [INFO] gsc_fetcher — GSC 고성과 카테고리 순위: []
+2026-12-05 03:37:45,934 [INFO] keyword_collector — 유사 주제 제외 2개: ['주택담보대출 금리 최저 은행 2026 직접 발품 팔아 비교', '코스피 급락장 투자 대응 전략 2026']
+2026-12-05 03:37:45,934 [INFO] keyword_collector —   [naver_realtime] 2개: ['반도체 주식 전망 2026 투자 타이밍', '달러 자산 투자 방법 환율 대비 자산배분']
+2026-12-05 03:37:45,935 [INFO] keyword_collector — 최종 선정 키워드 2개: ['반도체 주식 전망 2026 투자 타이밍', '달러 자산 투자 방법 환율 대비 자산배분']
+2026-12-05 03:37:45,935 [INFO] main — 수집된 키워드 2개: ['반도체 주식 전망 2026 투자 타이밍', '달러 자산 투자 방법 환율 대비 자산배분']
+2026-12-05 03:37:45,941 [INFO] main — 자동 시리즈 대기 중 (마지막 시리즈 5일 전, 2일 후 활성화)
+2026-12-05 03:37:45,941 [INFO] main — 단독 포스트 대상 키워드 1개: ['반도체 주식 전망 2026 투자 타이밍']
+2026-12-05 03:37:45,952 [INFO] main — 
+[1/1] 키워드: '반도체 주식 전망 2026 투자 타이밍'
+2026-12-05 03:37:45,952 [INFO] content_generator — 포스트 생성 중: '반도체 주식 전망 2026 투자 타이밍'
+2026-12-05 03:37:52,292 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-05 03:37:52,293 [INFO] research_collector — 검색 의도: 2026년 반도체 업황과 주요 종목의 투자 적기를 파악하려는 투자자 대상 정보 탐색
+2026-12-05 03:38:13,803 [INFO] research_collector — 자료 조사: 8개 수집 (신뢰 도메인 6개) — '반도체 주식 전망 2026 투자 타이밍'
+2026-12-05 03:38:21,003 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-05 03:38:21,004 [INFO] evidence_builder — 자료팩 생성: 사실 6개 — '반도체 주식 전망 2026 투자 타이밍'
+2026-12-05 03:38:36,445 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-05 03:38:36,446 [INFO] source_validator — 출처 검증: 1/6개 통과, 등급 분포 {'B': 1, 'X': 5}
+2026-12-05 03:38:36,449 [INFO] content_generator —   AI 제공자: CLAUDE (시도 1/3)
+2026-12-05 03:38:36,454 [WARNING] config — anthropic SDK가 'temperature' 인자를 받지 않아 제외하고 재시도합니다
+2026-12-05 03:38:36,855 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-05 03:39:43,500 [INFO] content_generator —   📌 핵심 요약 박스 삽입
+2026-12-05 03:39:44,220 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-05 03:39:55,879 [INFO] content_generator — 팩트체크: 이슈 2건 발견, 2건 자동 수정 적용
+2026-12-05 03:39:55,879 [INFO] content_generator — 이미지 계획 2건 사용: ['semiconductor wafer stock chart', 'semiconductor ETF stock screen']
+2026-12-05 03:39:56,105 [WARNING] image_fetcher — 🚫 부적합 이미지 차단: 'astrology / divination / chart / horoscope / zodia' (검색어 'semiconductor wafer stock chart')
+2026-12-05 03:39:56,257 [INFO] image_fetcher — 이미지 수집 성공: 'semiconductor wafer stock chart' → 제목='hill / wooden fence / sunset / sunrise /' (관련성=0.00)
+2026-12-05 03:39:56,780 [INFO] image_fetcher — 대체 이미지 수집: 'semiconductor ETF stock screen' → 제목='vacations / travel / austria / ellmauer ' (관련성=0.00)
+2026-12-05 03:39:56,781 [INFO] image_fetcher — 이미지 수집 성공: 'semiconductor ETF stock screen' → 제목='vacations / travel / austria / ellmauer ' (관련성=0.00)
+2026-12-05 03:39:57,695 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-05 03:39:57,696 [INFO] image_fetcher — 이미지 관련성 검증: 관련 이미지 없음 — 전체 제거
+2026-12-05 03:39:57,697 [INFO] image_fetcher — IMGBB_API_KEY 없음 — AI 생성 이미지 호스팅 불가, SVG 썸네일로 폴백
+2026-12-05 03:39:57,697 [INFO] image_fetcher — 제목 썸네일 생성: '반도체 주식 전망 2026, HBM 계약가격 변화로 보' (data URI, 1152B)
+2026-12-05 03:39:57,969 [INFO] image_mirror — 🖼️ 이미지 자체 호스팅 1장 (docs/images)
+2026-12-05 03:39:57,969 [INFO] content_generator — 이미지 1장 수집 완료 (최소 1 / 최대 3)
+2026-12-05 03:39:57,975 [INFO] content_generator — 이미지 1개 본문 삽입 완료
+2026-12-05 03:39:57,977 [INFO] content_generator — 포스트 생성 완료: '반도체 주식 전망 2026, HBM 계약가격 변화로 보는 투자 타이밍 점검법' (2647자, 이미지 1개)
+2026-12-05 03:39:59,267 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-05 03:40:16,178 [INFO] adsense_validator — AdSense 검증 ✅ [UPLOAD] 점수: 84/100 — '반도체 주식 전망 2026, HBM 계약가격 변화로 보는 투자 '
+2026-12-05 03:40:16,178 [INFO] adsense_validator —   ⚠️ 원본성 및 품질: 글자수(2647자)는 기준 충족하나 '몇 배'처럼 구체적 수치가 부족해 해석의 깊이가 제한적임
+2026-12-05 03:40:16,178 [INFO] adsense_validator —   ⚠️ 구조 및 가독성: H2 6개로 구조는 양호하나 일부 섹션 단락이 500자 이상으로 길게 이어짐
+2026-12-05 03:40:16,178 [INFO] adsense_validator —   ⚠️ 이미지 정책: 이미지 출처가 '직접 제작'으로 저작권 문제는 없으나 alt 텍스트 여부가 확인되지 않음
+2026-12-05 03:40:16,182 [INFO] internal_linker — 내부 링크 후보 5개 발견
+2026-12-05 03:40:16,183 [INFO] internal_linker —   [1/5] '체크리스트' -> https://hoguasset.blogspot.com/2026/11/2026_077390023.html
+2026-12-05 03:40:16,188 [INFO] internal_linker —   [2/5] '2026년' -> https://hoguasset.blogspot.com/2026/11/2026-etf.html
+2026-12-05 03:40:16,190 [INFO] internal_linker — 내부 링크 2개 삽입 완료
+2026-12-05 03:40:16,190 [INFO] main —   제목: 반도체 주식 전망 2026, HBM 계약가격 변화로 보는 투자 타이밍 점검법
+2026-12-05 03:40:16,190 [INFO] main —   이미지: 1개 삽입
+2026-12-05 03:40:16,190 [INFO] main —   글자 수: 2647자
+2026-12-05 03:40:16,577 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-05 03:40:24,009 [INFO] adsense_validator — AdSense 검증 ✅ [UPLOAD] 점수: 90/100 — '반도체 주식 전망 2026, HBM 계약가격 변화로 보는 투자 '
+2026-12-05 03:40:24,009 [INFO] adsense_validator —   ⚠️ 이미지 정책: 이미지 출처가 '직접 제작'으로 표기되어 있으나 alt 텍스트 여부 불명확, 이미지 1개뿐이라 부족
+2026-12-05 03:40:24,009 [INFO] adsense_validator —   ⚠️ AI 생성 의심도: 전개는 자연스러우나 '~필요가 있습니다, ~볼 수 있습니다' 등 패턴화된 문어체 어미 반복이 다소 눈에 띔
+2026-12-05 03:40:24,009 [INFO] main —   ✅ AdSense 검증 통과 (점수: 90/100) — 업로드
+2026-12-05 03:40:24,417 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-05 03:41:33,852 [WARNING] config — 응답이 max_tokens로 잘림 — 이어쓰기 요청
+2026-12-05 03:41:34,617 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-05 03:42:05,116 [INFO] final_editor —   ✏️ 제목 최종 교정: '반도체 주식 전망 2026, HBM 계약가격 변화로 보는 투자 타이밍 점검법' → '반도체 주식 전망 2026, HBM 계약가격 변화와 투자 타이밍'
+2026-12-05 03:42:05,116 [INFO] final_editor —   ✏️ 메타 설명 교정 (127자)
+2026-12-05 03:42:05,116 [INFO] final_editor —   ✅ 3차 최종 편집 완료 — 제목·메타·슬러그를 규격에 맞게 정리하고, 본문을 모바일 친화적인 짧은 문단과 H2/H3 구조로 재배치했으며, 요약 박스·비교표·자료 정리 메모·주의사항·FAQ·작성자 메모·내부 링크 언급을 모두 추가해 발행 가능한 형태로 완성했습니다.
+2026-12-05 03:42:05,258 [INFO] related_posts — 내려간 글 2편을 관련 포스트 후보에서 제외
+2026-12-05 03:42:05,260 [INFO] related_posts — 관련 포스트 2개 섹션 생성
+2026-12-05 03:42:05,260 [INFO] blogger_uploader — ⚠️ 고위험(YMYL) 주제 업로드: '반도체 주식 전망 2026 투자 타이밍' — 면책·팩트체크 확인 권장
+2026-12-05 03:42:05,260 [INFO] blogger_uploader — 업로드 대상 블로그: 금융NEWS (blog_id=3612975334194190709)
+2026-12-05 03:42:06,073 [INFO] blogger_uploader — 업로드 성공: https://hoguasset.blogspot.com/2026/12/2026-hbm.html
+2026-12-05 03:42:06,088 [INFO] main —   ✅ 업로드 성공: https://hoguasset.blogspot.com/2026/12/2026-hbm.html
+2026-12-05 03:42:06,092 [INFO] main —   📱 소셜 콘텐츠 스위치 꺼짐 — 생성 건너뜀
+2026-12-05 03:42:06,100 [WARNING] dotenv.main — python-dotenv could not parse statement starting at line 34
+2026-12-05 03:42:06,101 [INFO] comment_manager — 
+🌱 씨앗 댓글 작성: '반도체 주식 전망 2026, HBM 계약가격 변화와 투자 타이밍'
+2026-12-05 03:42:06,490 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-05 03:42:09,414 [INFO] comment_manager —   생성된 댓글: 좋은 글 잘 봤습니다! 하나 덧붙이자면, HBM 계약가격 전망 체크할 때 삼성전자·SK하이닉스 분기 실적발표 때 나오는 '가이던스'와 '재고 수...
+2026-12-05 03:45:09,651 [WARNING] comment_manager —   ⚠️ 댓글 게시 실패 [404]: <!DOCTYPE html>
+<html lang=en>
+  <meta charset=utf-8>
+  <meta name=viewport content="initial-scale=1, minimum-scale=1, width=device-width">
+  <title>Error 404 (Not Found)!!1</title>
+  <style>
+    *{ma — 큐잉
+2026-12-05 03:45:09,653 [INFO] comment_manager —   📥 댓글 큐잉: pending_comments.json (1개)
+2026-12-05 03:45:09,653 [INFO] main — 
+============================================================
+2026-12-05 03:45:09,653 [INFO] main — [금융NEWS] 완료: 성공 1개 / 실패 0개
+2026-12-05 03:45:09,653 [INFO] main — ============================================================
+2026-12-05 03:45:09,671 [INFO] dashboard_exporter — 실행 이력 저장 완료 (총 154개)
+2026-12-05 03:45:09,733 [INFO] dashboard_exporter — 분석 필드 유지: 48/64개 (등급·조회수·수익)
+2026-12-05 03:45:09,747 [INFO] dashboard_exporter —   시리즈: 50개 내보내기 완료
+2026-12-05 03:45:09,758 [INFO] dashboard_exporter —   SNS 데이터: 50개 내보내기 완료
+2026-12-05 03:45:10,473 [INFO] gsc_fetcher — GSC 데이터 수집 완료: 0개 쿼리 / 0개 카테고리
+2026-12-05 03:45:11,034 [INFO] gsc_fetcher — GSC 데이터 수집 완료: 0개 쿼리 / 0개 카테고리
+2026-12-05 03:45:11,036 [INFO] gsc_fetcher — GSC 대시보드 데이터 저장: /home/runner/work/cli/cli/blog-automation/../docs/data/gsc.json
+2026-12-05 03:45:11,038 [INFO] dashboard_exporter —   학습 이력: 12주 내보내기 완료
+2026-12-05 03:45:11,042 [INFO] dashboard_exporter —   수리 이력: 50건 내보내기 완료
+2026-12-05 03:45:11,061 [INFO] post_manager —   포스트 레지스트리: 전체 300개 (게시 255 / 실패 0 / 대기 29)
+2026-12-05 03:45:11,062 [INFO] dashboard_exporter — 대시보드 데이터 내보내기 완료 → /home/runner/work/cli/cli/blog-automation/../docs/data
+2026-12-05 03:45:11,062 [INFO] dashboard_exporter —   포스트: 64개 / 실행 이력: 120개 / 블로그: 3개
+2026-12-05 03:45:11,062 [INFO] main — 대시보드 데이터 업데이트 완료
+2026-12-05 03:45:11,063 [INFO] main — 발행 요약: 게시 1건 / 검토 대기 0건 / 실패 0건

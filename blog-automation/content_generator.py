@@ -1860,6 +1860,30 @@ def _apply_design(html: str, keyword: str = "", article_type: str = "analysis") 
     return html
 
 
+def _pick_dict_from_list(items: list) -> dict | None:
+    """json_repair가 list를 돌려준 경우, 온전한 응답 객체 하나를 골라냅니다.
+
+    응답 JSON 뒤에 설명·두 번째 객체가 붙으면 json_repair는 [객체, 나머지...]
+    형태의 list를 반환합니다 (2026-12-04 blog1 시리즈 2편 생성 실패).
+    글 응답은 title·content가 모두 있는 객체 중 본문이 가장 긴 것,
+    팩트체크 응답은 issues가 있는 객체를 씁니다. 조각을 이어 붙이지는 않습니다.
+    """
+    dicts = [d for d in items if isinstance(d, dict)]
+    posts = [d for d in dicts
+             if isinstance(d.get("title"), str) and d["title"].strip()
+             and isinstance(d.get("content"), str) and d["content"].strip()]
+    if posts:
+        return max(posts, key=lambda d: len(d["content"]))
+    return next((d for d in dicts if isinstance(d.get("issues"), list)), None)
+
+
+def _reparse_once(system: str, prompt: str, ai_provider: str) -> dict | None:
+    """마지막 시도에서 JSON 파싱에 실패했을 때 딱 한 번 다시 요청합니다."""
+    logger.warning("마지막 시도 JSON 파싱 실패 — 1회 추가 재요청")
+    raw = _ai_generate(system, prompt, ai_provider).strip()
+    return _parse_response(raw) if raw else None
+
+
 def _parse_response(raw: str) -> dict | None:
     """Claude 응답 텍스트에서 JSON을 파싱합니다."""
     text = raw.strip()
@@ -1893,8 +1917,13 @@ def _parse_response(raw: str) -> dict | None:
                 logger.error("JSON 복구 실패: 복구 후 빈 결과")
                 return None
             result = json.loads(repaired)
+            if isinstance(result, list):
+                result = _pick_dict_from_list(result)
             if not isinstance(result, dict):
-                logger.error(f"JSON 복구 후 dict가 아닌 타입 반환: {type(result)}")
+                logger.error(
+                    f"JSON 복구 후 쓸 수 있는 객체 없음 — 앞 200자: {json_str[:200]} "
+                    f"/ 뒤 200자: {json_str[-200:]}"
+                )
                 return None
             logger.warning("JSON 자동 복구 후 파싱 성공")
             return result
@@ -2600,6 +2629,8 @@ def generate_series_post(keyword: str, traffic: str = "N/A", series_context: dic
                     continue
                 return None
             post_data = _parse_response(raw)
+            if post_data is None and attempt >= 2:
+                post_data = _reparse_once(_sys, prompt + escalation, ai_provider)
             if post_data is None:
                 if attempt < 2:
                     logger.warning(f"JSON 파싱 실패 — 재시도 {attempt + 1}/3")
@@ -2858,6 +2889,18 @@ def _fact_check_content(post_data: dict, keyword: str, evidence_pack: dict | Non
             dup = re.search(r'(\S[^<>]{5,}?)\s*\1', new_win)
             return bool(dup and not re.search(re.escape(dup.group(1)) + r'\s*' + re.escape(dup.group(1)), old_win))
 
+        broken_fixes: list[str] = []
+
+        def _breaks_ending(html_text: str, end: int, quote: str, fix: str) -> bool:
+            """어절 중간까지만 인용한 구절을 완결 문장으로 바꾸는 치환인지 검사합니다.
+            (예: '~있었어요' + 남은 '였습니다' → '있었어요였습니다' — 2026-12-04 실제 발생)"""
+            terminal = r'(요|니다|죠|다)[.!?…]*$'
+            return bool(
+                re.search(terminal, fix.strip())
+                and not re.search(terminal, quote.strip())
+                and re.match(r'[가-힣]', html_text[end:])
+            )
+
         def _safe_replace(html_text: str, quote: str, fix: str) -> str | None:
             """태그 내부(속성/스타일)가 아닌 텍스트 위치에서만 치환합니다.
             공백·태그 차이로 직접 매칭이 실패하면 공백 유연 정규식으로 재시도.
@@ -2877,6 +2920,10 @@ def _fact_check_content(post_data: dict, keyword: str, evidence_pack: dict | Non
                 if pos == -1:
                     break
                 if not _in_tag(pos):
+                    if _breaks_ending(html_text, pos + len(quote), quote, fix):
+                        logger.warning(f"팩트체크 치환이 문장을 훼손 — 건너뜀: '{fix[:40]}'")
+                        broken_fixes.append(quote)
+                        return None
                     if _makes_glitch(html_text, pos, pos + len(quote), fix):
                         logger.warning(f"팩트체크 치환이 중복 문구 생성 — 건너뜀: '{fix[:40]}'")
                         return None
@@ -2886,6 +2933,10 @@ def _fact_check_content(post_data: dict, keyword: str, evidence_pack: dict | Non
             pattern = re.escape(quote).replace(r"\ ", r"\s+")
             for m2 in re.finditer(pattern, html_text):
                 if not _in_tag(m2.start()):
+                    if _breaks_ending(html_text, m2.end(), quote, fix):
+                        logger.warning(f"팩트체크 치환이 문장을 훼손 — 건너뜀: '{fix[:40]}'")
+                        broken_fixes.append(quote)
+                        return None
                     if _makes_glitch(html_text, m2.start(), m2.end(), fix):
                         logger.warning(f"팩트체크 치환이 중복 문구 생성 — 건너뜀: '{fix[:40]}'")
                         return None
@@ -2925,6 +2976,7 @@ def _fact_check_content(post_data: dict, keyword: str, evidence_pack: dict | Non
             "verdict": result.get("verdict", "pass"),
             "issues_found": len(result.get("issues", [])),
             "fixes_applied": applied,
+            "broken_fixes": len(broken_fixes),
             "issues": issue_records,
         }
         if result.get("issues"):
@@ -3035,6 +3087,8 @@ def generate_post(keyword: str, traffic: str = "N/A", blog_config: dict | None =
                     continue
                 return None
             post_data = _parse_response(raw)
+            if post_data is None and attempt >= 2:
+                post_data = _reparse_once(_sys, prompt + escalation, ai_provider)
 
             if post_data is None:
                 if attempt < 2:

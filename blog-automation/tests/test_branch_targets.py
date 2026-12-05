@@ -83,7 +83,8 @@ def test_checkout_and_push_agree(path):
     refs = set(re.findall(r"ref:[ \t]+(\S+)", text))
     pushes = set(re.findall(r"git push origin (?:HEAD:)?(\S+)", text))
     # 표현식(${{ ... }})과 셸 변수는 실행 시점에 정해지므로 대상이 아닙니다
-    concrete = {x.strip('"\'') for x in refs | pushes}
+    # 한 줄짜리 `... && git push origin HEAD:latest; then` 의 셸 구분자(;)는 브랜치 이름이 아닙니다
+    concrete = {x.rstrip(';').strip('"\'') for x in refs | pushes}
     concrete = {x for x in concrete if "$" not in x and "{" not in x}
     assert concrete <= {"latest"}, (
         f"{os.path.basename(path)}가 latest 외의 브랜치를 씁니다: {sorted(concrete)}"

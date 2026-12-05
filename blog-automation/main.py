@@ -353,15 +353,18 @@ def run_once(
         # 입니다 — 같은 80편에서 8편(10%)이고, 사람이 보면 되는 양입니다.
         _fc = post_data.get("fact_check") or {}
         _unfixed = _fc.get("issues_found", 0) and not _fc.get("fixes_applied", 0)
-        if not (dry_run or review) and _unfixed:
+        # 문장을 훼손할 치환을 건너뛴 글도 그 주장이 본문에 남아 있어 사람이 봅니다.
+        _broken = _fc.get("broken_fixes", 0)
+        if not (dry_run or review) and (_unfixed or _broken):
             _probs = "; ".join(i.get("problem", "")[:60]
                                for i in (_fc.get("issues") or [])[:3])
+            _left = _fc["issues_found"] - _fc.get("fixes_applied", 0)
             logger.warning(
-                f"  ⚠️ 팩트체크 이슈 {_fc['issues_found']}건을 고치지 못했습니다 "
+                f"  ⚠️ 팩트체크 이슈 {_left}건을 고치지 못했습니다 "
                 f"— pending 저장: '{title}'")
             logger.warning(f"     {_probs}")
             post_data["status"] = "pending"
-            post_data["pending_reason"] = f"팩트체크 미수정 {_fc['issues_found']}건: {_probs}"[:200]
+            post_data["pending_reason"] = f"팩트체크 미수정 {_left}건: {_probs}"[:200]
             _pid = register_post(post_data, PostStatus.PENDING, blog_config, source=_source, run_number=_run_number)
             save_draft(_pid, post_data)
             save_pending_posts([post_data], blog_config)
@@ -848,6 +851,20 @@ def run_series(
         series_wc = post_data.get("word_count", 0)
         if series_wc < series_min_wc:
             logger.warning(f"  ⚠️ [편 {ep_num}] 글자 수 미달 ({series_wc}자 < {series_min_wc}자) — pending 저장")
+            post_data["status"] = "pending"
+            pending_list.append(post_data)
+            ep["status"] = "pending_review"
+            pending_eps.append((ep, post_data))   # 저장 후 id를 받아 적을 짝
+            generated_posts.append(post_data)
+            save_series(series_plan)
+            continue
+
+        # 문장을 훼손할 팩트체크 치환을 건너뛴 편은 그 주장이 남아 있어 pending 저장
+        _fc = post_data.get("fact_check") or {}
+        if _fc.get("broken_fixes"):
+            _left = _fc.get("issues_found", 0) - _fc.get("fixes_applied", 0)
+            post_data["pending_reason"] = f"팩트체크 미수정 {_left}건 (문장 훼손 치환 건너뜀)"
+            logger.warning(f"  ⚠️ [편 {ep_num}] {post_data['pending_reason']} — pending 저장")
             post_data["status"] = "pending"
             pending_list.append(post_data)
             ep["status"] = "pending_review"

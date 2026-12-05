@@ -70,7 +70,9 @@ def _entrypoints():
     out = set()
     for wf in glob.glob(os.path.join(_WF, "*.yml")):
         text = open(wf, encoding="utf-8").read()
-        out |= set(re.findall(r"python3?\s+(?:-m\s+)?([A-Za-z0-9_]+)\.py", text))
+        # 저장소 루트에서 `python3 blog-automation/x.py` 로 부르는 워크플로도 셉니다 (realtime-watch)
+        out |= set(re.findall(
+            r"python3?\s+(?:-m\s+)?(?:blog-automation/)?([A-Za-z0-9_]+)\.py", text))
     return out
 
 

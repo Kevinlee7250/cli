@@ -1,116 +1,3 @@
-2026-12-03 21:22:14,970 [INFO] adsense_validator —   ⚠️ 이미지 정책: 이미지 1개만 언급되고 '직접 제작'으로 저작권 문제는 없으나 수량이 적고 alt텍스트 정보 불명확
-2026-12-03 21:22:14,970 [INFO] adsense_validator —   ⚠️ AI 생성 의심도: '~라는 후기가 많습니다', '정리하면 아래와 같습니다' 등 유사 문구 반복 및 단계별 나열 패턴이 다소 기계적
-2026-12-03 21:22:14,973 [INFO] internal_linker — 내부 링크 후보 5개 발견
-2026-12-03 21:22:14,976 [INFO] internal_linker —   [1/5] '트래블로그' -> https://www.hoguwhat.com/2026/11/0.html
-2026-12-03 21:22:14,978 [INFO] internal_linker —   [2/5] '서비스' -> https://hogugolfntraval.blogspot.com/2026/11/ai-2026.html
-2026-12-03 21:22:14,981 [INFO] internal_linker — 내부 링크 2개 삽입 완료
-2026-12-03 21:22:14,981 [INFO] main —   제목: 엔저 시대 일본 여행 경비 절약법 2026
-2026-12-03 21:22:14,981 [INFO] main —   이미지: 1개 삽입
-2026-12-03 21:22:14,981 [INFO] main —   글자 수: 3111자
-2026-12-03 21:22:15,466 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-03 21:22:33,189 [INFO] adsense_validator — AdSense 검증 ✅ [UPLOAD] 점수: 84/100 — '엔저 시대 일본 여행 경비 절약법 2026'
-2026-12-03 21:22:33,189 [INFO] adsense_validator —   ⚠️ 구조 및 가독성: H2 6개로 기준 충족하나 1~5단계가 구분 없이 한 단락에 몰려있어 가독성 저하
-2026-12-03 21:22:33,189 [INFO] adsense_validator —   ⚠️ 이미지 정책: 이미지 1장('직접 제작' 표기)만 있고 alt텍스트 여부 불명확, 3100자 분량 대비 이미지 부족
-2026-12-03 21:22:33,189 [INFO] adsense_validator —   ⚠️ AI 생성 의심도: 단계별/표 형식의 정형화된 구조와 '~살펴보겠습니다' 같은 전형적 전환구가 반복되어 AI 작성 패턴이 다소 느껴짐
-2026-12-03 21:22:33,189 [INFO] main —   ✅ AdSense 검증 통과 (점수: 84/100) — 업로드
-2026-12-03 21:22:33,707 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-03 21:23:42,258 [WARNING] config — 응답이 max_tokens로 잘림 — 이어쓰기 요청
-2026-12-03 21:23:42,886 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-03 21:24:40,623 [WARNING] config — 응답이 max_tokens로 잘림 — 이어쓰기 요청
-2026-12-03 21:24:41,182 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-03 21:25:16,929 [WARNING] final_editor —   ⚠️ 3차 최종 편집 건너뜀 (무시): 'list' object has no attribute 'get'
-2026-12-03 21:25:17,047 [INFO] related_posts — 내려간 글 3편을 관련 포스트 후보에서 제외
-2026-12-03 21:25:17,048 [INFO] related_posts — 관련 포스트 3개 섹션 생성
-2026-12-03 21:25:17,049 [INFO] blogger_uploader — ⚠️ 고위험(YMYL) 주제 업로드: '엔저 시대 일본 여행 경비 절약하는 방법 2026' — 면책·팩트체크 확인 권장
-2026-12-03 21:25:17,049 [INFO] blogger_uploader — 업로드 대상 블로그: HOGU What? (blog_id=4782599180249292575)
-2026-12-03 21:25:17,746 [INFO] blogger_uploader — 업로드 성공: https://www.hoguwhat.com/2026/12/2026_0129338447.html
-2026-12-03 21:25:17,756 [INFO] main —   ✅ 업로드 성공: https://www.hoguwhat.com/2026/12/2026_0129338447.html
-2026-12-03 21:25:17,760 [INFO] main —   📱 소셜 콘텐츠 스위치 꺼짐 — 생성 건너뜀
-2026-12-03 21:25:17,766 [WARNING] dotenv.main — python-dotenv could not parse statement starting at line 34
-2026-12-03 21:25:17,769 [INFO] comment_manager — 
-🌱 씨앗 댓글 작성: '엔저 시대 일본 여행 경비 절약법 2026'
-2026-12-03 21:25:18,785 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-03 21:25:21,576 [INFO] comment_manager —   생성된 댓글: 한 가지 팁 더 드리자면, 편의점 ATM(세븐일레븐, 로손)에서 해외카드로 엔화 인출할 때 수수료랑 환율 우대가 트래블카드보다 불리한 경우가 많...
-2026-12-03 21:28:21,719 [WARNING] comment_manager —   ⚠️ 댓글 게시 실패 [404]: <!DOCTYPE html>
-<html lang=en>
-  <meta charset=utf-8>
-  <meta name=viewport content="initial-scale=1, minimum-scale=1, width=device-width">
-  <title>Error 404 (Not Found)!!1</title>
-  <style>
-    *{ma — 큐잉
-2026-12-03 21:28:21,720 [INFO] comment_manager —   📥 댓글 큐잉: pending_comments.json (1개)
-2026-12-03 21:28:21,720 [INFO] main — 
-============================================================
-2026-12-03 21:28:21,721 [INFO] main — [HOGU What?] 완료: 성공 1개 / 실패 0개
-2026-12-03 21:28:21,721 [INFO] main — ============================================================
-2026-12-03 21:28:21,797 [INFO] dashboard_exporter — 실행 이력 저장 완료 (총 196개)
-2026-12-03 21:28:21,801 [INFO] dashboard_exporter — 분석 필드 유지: 53/60개 (등급·조회수·수익)
-2026-12-03 21:28:21,812 [INFO] dashboard_exporter —   시리즈: 50개 내보내기 완료
-2026-12-03 21:28:21,820 [INFO] dashboard_exporter —   SNS 데이터: 50개 내보내기 완료
-2026-12-03 21:28:22,473 [INFO] gsc_fetcher — GSC 데이터 수집 완료: 0개 쿼리 / 0개 카테고리
-2026-12-03 21:28:23,177 [INFO] gsc_fetcher — GSC 데이터 수집 완료: 0개 쿼리 / 0개 카테고리
-2026-12-03 21:28:23,178 [INFO] gsc_fetcher — GSC 대시보드 데이터 저장: /home/runner/work/cli/cli/blog-automation/../docs/data/gsc.json
-2026-12-03 21:28:23,181 [INFO] dashboard_exporter —   학습 이력: 12주 내보내기 완료
-2026-12-03 21:28:23,184 [INFO] dashboard_exporter —   수리 이력: 50건 내보내기 완료
-2026-12-03 21:28:23,196 [INFO] post_manager —   포스트 레지스트리: 전체 300개 (게시 258 / 실패 0 / 대기 26)
-2026-12-03 21:28:23,196 [INFO] dashboard_exporter — 대시보드 데이터 내보내기 완료 → /home/runner/work/cli/cli/blog-automation/../docs/data
-2026-12-03 21:28:23,196 [INFO] dashboard_exporter —   포스트: 60개 / 실행 이력: 120개 / 블로그: 3개
-2026-12-03 21:28:23,197 [INFO] main — 대시보드 데이터 업데이트 완료
-2026-12-03 21:28:23,197 [INFO] main — 발행 요약: 게시 1건 / 검토 대기 0건 / 실패 0건
-2026-12-03 21:29:17,946 [WARNING] dotenv.main — python-dotenv could not parse statement starting at line 34
-2026-12-03 21:29:19,303 [INFO] main — ============================================================
-2026-12-03 21:29:19,303 [INFO] main — [HOGU 여행,스포츠,연예] 블로그 자동화 시작: 2026-12-03 21:29:19
-2026-12-03 21:29:19,303 [INFO] main — ============================================================
-2026-12-03 21:29:19,321 [INFO] keyword_collector — 타 블로그 최근 키워드 6개 중복 방지 코퍼스 합류
-2026-12-03 21:29:19,321 [INFO] keyword_collector — 포스팅 이력 코퍼스: 187개 항목 로드 (blog_id=blog2 중복 방지 기준)
-2026-12-03 21:29:19,338 [INFO] keyword_collector — 행사가 지난 시즌 예약 키워드 21개 제외: ['2026 추석 연휴 볼만한 영화 추천 방법', '10월 신작 드라마 OTT 비교 정리', '2026 가을 드라마 편성표 추천']...
-2026-12-03 21:29:24,232 [INFO] keyword_collector — Naver 실시간 뉴스 헤드라인 수집: 60개
-2026-12-03 21:29:30,567 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-03 21:29:30,583 [INFO] keyword_collector — Naver 뉴스 → 블로그 키워드 변환: 4개
-2026-12-03 21:29:30,583 [INFO] keyword_collector — 네이버 실시간 뉴스 키워드: 4개
-2026-12-03 21:29:31,370 [INFO] gsc_fetcher — GSC 데이터 수집 완료: 0개 쿼리 / 0개 카테고리
-2026-12-03 21:29:31,371 [INFO] gsc_fetcher — GSC 고성과 카테고리 순위: []
-2026-12-03 21:29:31,372 [INFO] keyword_collector — 시간대 기반 주제 우선순위 적용: morning → travel
-2026-12-03 21:29:31,392 [INFO] keyword_collector — 유사 주제 제외 10개: ['호텔 AI 컨시어지 서비스 도입 현황과 전망', '제주도 여행 현지인처럼 즐기는 방법 솔직 후기', '부산 1박2일 혼자 여행 현실 비용 공개', '강원도 캠핑 처음 해봤을 때 몰랐던 것들', '경주 당일치기 놓치면 후회하는 코스 직접 다녀와서']
-2026-12-03 21:29:31,392 [INFO] keyword_collector —   [fallback] 2개: ['괌 패키지 vs 자유여행 직접 비교해봤더니', '필리핀 세부 다이빙 입문 솔직한 경험 후기']
-2026-12-03 21:29:31,392 [INFO] keyword_collector — 최종 선정 키워드 2개: ['괌 패키지 vs 자유여행 직접 비교해봤더니', '필리핀 세부 다이빙 입문 솔직한 경험 후기']
-2026-12-03 21:29:31,392 [INFO] main — 수집된 키워드 2개: ['괌 패키지 vs 자유여행 직접 비교해봤더니', '필리핀 세부 다이빙 입문 솔직한 경험 후기']
-2026-12-03 21:29:31,399 [INFO] main — 자동 시리즈 대기 중 (마지막 시리즈 3일 전, 4일 후 활성화)
-2026-12-03 21:29:31,399 [INFO] main — 단독 포스트 대상 키워드 1개: ['괌 패키지 vs 자유여행 직접 비교해봤더니']
-2026-12-03 21:29:31,411 [INFO] main — 
-[1/1] 키워드: '괌 패키지 vs 자유여행 직접 비교해봤더니'
-2026-12-03 21:29:31,411 [INFO] content_generator — 포스트 생성 중: '괌 패키지 vs 자유여행 직접 비교해봤더니'
-2026-12-03 21:29:37,297 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-03 21:29:37,298 [INFO] research_collector — 검색 의도: 괌 여행을 패키지로 갈지 자유여행으로 갈지 고민하는 사람이 실제 비용과 장단점을 비교하고 싶어함
-2026-12-03 21:29:48,499 [INFO] research_collector — 자료 조사: 8개 수집 (신뢰 도메인 3개) — '괌 패키지 vs 자유여행 직접 비교해봤더니'
-2026-12-03 21:30:04,741 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-03 21:30:04,742 [INFO] evidence_builder — 자료팩 생성: 사실 6개 — '괌 패키지 vs 자유여행 직접 비교해봤더니'
-2026-12-03 21:30:11,143 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-03 21:30:11,144 [INFO] source_validator — 출처 검증: 4/6개 통과, 등급 분포 {'D': 4, 'X': 2}
-2026-12-03 21:30:11,146 [INFO] evidence_builder — 자료팩: 중요 사실 4개 제외 (A/B 등급 출처 없음)
-2026-12-03 21:30:11,146 [INFO] content_generator —   AI 제공자: CLAUDE (시도 1/3)
-2026-12-03 21:30:11,152 [WARNING] config — anthropic SDK가 'temperature' 인자를 받지 않아 제외하고 재시도합니다
-2026-12-03 21:30:11,696 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-03 21:31:20,121 [INFO] content_generator —   📌 핵심 요약 박스 삽입
-2026-12-03 21:31:20,122 [WARNING] content_generator — 컨텐츠 너무 짧음(2394자, 최소 2500자) — 재시도 1/3
-2026-12-03 21:31:23,122 [INFO] content_generator —   AI 제공자: CLAUDE (시도 2/3)
-2026-12-03 21:31:23,122 [WARNING] config — anthropic SDK가 'temperature' 인자를 받지 않아 제외하고 재시도합니다
-2026-12-03 21:31:23,734 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-03 21:32:29,873 [INFO] content_generator —   📌 핵심 요약 박스 삽입
-2026-12-03 21:32:29,874 [WARNING] content_generator — 컨텐츠 너무 짧음(2397자, 최소 2500자) — 재시도 2/3
-2026-12-03 21:32:32,874 [INFO] content_generator —   AI 제공자: CLAUDE (시도 3/3)
-2026-12-03 21:32:32,874 [WARNING] config — anthropic SDK가 'temperature' 인자를 받지 않아 제외하고 재시도합니다
-2026-12-03 21:32:33,975 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-03 21:33:35,058 [INFO] content_generator —   📌 핵심 요약 박스 삽입
-2026-12-03 21:33:36,075 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-03 21:33:45,398 [INFO] content_generator — 팩트체크: 이슈 2건 발견, 2건 자동 수정 적용
-2026-12-03 21:33:45,398 [INFO] content_generator — 이미지 계획 2건 사용: ['guam tumon beach resort', 'travel planning comparison laptop']
-2026-12-03 21:33:45,629 [INFO] image_fetcher — 이미지 수집 성공: 'guam tumon beach resort' → 제목='seaside / summer / nature / laid back / ' (관련성=0.50)
-2026-12-03 21:33:45,857 [INFO] image_fetcher — 이미지 수집 성공: 'travel planning comparison laptop' → 제목='startup / start-up / people / silicon va' (관련성=0.50)
-2026-12-03 21:33:46,904 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-03 21:33:46,905 [INFO] image_fetcher — 이미지 관련성 검증: 1개 제거, 1개 유지
-2026-12-03 21:33:47,213 [INFO] image_mirror — 🖼️ 이미지 자체 호스팅 1장 (docs/images)
-2026-12-03 21:33:47,213 [INFO] content_generator — 이미지 1장 수집 완료 (최소 1 / 최대 3)
 2026-12-03 21:33:47,219 [INFO] content_generator — 이미지 1개 본문 삽입 완료
 2026-12-03 21:33:47,221 [INFO] content_generator — 포스트 생성 완료: '괌 패키지 vs 자유여행, 비용·일정 기준으로 비교 정리' (2554자, 이미지 1개)
 2026-12-03 21:33:47,926 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
@@ -611,3 +498,96 @@
 2026-12-04 11:24:43,398 [INFO] main —   - [blog2] HOGU 여행,스포츠,연예
 2026-12-04 11:24:43,399 [INFO] main —   - [blog3] 금융NEWS
 2026-12-04 11:24:43,403 [INFO] main — 오늘 처리할 발행 예약 편이 없습니다
+2026-12-05 02:42:12,719 [WARNING] dotenv.main — python-dotenv could not parse statement starting at line 34
+2026-12-05 02:42:14,855 [INFO] main — ============================================================
+2026-12-05 02:42:14,855 [INFO] main — [HOGU What?] 블로그 자동화 시작: 2026-12-05 02:42:14
+2026-12-05 02:42:14,855 [INFO] main — ============================================================
+2026-12-05 02:42:14,872 [INFO] keyword_collector — 타 블로그 최근 키워드 10개 중복 방지 코퍼스 합류
+2026-12-05 02:42:14,872 [INFO] keyword_collector — 포스팅 이력 코퍼스: 173개 항목 로드 (blog_id=blog1 중복 방지 기준)
+2026-12-05 02:42:14,887 [INFO] keyword_collector — 행사가 지난 시즌 예약 키워드 35개 제외: ['2026 추석 연휴 볼만한 영화 추천 방법', '10월 신작 드라마 OTT 비교 정리', '2026 가을 드라마 편성표 추천']...
+2026-12-05 02:42:14,887 [INFO] keyword_collector — 시즌 예약 키워드 5개 로드 (blog=blog1): ['2026 크리스마스 영화 예매 꿀팁 후기', '2026 연말 개봉 영화 추천 직접 본 후기', '12월 극장 영화 순위 솔직 비교']...
+2026-12-05 02:42:18,138 [INFO] keyword_collector — Naver 실시간 뉴스 헤드라인 수집: 40개
+2026-12-05 02:42:22,448 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-05 02:42:22,463 [INFO] keyword_collector — Naver 뉴스 → 블로그 키워드 변환: 4개
+2026-12-05 02:42:22,463 [INFO] keyword_collector — 네이버 실시간 뉴스 키워드: 4개
+2026-12-05 02:42:22,885 [INFO] keyword_collector — 고CPC 키워드 1개 주입 (blog_id=blog1): ['드라마 OST 저작권 유튜브 사용 가능 여부 직접 확인']
+2026-12-05 02:42:23,269 [INFO] gsc_fetcher — GSC 데이터 수집 완료: 0개 쿼리 / 0개 카테고리
+2026-12-05 02:42:23,270 [INFO] gsc_fetcher — GSC 고성과 카테고리 순위: []
+2026-12-05 02:42:23,271 [INFO] keyword_collector — 시간대 기반 주제 우선순위 적용: noon → sports
+2026-12-05 02:42:23,277 [INFO] keyword_collector — 유사 주제 제외 2개: ['드라마 OST 저작권 유튜브 사용 가능 여부 직접 확인', '2026 연말 개봉 영화 추천 직접 본 후기']
+2026-12-05 02:42:23,280 [INFO] keyword_collector —   [season_scheduled] 2개: ['2026 크리스마스 영화 예매 꿀팁 후기', '12월 극장 영화 순위 솔직 비교']
+2026-12-05 02:42:23,280 [INFO] keyword_collector — 최종 선정 키워드 2개: ['2026 크리스마스 영화 예매 꿀팁 후기', '12월 극장 영화 순위 솔직 비교']
+2026-12-05 02:42:23,280 [INFO] main — 수집된 키워드 2개: ['2026 크리스마스 영화 예매 꿀팁 후기', '12월 극장 영화 순위 솔직 비교']
+2026-12-05 02:42:23,286 [INFO] main — 자동 시리즈 대기 중 (마지막 시리즈 0일 전, 7일 후 활성화)
+2026-12-05 02:42:23,286 [INFO] main — 단독 포스트 대상 키워드 1개: ['2026 크리스마스 영화 예매 꿀팁 후기']
+2026-12-05 02:42:23,297 [INFO] main — 
+[1/1] 키워드: '2026 크리스마스 영화 예매 꿀팁 후기'
+2026-12-05 02:42:23,298 [INFO] content_generator — 포스트 생성 중: '2026 크리스마스 영화 예매 꿀팁 후기'
+2026-12-05 02:42:29,383 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-05 02:42:29,385 [INFO] research_collector — 검색 의도: 2026년 크리스마스 시즌 개봉 영화 예매 방법과 할인 팁, 실제 후기를 찾는 검색자 의도
+2026-12-05 02:42:38,427 [INFO] research_collector — 자료 조사: 8개 수집 (신뢰 도메인 0개) — '2026 크리스마스 영화 예매 꿀팁 후기'
+2026-12-05 02:42:50,579 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-05 02:42:50,580 [INFO] evidence_builder — 자료팩 생성: 사실 2개 — '2026 크리스마스 영화 예매 꿀팁 후기'
+2026-12-05 02:42:52,214 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-05 02:42:52,215 [INFO] source_validator — 출처 검증: 0/2개 통과, 등급 분포 {'X': 2}
+2026-12-05 02:42:53,309 [INFO] content_generator — 드라마/영화 참고 데이터 수집 완료: '2026 크리스마스 영화 예매 꿀팁 후기'
+2026-12-05 02:42:53,309 [INFO] evidence_builder — 자료팩: 중요 사실 2개 제외 (A/B 등급 출처 없음)
+2026-12-05 02:42:53,309 [INFO] content_generator —   AI 제공자: CLAUDE (시도 1/3)
+2026-12-05 02:42:53,315 [WARNING] config — anthropic SDK가 'temperature' 인자를 받지 않아 제외하고 재시도합니다
+2026-12-05 02:42:53,706 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-05 02:44:21,740 [INFO] content_generator —   📌 핵심 요약 박스 삽입
+2026-12-05 02:44:22,310 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-05 02:44:37,648 [WARNING] content_generator — 팩트체크 치환이 문장을 훼손 — 건너뜀: '어린 연령대 영유아는 러닝타임이 짧은 아기상어 영화와 조조 회차가 추천됩'
+2026-12-05 02:44:37,648 [WARNING] content_generator — 팩트체크 치환이 문장을 훼손 — 건너뜀: '오후 회차가 비교적 먼저 마감되는 경향이 있어 오전이나 늦은 저녁 회차가'
+2026-12-05 02:44:37,649 [INFO] content_generator — 팩트체크: 이슈 5건 발견, 3건 자동 수정 적용
+2026-12-05 02:44:37,649 [INFO] content_generator — 이미지 계획 2건 사용: ['christmas movie theater lobby crowd', 'indoor christmas tree mall decoration']
+2026-12-05 02:44:37,893 [INFO] image_fetcher — 이미지 수집 성공: 'christmas movie theater lobby crowd' → 제목='movie theater / curtain / theatre / lapt' (관련성=0.40)
+2026-12-05 02:44:38,146 [INFO] image_fetcher — 이미지 수집 성공: 'indoor christmas tree mall decoration' → 제목='christmas / decoration / lights / xmas /' (관련성=0.40)
+2026-12-05 02:44:41,438 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-05 02:44:41,439 [INFO] image_fetcher — 이미지 관련성 검증: 1개 제거, 1개 유지
+2026-12-05 02:44:41,722 [INFO] image_mirror — 🖼️ 이미지 자체 호스팅 1장 (docs/images)
+2026-12-05 02:44:41,722 [INFO] content_generator — 이미지 1장 수집 완료 (최소 1 / 최대 3)
+2026-12-05 02:44:41,728 [INFO] content_generator — 이미지 1개 본문 삽입 완료
+2026-12-05 02:44:41,731 [INFO] content_generator — 포스트 생성 완료: '2026 크리스마스 영화 예매 꿀팁 후기 종합정리' (3080자, 이미지 1개)
+2026-12-05 02:44:42,372 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-05 02:45:03,890 [WARNING] config — 응답이 max_tokens로 잘림 — 이어쓰기 요청
+2026-12-05 02:45:04,589 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-05 02:45:06,897 [INFO] adsense_validator — AdSense 검증 ⚠️ [REVIEW] 점수: 74/100 — '2026 크리스마스 영화 예매 꿀팁 후기 종합정리'
+2026-12-05 02:45:06,897 [INFO] adsense_validator —   ⚠️ 원본성 및 품질: 글자수(3080자)는 충족하나 체크리스트·정보 나열 중심이라 해석적 독창성은 제한적
+2026-12-05 02:45:06,897 [INFO] adsense_validator —   ⚠️ 구조 및 가독성: H2 8개로 구조는 양호하나 일부 단락이 500자 이상으로 길게 이어짐
+2026-12-05 02:45:06,897 [INFO] adsense_validator —   ⚠️ E-E-A-T 신뢰도: 출처 6개와 수치·날짜는 있으나 본문 내 기관명·출처 직접 인용이 약하고 불확실 표현이 다소 어색하게 중복됨
+2026-12-05 02:45:06,897 [INFO] adsense_validator —   ⚠️ 이미지 정책: Pixabay 출처 이미지 1장만 존재해 저작권 문제는 없으나 이미지 수가 적어 warn
+2026-12-05 02:45:06,898 [INFO] adsense_validator —   ⚠️ AI 생성 의심도: 📌💡💬 이모지 소제목, '그렇다면 ~ 짚어보겠습니다' 식 전환구 등 전형적 AI 포맷 패턴이 반복됨
+2026-12-05 02:45:06,901 [INFO] internal_linker — 내부 링크 후보 5개 발견
+2026-12-05 02:45:06,908 [INFO] internal_linker —   [1/5] '체크리스트' -> https://hoguasset.blogspot.com/2026/11/2026_01731606301.html
+2026-12-05 02:45:06,911 [INFO] internal_linker — 내부 링크 1개 삽입 완료
+2026-12-05 02:45:06,911 [INFO] main —   제목: 2026 크리스마스 영화 예매 꿀팁 후기 종합정리
+2026-12-05 02:45:06,911 [INFO] main —   이미지: 1개 삽입
+2026-12-05 02:45:06,911 [INFO] main —   글자 수: 3080자
+2026-12-05 02:45:06,911 [WARNING] main —   ⚠️ 팩트체크 이슈 2건을 고치지 못했습니다 — pending 저장: '2026 크리스마스 영화 예매 꿀팁 후기 종합정리'
+2026-12-05 02:45:06,911 [WARNING] main —      검증 불가능한 구체적 입장료 수치; 검증되지 않은 구체적 연령 기준 수치 반복; 검증 불가능한 구체적 시간대 통계
+2026-12-05 02:45:06,935 [INFO] dashboard_exporter —   검토 대기 저장: 2026 크리스마스 영화 예매 꿀팁 후기 종합정리 (15652자 HTML)
+2026-12-05 02:45:06,954 [INFO] pending_store — 검토 대기 저장: 목록 14건 / 보관 201건 / 본문 15건
+2026-12-05 02:45:06,954 [INFO] dashboard_exporter — 검토 대기 포스트 저장 완료: 1개 추가 (총 215개)
+2026-12-05 02:45:06,954 [INFO] main — 
+============================================================
+2026-12-05 02:45:06,955 [INFO] main — [HOGU What?] 완료: 성공 1개 / 실패 0개
+2026-12-05 02:45:06,955 [INFO] main — ============================================================
+2026-12-05 02:45:07,021 [INFO] dashboard_exporter — 실행 이력 저장 완료 (총 151개)
+2026-12-05 02:45:07,028 [INFO] dashboard_exporter — 분석 필드 유지: 48/61개 (등급·조회수·수익)
+2026-12-05 02:45:07,041 [INFO] dashboard_exporter —   시리즈: 50개 내보내기 완료
+2026-12-05 02:45:07,051 [INFO] dashboard_exporter —   SNS 데이터: 50개 내보내기 완료
+2026-12-05 02:45:07,605 [INFO] gsc_fetcher — GSC 데이터 수집 완료: 0개 쿼리 / 0개 카테고리
+2026-12-05 02:45:07,928 [INFO] gsc_fetcher — GSC 데이터 수집 완료: 0개 쿼리 / 0개 카테고리
+2026-12-05 02:45:07,929 [INFO] gsc_fetcher — GSC 대시보드 데이터 저장: /home/runner/work/cli/cli/blog-automation/../docs/data/gsc.json
+2026-12-05 02:45:07,932 [INFO] dashboard_exporter —   학습 이력: 12주 내보내기 완료
+2026-12-05 02:45:07,936 [INFO] dashboard_exporter —   수리 이력: 50건 내보내기 완료
+2026-12-05 02:45:07,955 [INFO] post_manager —   포스트 레지스트리: 전체 300개 (게시 255 / 실패 0 / 대기 29)
+2026-12-05 02:45:07,956 [INFO] dashboard_exporter — 대시보드 데이터 내보내기 완료 → /home/runner/work/cli/cli/blog-automation/../docs/data
+2026-12-05 02:45:07,956 [INFO] dashboard_exporter —   포스트: 61개 / 실행 이력: 120개 / 블로그: 3개
+2026-12-05 02:45:07,956 [INFO] main — 대시보드 데이터 업데이트 완료
+2026-12-05 02:45:07,957 [WARNING] main — ============================================================
+2026-12-05 02:45:07,957 [WARNING] main — ⚠️ 게시 0건 — 생성은 됐지만 1건 모두 검토 대기로 빠졌습니다
+2026-12-05 02:45:07,957 [WARNING] main —    품질 기준(ADSENSE_MIN_SCORE) 미달이거나 글자 수 미달입니다
+2026-12-05 02:45:07,957 [WARNING] main —    품질 게이트가 의도대로 막은 것입니다 — 대시보드 검토 대기에서 확인하세요
+2026-12-05 02:45:07,957 [WARNING] main — ============================================================

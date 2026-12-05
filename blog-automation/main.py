@@ -859,6 +859,20 @@ def run_series(
             save_series(series_plan)
             continue
 
+        # 문장을 훼손할 팩트체크 치환을 건너뛴 편은 그 주장이 남아 있어 pending 저장
+        _fc = post_data.get("fact_check") or {}
+        if _fc.get("broken_fixes"):
+            _left = _fc.get("issues_found", 0) - _fc.get("fixes_applied", 0)
+            post_data["pending_reason"] = f"팩트체크 미수정 {_left}건 (문장 훼손 치환 건너뜀)"
+            logger.warning(f"  ⚠️ [편 {ep_num}] {post_data['pending_reason']} — pending 저장")
+            post_data["status"] = "pending"
+            pending_list.append(post_data)
+            ep["status"] = "pending_review"
+            pending_eps.append((ep, post_data))   # 저장 후 id를 받아 적을 짝
+            generated_posts.append(post_data)
+            save_series(series_plan)
+            continue
+
         # AdSense 정책 검증
         if ADSENSE_VALIDATION:
             validation = validate_adsense(post_data)

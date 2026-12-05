@@ -79,3 +79,13 @@ def test_noun_phrase_replacement_is_not_blocked(monkeypatch):
         monkeypatch, "<p>화제성 지표 1위라고 해요.</p>", "화제성 지표 1위", "화제성 지표 상위")
     assert "화제성 지표 상위라고" in post["content"]
     assert post["fact_check"]["broken_fixes"] == 0
+
+
+def test_series_and_single_paths_both_hold_broken_fixes():
+    """blog1은 시리즈 경로를 씁니다 — 두 발행 경로 모두 보류 조건을 읽어야 합니다."""
+    import inspect
+
+    import main
+
+    for func in (main.run_once, main.run_series):
+        assert "broken_fixes" in inspect.getsource(func), func.__name__

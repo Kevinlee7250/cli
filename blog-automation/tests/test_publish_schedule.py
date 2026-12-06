@@ -15,7 +15,7 @@
 import json
 import os
 import sys
-from datetime import datetime
+from datetime import datetime, timezone
 
 import pytest
 import yaml
@@ -159,3 +159,59 @@ def test_dashboard_can_read_and_write_the_plan():
     # 정의만 하고 부르지 않으면 화면에는 아무것도 안 뜹니다
     assert text.count("renderPublishSchedule()") >= 2
     assert "savePublishSchedule(" in text
+
+
+# ── 중복 발행 가드 (AIOPS-175) ───────────────────────────────────────────────
+
+def _registry(tmp_path, *rows):
+    path = tmp_path / "post_registry.json"
+    base = {"blogId": "blog1", "status": "published", "source": "auto"}
+    path.write_text(json.dumps([{**base, **r} for r in rows]), encoding="utf-8")
+    return str(path)
+
+
+# 2026-12-06 07:00 KST (= 12-05 22:00 UTC)
+_NOW = datetime(2026, 12, 5, 22, 0, tzinfo=timezone.utc)
+
+
+def test_published_today_uses_the_kst_date(tmp_path):
+    path = _registry(
+        tmp_path,
+        {"publishedAt": "2026-12-05T15:00:00"},   # KST 12-06 00:00 → 오늘
+        {"publishedAt": "2026-12-05T14:59:00"},   # KST 12-05 23:59 → 어제
+    )
+    assert ps.published_today("blog1", path, _NOW) == 1
+
+
+def test_published_today_counts_only_auto_published_of_that_blog(tmp_path):
+    at = "2026-12-05T21:00:00"
+    path = _registry(
+        tmp_path,
+        {"publishedAt": at},
+        {"publishedAt": at, "blogId": "blog2"},
+        {"publishedAt": at, "source": "manual"},
+        {"publishedAt": None, "status": "pending"},
+    )
+    assert ps.published_today("blog1", path, _NOW) == 1
+
+
+def test_remaining_plan_never_goes_negative(tmp_path):
+    at = "2026-12-05T21:00:00"
+    path = _registry(tmp_path, {"publishedAt": at}, {"publishedAt": at})
+    plan = {"blog1": 1, "blog2": 2, "blog3": 0}
+    assert ps.remaining_plan(plan, path, _NOW) == {"blog1": 0, "blog2": 2, "blog3": 0}
+
+
+def test_unreadable_registry_stops_instead_of_republishing(tmp_path):
+    with pytest.raises(OSError):
+        ps.published_today("blog1", str(tmp_path / "없는파일.json"), _NOW)
+
+
+@pytest.mark.parametrize("blog", ps.BLOG_IDS)
+def test_external_trigger_is_gated_like_the_schedule(blog):
+    cond = yaml.safe_load(_wf())["jobs"][f"publish-{blog}"]["if"]
+    auto_part, manual_part = cond.split("github.event_name != 'schedule'", 1)
+    assert "inputs.trigger_source == 'external_schedule'" in auto_part
+    assert "needs.rotation.result == 'success'" in auto_part
+    assert "inputs.trigger_source != 'external_schedule'" in manual_part
+

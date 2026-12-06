@@ -83,6 +83,14 @@ on:
         description: '특정 블로그 ID (blog1 / blog2 / blog3; 비워두면 세 블로그 순차 실행)'
         required: false
         default: ''
+      trigger_source:
+        description: '호출 주체 (외부 정시 트리거만 external_schedule — 발행 계획과 중복 방지 가드 적용)'
+        required: false
+        default: 'manual'
+        type: choice
+        options:
+          - manual
+          - external_schedule
 
 permissions:
   contents: write
@@ -133,7 +141,9 @@ jobs:
       - name: 오늘의 발행 계획 산출
         id: pick
         working-directory: blog-automation
-        run: python publish_schedule.py --github-output
+        # 자동 실행은 오늘 이미 발행한 편수를 뺍니다 — 예약 cron과 외부 트리거가
+        # 둘 다 불러도 하루 계획 편수를 넘지 않습니다 (AIOPS-175).
+        run: python publish_schedule.py --github-output ${{ (github.event_name == 'schedule' || inputs.trigger_source == 'external_schedule') && '--subtract-published' || '' }}
 
   # ────────────────────────────────────────────────────────────
   # Job 1: blog1 게시
@@ -148,8 +158,9 @@ jobs:
     # 스케줄이면 당번일 때만, 수동이면 blog_id 미지정(전체 순차) 또는 blog1 지정 시
     if: >
       always() &&
-      ((github.event_name == 'schedule' && needs.rotation.outputs.blog1 != '0') ||
-       (github.event_name != 'schedule' &&
+      (((github.event_name == 'schedule' || inputs.trigger_source == 'external_schedule') &&
+        needs.rotation.result == 'success' && needs.rotation.outputs.blog1 != '0') ||
+       (github.event_name != 'schedule' && inputs.trigger_source != 'external_schedule' &&
         (inputs.blog_id == '' || inputs.blog_id == 'blog1')))
 
     steps:
@@ -199,7 +210,7 @@ jobs:
           BLOGS_CONFIG='${{ secrets.BLOGS_CONFIG }}'
           BLOG_NAME="${{ secrets.BLOG_NAME }}"
           # 스케줄은 발행 계획의 편수를, 수동 실행은 입력값을 씁니다
-          POSTS_PER_RUN="${{ github.event_name == 'schedule' && needs.rotation.outputs.blog1 || (inputs.posts_per_run || '1') }}"
+          POSTS_PER_RUN="${{ (github.event_name == 'schedule' || inputs.trigger_source == 'external_schedule') && needs.rotation.outputs.blog1 || (inputs.posts_per_run || '1') }}"
           # 사람이 고른 글 구조 (auto면 키워드로 자동 판정 — 인자 생략)
           TYPE_ARG=""
           if [ -n "${{ inputs.article_type }}" ] && [ "${{ inputs.article_type }}" != "auto" ]; then
@@ -426,8 +437,9 @@ jobs:
     if: >
       always() &&
       (needs.publish-blog1.result == 'success' || needs.publish-blog1.result == 'skipped') &&
-      ((github.event_name == 'schedule' && needs.rotation.outputs.blog2 != '0') ||
-       (github.event_name != 'schedule' &&
+      (((github.event_name == 'schedule' || inputs.trigger_source == 'external_schedule') &&
+        needs.rotation.result == 'success' && needs.rotation.outputs.blog2 != '0') ||
+       (github.event_name != 'schedule' && inputs.trigger_source != 'external_schedule' &&
         (inputs.blog_id == '' || inputs.blog_id == 'blog2')))
 
     steps:
@@ -477,7 +489,7 @@ jobs:
           BLOGS_CONFIG='${{ secrets.BLOGS_CONFIG }}'
           BLOG_NAME="${{ secrets.BLOG_NAME }}"
           # 스케줄은 발행 계획의 편수를, 수동 실행은 입력값을 씁니다
-          POSTS_PER_RUN="${{ github.event_name == 'schedule' && needs.rotation.outputs.blog2 || (inputs.posts_per_run || '1') }}"
+          POSTS_PER_RUN="${{ (github.event_name == 'schedule' || inputs.trigger_source == 'external_schedule') && needs.rotation.outputs.blog2 || (inputs.posts_per_run || '1') }}"
           # 사람이 고른 글 구조 (auto면 키워드로 자동 판정 — 인자 생략)
           TYPE_ARG=""
           if [ -n "${{ inputs.article_type }}" ] && [ "${{ inputs.article_type }}" != "auto" ]; then
@@ -699,8 +711,9 @@ jobs:
       status: ${{ steps.publish.outputs.status }}
     if: >
       !cancelled() &&
-      ((github.event_name == 'schedule' && needs.rotation.outputs.blog3 != '0') ||
-       (github.event_name != 'schedule' &&
+      (((github.event_name == 'schedule' || inputs.trigger_source == 'external_schedule') &&
+        needs.rotation.result == 'success' && needs.rotation.outputs.blog3 != '0') ||
+       (github.event_name != 'schedule' && inputs.trigger_source != 'external_schedule' &&
         (inputs.blog_id == '' || inputs.blog_id == 'blog3')))
 
     steps:
@@ -750,7 +763,7 @@ jobs:
           BLOGS_CONFIG='${{ secrets.BLOGS_CONFIG }}'
           BLOG_NAME="${{ secrets.BLOG_NAME }}"
           # 스케줄은 발행 계획의 편수를, 수동 실행은 입력값을 씁니다
-          POSTS_PER_RUN="${{ github.event_name == 'schedule' && needs.rotation.outputs.blog3 || (inputs.posts_per_run || '1') }}"
+          POSTS_PER_RUN="${{ (github.event_name == 'schedule' || inputs.trigger_source == 'external_schedule') && needs.rotation.outputs.blog3 || (inputs.posts_per_run || '1') }}"
           # 사람이 고른 글 구조 (auto면 키워드로 자동 판정 — 인자 생략)
           TYPE_ARG=""
           if [ -n "${{ inputs.article_type }}" ] && [ "${{ inputs.article_type }}" != "auto" ]; then

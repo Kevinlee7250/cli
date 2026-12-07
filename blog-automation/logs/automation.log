@@ -1,110 +1,3 @@
-2026-12-06 12:23:05,626 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-06 12:23:22,706 [INFO] adsense_validator — AdSense 검증 ✅ [UPLOAD] 점수: 95/100 — '한국 부자 54만명 시대, AI 자산관리는 어디까지 왔나'
-2026-12-06 12:23:22,706 [INFO] adsense_validator —   ⚠️ AI 생성 의심도: 핵심요약·핵심포인트 박스, 표, '다음 섹션에서 짚어보겠습니다' 식 정형화된 전환 문구가 반복되어 AI 생성 패턴 의심
-2026-12-06 12:23:22,706 [INFO] main —   ✅ AdSense 검증 통과 (점수: 95/100) — 업로드
-2026-12-06 12:23:23,160 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-06 12:24:32,770 [WARNING] config — 응답이 max_tokens로 잘림 — 이어쓰기 요청
-2026-12-06 12:24:33,210 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-06 12:25:08,840 [INFO] final_editor —   ✏️ 제목 최종 교정: '한국 부자 54만명 시대, AI 자산관리는 어디까지 왔나' → '2026 한국 부자 54만명, AI 자산관리 활용법 총정리'
-2026-12-06 12:25:08,840 [INFO] final_editor —   ✏️ 메타 설명 교정 (121자)
-2026-12-06 12:25:08,840 [INFO] final_editor —   ✅ 3차 최종 편집 완료 — 긴 문단을 2~4문장 단위로 분리하고, H3 소제목을 추가해 가독성을 높였습니다. 요약 박스·표·FAQ·주의사항·작성자 메모 등 발행 필수 요소를 모두 배치하고 이미지 위치와 구체적인 alt 텍스트를 지정했습니다.
-2026-12-06 12:25:08,949 [INFO] related_posts — 내려간 글 2편을 관련 포스트 후보에서 제외
-2026-12-06 12:25:08,951 [INFO] related_posts — 관련 포스트 3개 섹션 생성
-2026-12-06 12:25:08,951 [INFO] blogger_uploader — 업로드 대상 블로그: 금융NEWS (blog_id=3612975334194190709)
-2026-12-06 12:25:10,084 [INFO] blogger_uploader — 업로드 성공: https://hoguasset.blogspot.com/2026/12/2026-54-ai.html
-2026-12-06 12:25:10,099 [INFO] main —   ✅ 업로드 성공: https://hoguasset.blogspot.com/2026/12/2026-54-ai.html
-2026-12-06 12:25:10,103 [INFO] main —   📱 소셜 콘텐츠 스위치 꺼짐 — 생성 건너뜀
-2026-12-06 12:25:10,111 [WARNING] dotenv.main — python-dotenv could not parse statement starting at line 34
-2026-12-06 12:25:10,112 [INFO] comment_manager — 
-🌱 씨앗 댓글 작성: '2026 한국 부자 54만명, AI 자산관리 활용법 총정리'
-2026-12-06 12:25:10,615 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-06 12:25:14,208 [INFO] comment_manager —   생성된 댓글: 좋은 글 감사합니다! 하나 덧붙이자면, 일반 투자자 입장에서는 '팀 PB'나 AI 분석 도구 자체보다 그걸 어떤 데이터로 학습·운영하는지, 그리...
-2026-12-06 12:28:14,329 [WARNING] comment_manager —   ⚠️ 댓글 게시 실패 [404]: <!DOCTYPE html>
-<html lang=en>
-  <meta charset=utf-8>
-  <meta name=viewport content="initial-scale=1, minimum-scale=1, width=device-width">
-  <title>Error 404 (Not Found)!!1</title>
-  <style>
-    *{ma — 큐잉
-2026-12-06 12:28:14,331 [INFO] comment_manager —   📥 댓글 큐잉: pending_comments.json (1개)
-2026-12-06 12:28:14,331 [INFO] main — 
-============================================================
-2026-12-06 12:28:14,331 [INFO] main — [금융NEWS] 완료: 성공 1개 / 실패 0개
-2026-12-06 12:28:14,331 [INFO] main — ============================================================
-2026-12-06 12:28:14,348 [INFO] dashboard_exporter — 실행 이력 저장 완료 (총 157개)
-2026-12-06 12:28:14,420 [INFO] dashboard_exporter — 분석 필드 유지: 42/61개 (등급·조회수·수익)
-2026-12-06 12:28:14,435 [INFO] dashboard_exporter —   시리즈: 50개 내보내기 완료
-2026-12-06 12:28:14,447 [INFO] dashboard_exporter —   SNS 데이터: 50개 내보내기 완료
-2026-12-06 12:28:14,905 [INFO] gsc_fetcher — GSC 데이터 수집 완료: 0개 쿼리 / 0개 카테고리
-2026-12-06 12:28:15,257 [INFO] gsc_fetcher — GSC 데이터 수집 완료: 0개 쿼리 / 0개 카테고리
-2026-12-06 12:28:15,259 [INFO] gsc_fetcher — GSC 대시보드 데이터 저장: /home/runner/work/cli/cli/blog-automation/../docs/data/gsc.json
-2026-12-06 12:28:15,261 [INFO] dashboard_exporter —   학습 이력: 12주 내보내기 완료
-2026-12-06 12:28:15,265 [INFO] dashboard_exporter —   수리 이력: 50건 내보내기 완료
-2026-12-06 12:28:15,284 [INFO] post_manager —   포스트 레지스트리: 전체 300개 (게시 254 / 실패 0 / 대기 30)
-2026-12-06 12:28:15,284 [INFO] dashboard_exporter — 대시보드 데이터 내보내기 완료 → /home/runner/work/cli/cli/blog-automation/../docs/data
-2026-12-06 12:28:15,284 [INFO] dashboard_exporter —   포스트: 61개 / 실행 이력: 120개 / 블로그: 3개
-2026-12-06 12:28:15,285 [INFO] main — 대시보드 데이터 업데이트 완료
-2026-12-06 12:28:15,285 [INFO] main — 발행 요약: 게시 1건 / 검토 대기 0건 / 실패 0건
-2026-12-07 10:18:48,465 [WARNING] dotenv.main — python-dotenv could not parse statement starting at line 34
-2026-12-07 10:18:49,582 [INFO] main — ============================================================
-2026-12-07 10:18:49,582 [INFO] main — [HOGU What?] 블로그 자동화 시작: 2026-12-07 10:18:49
-2026-12-07 10:18:49,582 [INFO] main — ============================================================
-2026-12-07 10:18:49,597 [INFO] keyword_collector — 타 블로그 최근 키워드 6개 중복 방지 코퍼스 합류
-2026-12-07 10:18:49,597 [INFO] keyword_collector — 포스팅 이력 코퍼스: 174개 항목 로드 (blog_id=blog1 중복 방지 기준)
-2026-12-07 10:18:49,629 [INFO] keyword_collector — 행사가 지난 시즌 예약 키워드 35개 제외: ['2026 추석 연휴 볼만한 영화 추천 방법', '10월 신작 드라마 OTT 비교 정리', '2026 가을 드라마 편성표 추천']...
-2026-12-07 10:18:49,629 [INFO] keyword_collector — 시즌 예약 키워드 1개 로드 (blog=blog1): ['2026 연말 개봉 영화 추천 직접 본 후기']
-2026-12-07 10:18:54,806 [INFO] keyword_collector — Naver 실시간 뉴스 헤드라인 수집: 40개
-2026-12-07 10:18:58,550 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-07 10:18:58,561 [INFO] keyword_collector — Naver 뉴스 → 블로그 키워드 변환: 4개
-2026-12-07 10:18:58,561 [INFO] keyword_collector — 네이버 실시간 뉴스 키워드: 4개
-2026-12-07 10:18:59,064 [INFO] keyword_collector — 고CPC 키워드 1개 주입 (blog_id=blog1): ['드라마 OST 저작권 유튜브 사용 가능 여부 직접 확인']
-2026-12-07 10:18:59,450 [INFO] gsc_fetcher — GSC 데이터 수집 완료: 0개 쿼리 / 0개 카테고리
-2026-12-07 10:18:59,451 [INFO] gsc_fetcher — GSC 고성과 카테고리 순위: []
-2026-12-07 10:18:59,452 [INFO] keyword_collector — 시간대 기반 주제 우선순위 적용: evening → drama
-2026-12-07 10:18:59,457 [INFO] keyword_collector — 유사 주제 제외 2개: ['드라마 OST 저작권 유튜브 사용 가능 여부 직접 확인', '2026 연말 개봉 영화 추천 직접 본 후기']
-2026-12-07 10:18:59,522 [INFO] keyword_collector —   [fallback] 2개: ['티빙 드라마 최신작 줄거리와 등장인물 관계도 정리', '쿠팡플레이 오리지널 드라마 완주 후기 솔직 리뷰']
-2026-12-07 10:18:59,522 [INFO] keyword_collector — 최종 선정 키워드 2개: ['티빙 드라마 최신작 줄거리와 등장인물 관계도 정리', '쿠팡플레이 오리지널 드라마 완주 후기 솔직 리뷰']
-2026-12-07 10:18:59,522 [INFO] main — 수집된 키워드 2개: ['티빙 드라마 최신작 줄거리와 등장인물 관계도 정리', '쿠팡플레이 오리지널 드라마 완주 후기 솔직 리뷰']
-2026-12-07 10:18:59,527 [INFO] main — 자동 시리즈 대기 중 (마지막 시리즈 2일 전, 5일 후 활성화)
-2026-12-07 10:18:59,528 [INFO] main — 단독 포스트 대상 키워드 1개: ['티빙 드라마 최신작 줄거리와 등장인물 관계도 정리']
-2026-12-07 10:18:59,537 [INFO] main — 
-[1/1] 키워드: '티빙 드라마 최신작 줄거리와 등장인물 관계도 정리'
-2026-12-07 10:18:59,537 [INFO] content_generator — 포스트 생성 중: '티빙 드라마 최신작 줄거리와 등장인물 관계도 정리'
-2026-12-07 10:19:03,836 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-07 10:19:03,837 [INFO] research_collector — 검색 의도: 티빙에서 방영 중인 최신 드라마의 줄거리와 등장인물 관계도를 알고 싶어하는 검색 의도
-2026-12-07 10:19:19,462 [INFO] research_collector — 자료 조사: 8개 수집 (신뢰 도메인 1개) — '티빙 드라마 최신작 줄거리와 등장인물 관계도 정리'
-2026-12-07 10:19:33,334 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-07 10:19:33,335 [INFO] evidence_builder — 자료팩 생성: 사실 7개 — '티빙 드라마 최신작 줄거리와 등장인물 관계도 정리'
-2026-12-07 10:19:51,288 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-07 10:19:51,289 [INFO] source_validator — 출처 검증: 6/7개 통과, 등급 분포 {'X': 1, 'D': 3, 'C': 3}
-2026-12-07 10:19:53,566 [INFO] content_generator — 드라마/영화 참고 데이터 수집 완료: '티빙 드라마 최신작 줄거리와 등장인물 관계도 정리'
-2026-12-07 10:19:53,567 [INFO] evidence_builder — 자료팩: 중요 사실 6개 제외 (A/B 등급 출처 없음)
-2026-12-07 10:19:53,567 [INFO] content_generator —   AI 제공자: CLAUDE (시도 1/3)
-2026-12-07 10:19:53,571 [WARNING] config — anthropic SDK가 'temperature' 인자를 받지 않아 제외하고 재시도합니다
-2026-12-07 10:19:54,421 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-07 10:21:46,953 [INFO] content_generator —   📌 핵심 요약 박스 삽입
-2026-12-07 10:21:47,577 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-07 10:22:02,815 [INFO] content_generator — 팩트체크: 이슈 5건 발견, 5건 자동 수정 적용
-2026-12-07 10:22:02,816 [INFO] content_generator — 이미지 계획 2건 사용: ['vintage walkie talkie detective silhouette', 'character relationship board detective drama']
-2026-12-07 10:22:03,010 [INFO] image_fetcher — 이미지 수집 성공: 'vintage walkie talkie detective silhouette' → 제목='london / skyscraper / walkie talkie / ar' (관련성=0.40)
-2026-12-07 10:22:03,450 [WARNING] image_fetcher — 이미지 없음: 'character relationship board detective drama'
-2026-12-07 10:22:03,772 [INFO] image_mirror — 🖼️ 이미지 자체 호스팅 1장 (docs/images)
-2026-12-07 10:22:03,772 [INFO] content_generator — 이미지 1장 수집 완료 (최소 1 / 최대 3)
-2026-12-07 10:22:03,787 [INFO] content_generator — 이미지 1개 본문 삽입 완료
-2026-12-07 10:22:03,789 [INFO] content_generator — 포스트 생성 완료: '두번째 시그널 줄거리·등장인물 관계도 정리' (3204자, 이미지 1개)
-2026-12-07 10:22:04,464 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-07 10:22:19,538 [INFO] adsense_validator — AdSense 검증 ✅ [UPLOAD] 점수: 95/100 — '두번째 시그널 줄거리·등장인물 관계도 정리'
-2026-12-07 10:22:19,538 [INFO] adsense_validator —   ⚠️ 이미지 정책: 이미지 1개뿐이며 alt 텍스트 명시 불명확, Pixabay 출처는 적법하나 양이 적음
-2026-12-07 10:22:19,541 [INFO] internal_linker — 내부 링크 후보 5개 발견
-2026-12-07 10:22:19,543 [INFO] internal_linker —   [1/5] '콘텐츠' -> https://www.hoguwhat.com/2026/11/vs-vs.html
-2026-12-07 10:22:19,547 [INFO] internal_linker —   [2/5] '알아야' -> https://hoguasset.blogspot.com/2026/12/2029.html
-2026-12-07 10:22:19,548 [INFO] internal_linker —   [3/5] '12월' -> https://hogugolfntraval.blogspot.com/2026/12/12.html
-2026-12-07 10:22:19,549 [INFO] internal_linker — 내부 링크 3개 삽입 완료
-2026-12-07 10:22:19,549 [INFO] main —   제목: 두번째 시그널 줄거리·등장인물 관계도 정리
-2026-12-07 10:22:19,549 [INFO] main —   이미지: 1개 삽입
-2026-12-07 10:22:19,549 [INFO] main —   글자 수: 3204자
-2026-12-07 10:22:20,875 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-07 10:22:38,145 [INFO] adsense_validator — AdSense 검증 ✅ [UPLOAD] 점수: 90/100 — '두번째 시그널 줄거리·등장인물 관계도 정리'
 2026-12-07 10:22:38,145 [INFO] adsense_validator —   ⚠️ 이미지 정책: 이미지 1장(Pixabay 라이선스 표기)만 사용, alt 텍스트 명확성 부족 및 이미지 수 적음
 2026-12-07 10:22:38,145 [INFO] adsense_validator —   ⚠️ AI 생성 의심도: '~로 알려져 있습니다', '~확인됩니다' 등 헤지성 표현과 정형화된 요약 패턴 반복
 2026-12-07 10:22:38,145 [INFO] main —   ✅ AdSense 검증 통과 (점수: 90/100) — 업로드
@@ -605,3 +498,117 @@
 2026-12-07 22:55:18,742 [INFO] dashboard_exporter —   포스트: 63개 / 실행 이력: 120개 / 블로그: 3개
 2026-12-07 22:55:18,742 [INFO] main — 대시보드 데이터 업데이트 완료
 2026-12-07 22:55:18,743 [INFO] main — 발행 요약: 게시 1건 / 검토 대기 0건 / 실패 0건
+2026-12-07 22:56:18,253 [WARNING] dotenv.main — python-dotenv could not parse statement starting at line 34
+2026-12-07 22:56:19,715 [INFO] main — ============================================================
+2026-12-07 22:56:19,715 [INFO] main — [HOGU 여행,스포츠,연예] 블로그 자동화 시작: 2026-12-07 22:56:19
+2026-12-07 22:56:19,715 [INFO] main — ============================================================
+2026-12-07 22:56:19,732 [INFO] keyword_collector — 타 블로그 최근 키워드 10개 중복 방지 코퍼스 합류
+2026-12-07 22:56:19,732 [INFO] keyword_collector — 포스팅 이력 코퍼스: 199개 항목 로드 (blog_id=blog2 중복 방지 기준)
+2026-12-07 22:56:19,750 [INFO] keyword_collector — 행사가 지난 시즌 예약 키워드 35개 제외: ['2026 추석 연휴 볼만한 영화 추천 방법', '10월 신작 드라마 OTT 비교 정리', '2026 가을 드라마 편성표 추천']...
+2026-12-07 22:56:23,926 [INFO] keyword_collector — Naver 실시간 뉴스 헤드라인 수집: 60개
+2026-12-07 22:56:31,455 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-07 22:56:31,471 [INFO] keyword_collector — Naver 뉴스 → 블로그 키워드 변환: 4개
+2026-12-07 22:56:31,471 [INFO] keyword_collector — 네이버 실시간 뉴스 키워드: 4개
+2026-12-07 22:56:32,251 [INFO] gsc_fetcher — GSC 데이터 수집 완료: 0개 쿼리 / 0개 카테고리
+2026-12-07 22:56:32,252 [INFO] gsc_fetcher — GSC 고성과 카테고리 순위: []
+2026-12-07 22:56:32,253 [INFO] keyword_collector — 시간대 기반 주제 우선순위 적용: morning → travel
+2026-12-07 22:56:32,277 [INFO] keyword_collector — 유사 주제 제외 12개: ['AI 컨시어지 호텔 서비스 추천 2026', '가을 단풍 골프장 라운드 코스 추천', '12월 대형마트 할인 정보 총정리', '제주도 여행 현지인처럼 즐기는 방법 솔직 후기', '부산 1박2일 혼자 여행 현실 비용 공개']
+2026-12-07 22:56:32,278 [INFO] keyword_collector —   [fallback] 2개: ['모로코 여행 혼자 가도 괜찮을까 솔직 후기', '프리미어리그 중계 무료로 보는 합법적인 방법']
+2026-12-07 22:56:32,278 [INFO] keyword_collector — 최종 선정 키워드 2개: ['모로코 여행 혼자 가도 괜찮을까 솔직 후기', '프리미어리그 중계 무료로 보는 합법적인 방법']
+2026-12-07 22:56:32,278 [INFO] main — 수집된 키워드 2개: ['모로코 여행 혼자 가도 괜찮을까 솔직 후기', '프리미어리그 중계 무료로 보는 합법적인 방법']
+2026-12-07 22:56:32,285 [INFO] main — 자동 시리즈 대기 중 (마지막 시리즈 0일 전, 7일 후 활성화)
+2026-12-07 22:56:32,285 [INFO] main — 단독 포스트 대상 키워드 1개: ['모로코 여행 혼자 가도 괜찮을까 솔직 후기']
+2026-12-07 22:56:32,297 [INFO] main — 
+[1/1] 키워드: '모로코 여행 혼자 가도 괜찮을까 솔직 후기'
+2026-12-07 22:56:32,297 [INFO] content_generator — 포스트 생성 중: '모로코 여행 혼자 가도 괜찮을까 솔직 후기'
+2026-12-07 22:56:39,421 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-07 22:56:39,423 [INFO] research_collector — 검색 의도: 모로코 혼자 여행 시 안전성과 실제 경험이 궁금한 예비 여행자의 정보 탐색
+2026-12-07 22:56:52,369 [INFO] research_collector — 자료 조사: 8개 수집 (신뢰 도메인 3개) — '모로코 여행 혼자 가도 괜찮을까 솔직 후기'
+2026-12-07 22:57:12,448 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-07 22:57:12,449 [INFO] evidence_builder — 자료팩 생성: 사실 5개 — '모로코 여행 혼자 가도 괜찮을까 솔직 후기'
+2026-12-07 22:57:23,285 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-07 22:57:23,286 [INFO] source_validator — 출처 검증: 2/5개 통과, 등급 분포 {'X': 3, 'A': 2}
+2026-12-07 22:57:23,288 [INFO] content_generator —   AI 제공자: CLAUDE (시도 1/3)
+2026-12-07 22:57:23,295 [WARNING] config — anthropic SDK가 'temperature' 인자를 받지 않아 제외하고 재시도합니다
+2026-12-07 22:57:23,865 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-07 22:58:24,497 [INFO] content_generator —   📌 핵심 요약 박스 삽입
+2026-12-07 22:58:24,497 [WARNING] content_generator — 컨텐츠 너무 짧음(2373자, 최소 2500자) — 재시도 1/3
+2026-12-07 22:58:27,498 [INFO] content_generator —   AI 제공자: CLAUDE (시도 2/3)
+2026-12-07 22:58:27,498 [WARNING] config — anthropic SDK가 'temperature' 인자를 받지 않아 제외하고 재시도합니다
+2026-12-07 22:58:28,070 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-07 22:59:27,500 [INFO] content_generator —   📌 핵심 요약 박스 삽입
+2026-12-07 22:59:27,501 [WARNING] content_generator — 컨텐츠 너무 짧음(2426자, 최소 2500자) — 재시도 2/3
+2026-12-07 22:59:30,501 [INFO] content_generator —   AI 제공자: CLAUDE (시도 3/3)
+2026-12-07 22:59:30,501 [WARNING] config — anthropic SDK가 'temperature' 인자를 받지 않아 제외하고 재시도합니다
+2026-12-07 22:59:31,614 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-07 23:00:45,795 [INFO] content_generator —   📌 핵심 요약 박스 삽입
+2026-12-07 23:00:46,395 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-07 23:01:07,907 [INFO] content_generator — 팩트체크: 이슈 1건 발견, 1건 자동 수정 적용
+2026-12-07 23:01:07,907 [INFO] content_generator — 이미지 계획 2건 사용: ['solo traveler marrakech medina alley', 'jemaa el fna square crowd']
+2026-12-07 23:01:08,614 [WARNING] image_fetcher — 이미지 없음: 'solo traveler marrakech medina alley'
+2026-12-07 23:01:08,849 [INFO] image_fetcher — 이미지 수집 성공: 'jemaa el fna square crowd' → 제목='marrakech / marketplace / morocco / baza' (관련성=0.75)
+2026-12-07 23:01:09,160 [INFO] image_mirror — 🖼️ 이미지 자체 호스팅 1장 (docs/images)
+2026-12-07 23:01:09,160 [INFO] content_generator — 이미지 1장 수집 완료 (최소 1 / 최대 3)
+2026-12-07 23:01:09,167 [INFO] content_generator — 이미지 1개 본문 삽입 완료
+2026-12-07 23:01:09,169 [INFO] content_generator — 포스트 생성 완료: '모로코 여행 혼자 가도 괜찮을까, 후기와 안전 정보 종합 정리' (2618자, 이미지 1개)
+2026-12-07 23:01:09,661 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-07 23:01:26,665 [INFO] adsense_validator — AdSense 검증 ✅ [UPLOAD] 점수: 90/100 — '모로코 여행 혼자 가도 괜찮을까, 후기와 안전 정보 종합 정리'
+2026-12-07 23:01:26,665 [INFO] adsense_validator —   ⚠️ 구조 및 가독성: H2 4개로 구조는 적절하나 일부 단락이 500자 이상으로 길게 이어져 가독성 저하 우려
+2026-12-07 23:01:26,665 [INFO] adsense_validator —   ⚠️ AI 생성 의심도: '핵심 요약'이 두 번 중복 서술되고 '그런데~' 전환구가 반복되어 AI 자동생성 패턴이 다소 엿보임
+2026-12-07 23:01:26,669 [INFO] internal_linker — 내부 링크 후보 5개 발견
+2026-12-07 23:01:26,670 [INFO] internal_linker —   [1/5] '여행자보험' -> https://www.hoguwhat.com/2026/11/blog-post_21.html
+2026-12-07 23:01:26,671 [INFO] internal_linker —   [2/5] '저렴하게' -> https://www.hoguwhat.com/2026/12/2026_01862056410.html
+2026-12-07 23:01:26,673 [INFO] internal_linker —   [3/5] '체크리스트' -> https://hogugolfntraval.blogspot.com/2026/12/2026_0156733820
+2026-12-07 23:01:26,675 [INFO] internal_linker — 내부 링크 3개 삽입 완료
+2026-12-07 23:01:26,675 [INFO] main —   제목: 모로코 여행 혼자 가도 괜찮을까, 후기와 안전 정보 종합 정리
+2026-12-07 23:01:26,675 [INFO] main —   이미지: 1개 삽입
+2026-12-07 23:01:26,675 [INFO] main —   글자 수: 2618자
+2026-12-07 23:01:27,174 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-07 23:01:43,437 [INFO] adsense_validator — AdSense 검증 ✅ [UPLOAD] 점수: 84/100 — '모로코 여행 혼자 가도 괜찮을까, 후기와 안전 정보 종합 정리'
+2026-12-07 23:01:43,437 [INFO] adsense_validator —   ⚠️ 구조 및 가독성: H2 4개는 적절하나 '아쉬웠다는 반응' 등 일부 단락이 500자 이상으로 길게 이어짐
+2026-12-07 23:01:43,437 [INFO] adsense_validator —   ⚠️ 이미지 정책: Pixabay 출처 이미지 1개로 저작권 문제는 없으나 정책상 이미지 관련 항목은 기본 warn 처리
+2026-12-07 23:01:43,437 [INFO] adsense_validator —   ⚠️ AI 생성 의심도: '~라는 평가가 많다/후기가 많다' 등 유사 문형이 반복되어 AI 생성 패턴 의심
+2026-12-07 23:01:43,437 [INFO] main —   ✅ AdSense 검증 통과 (점수: 84/100) — 업로드
+2026-12-07 23:01:43,920 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-07 23:02:53,326 [WARNING] config — 응답이 max_tokens로 잘림 — 이어쓰기 요청
+2026-12-07 23:02:53,844 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-07 23:03:41,513 [WARNING] final_editor —   ⚠️ 경험 주장 제목이라 교체하지 않음: '모로코 여행 혼자 가도 괜찮을까, 솔직 후기와 안전 정보 정리'
+2026-12-07 23:03:41,513 [INFO] final_editor —   ✏️ 메타 설명 교정 (120자)
+2026-12-07 23:03:41,513 [INFO] final_editor —   ✅ 3차 최종 편집 완료 — 긴 문단을 2~4문장 단위로 분리하고 H3 소제목을 추가해 가독성을 높였으며, 요약 박스·체크리스트 표·자료 정리 메모·주의사항·FAQ·작성자 메모를 모두 배치해 발행 가능한 형태로 완성했습니다.
+2026-12-07 23:03:41,628 [INFO] related_posts — 내려간 글 1편을 관련 포스트 후보에서 제외
+2026-12-07 23:03:41,630 [INFO] related_posts — 관련 포스트 3개 섹션 생성
+2026-12-07 23:03:41,630 [INFO] blogger_uploader — 업로드 대상 블로그: HOGU 여행,스포츠,연예 (blog_id=8903166932049624994)
+2026-12-07 23:03:42,383 [INFO] blogger_uploader — 업로드 성공: https://hogugolfntraval.blogspot.com/2026/12/blog-post_08.html
+2026-12-07 23:03:42,398 [INFO] main —   ✅ 업로드 성공: https://hogugolfntraval.blogspot.com/2026/12/blog-post_08.html
+2026-12-07 23:03:42,402 [INFO] main —   📱 소셜 콘텐츠 스위치 꺼짐 — 생성 건너뜀
+2026-12-07 23:03:42,410 [WARNING] dotenv.main — python-dotenv could not parse statement starting at line 34
+2026-12-07 23:03:42,411 [INFO] comment_manager — 
+🌱 씨앗 댓글 작성: '모로코 여행 혼자 가도 괜찮을까, 후기와 안전 정보 종합 정리'
+2026-12-07 23:03:43,177 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-07 23:03:46,766 [INFO] comment_manager —   생성된 댓글: 유심 관련해서 하나 팁 드리자면, 모로코는 오렌지(Orange)나 이노이(inwi) 통신사 유심을 공항이나 시내 매장에서 바로 살 수 있는데 혼...
+2026-12-07 23:06:46,924 [WARNING] comment_manager —   ⚠️ 댓글 게시 실패 [404]: <!DOCTYPE html>
+<html lang=en>
+  <meta charset=utf-8>
+  <meta name=viewport content="initial-scale=1, minimum-scale=1, width=device-width">
+  <title>Error 404 (Not Found)!!1</title>
+  <style>
+    *{ma — 큐잉
+2026-12-07 23:06:46,925 [INFO] comment_manager —   📥 댓글 큐잉: pending_comments.json (1개)
+2026-12-07 23:06:46,925 [INFO] main — 
+============================================================
+2026-12-07 23:06:46,926 [INFO] main — [HOGU 여행,스포츠,연예] 완료: 성공 1개 / 실패 0개
+2026-12-07 23:06:46,926 [INFO] main — ============================================================
+2026-12-07 23:06:46,943 [INFO] dashboard_exporter — 실행 이력 저장 완료 (총 164개)
+2026-12-07 23:06:47,002 [INFO] dashboard_exporter — 분석 필드 유지: 37/64개 (등급·조회수·수익)
+2026-12-07 23:06:47,014 [INFO] dashboard_exporter —   시리즈: 50개 내보내기 완료
+2026-12-07 23:06:47,026 [INFO] dashboard_exporter —   SNS 데이터: 50개 내보내기 완료
+2026-12-07 23:06:47,358 [INFO] gsc_fetcher — GSC 데이터 수집 완료: 0개 쿼리 / 0개 카테고리
+2026-12-07 23:06:47,627 [INFO] gsc_fetcher — GSC 데이터 수집 완료: 0개 쿼리 / 0개 카테고리
+2026-12-07 23:06:47,628 [INFO] gsc_fetcher — GSC 대시보드 데이터 저장: /home/runner/work/cli/cli/blog-automation/../docs/data/gsc.json
+2026-12-07 23:06:47,631 [INFO] dashboard_exporter —   학습 이력: 12주 내보내기 완료
+2026-12-07 23:06:47,634 [INFO] dashboard_exporter —   수리 이력: 50건 내보내기 완료
+2026-12-07 23:06:47,653 [INFO] post_manager —   포스트 레지스트리: 전체 300개 (게시 252 / 실패 0 / 대기 32)
+2026-12-07 23:06:47,654 [INFO] dashboard_exporter — 대시보드 데이터 내보내기 완료 → /home/runner/work/cli/cli/blog-automation/../docs/data
+2026-12-07 23:06:47,654 [INFO] dashboard_exporter —   포스트: 64개 / 실행 이력: 120개 / 블로그: 3개
+2026-12-07 23:06:47,654 [INFO] main — 대시보드 데이터 업데이트 완료
+2026-12-07 23:06:47,655 [INFO] main — 발행 요약: 게시 1건 / 검토 대기 0건 / 실패 0건

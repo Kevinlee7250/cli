@@ -158,6 +158,7 @@ def _diagnose_keyword_exhaustion(used_kw: dict) -> list[dict]:
 
 
 ANALYTICS_SUMMARY = os.path.join(_DOCS, "analytics_summary.json")
+GSC_MISMATCH_MIN_URLS = 20   # 이보다 적은 URL로는 매칭률 비율 판정을 하지 않음 (표본 부족)
 
 
 def _diagnose_measurement_health() -> list[dict]:
@@ -185,17 +186,29 @@ def _diagnose_measurement_health() -> list[dict]:
         })
         return issues
 
-    if ds.get("gscPageData") and ds.get("gscUrlsSeen", 0) > 0 and ds.get("gscMatchRate", 0) < 20:
-        issues.append({
-            "id": "gsc_url_mismatch",
-            "level": "high",
-            "message": (
-                f"GSC가 URL {ds.get('gscUrlsSeen')}개를 반환했지만 글 매칭률이 "
-                f"{ds.get('gscMatchRate')}% — 도메인 전환·URL 형식 불일치 의심"
-            ),
-            "context": {"dataSource": ds},
-            "fix": None,
-        })
+    # gscMatchRate는 'URL 일치율'이 아니라 '노출이 붙은 글 비율'이다. 검색 유입이 거의
+    # 없으면(2026-12 기준 30일 클릭 1회) 조인이 정상이어도 0이 되므로 이것만으로는
+    # 불일치를 단정하지 않는다 (2026-12-08 AIOPS-216, 12/5~12/7 반복 기록).
+    #  - 조인 실측(gscUrlsJoined)이 있으면: 글 URL을 2개 이상 받았는데 하나도 못 붙었을 때만.
+    #  - 없는 옛 요약이면: URL이 충분히(GSC_MISMATCH_MIN_URLS) 많을 때만 옛 규칙 적용.
+    if ds.get("gscPageData") and ds.get("gscUrlsSeen", 0) > 0:
+        if "gscUrlsJoined" in ds:
+            mismatch = ds.get("gscPostUrlsSeen", 0) >= 2 and ds.get("gscUrlsJoined", 0) == 0
+        else:
+            mismatch = (ds.get("gscUrlsSeen", 0) >= GSC_MISMATCH_MIN_URLS
+                        and ds.get("gscMatchRate", 0) < 20)
+        if mismatch:
+            issues.append({
+                "id": "gsc_url_mismatch",
+                "level": "high",
+                "message": (
+                    f"GSC가 글 URL {ds.get('gscPostUrlsSeen', ds.get('gscUrlsSeen'))}개를 반환했지만 "
+                    f"글과 조인된 URL이 {ds.get('gscUrlsJoined', 0)}개 — "
+                    "도메인 전환·URL 형식 불일치 의심 (gscUnmatchedPostUrls 확인)"
+                ),
+                "context": {"dataSource": ds},
+                "fix": None,
+            })
 
     if not ds.get("bloggerApi"):
         issues.append({

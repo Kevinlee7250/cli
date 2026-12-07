@@ -394,6 +394,36 @@
         "deploy-dashboard.yml"
       ],
       "cron_count": 1
+    },
+    {
+      "id": "ops-watch-daily",
+      "workflow": "ops-watch.yml",
+      "cron_utc": "10 1 * * *",
+      "cron_kst": "매일 10:10 KST",
+      "description": "🩺 운영 감시 (조용한 실패·제휴 링크 규칙·블로그 간 중복)",
+      "category": "monitoring",
+      "priority": 2,
+      "enabled": true,
+      "timeout_minutes": 20,
+      "retry_on_failure": false,
+      "max_retries": 0,
+      "depends_on": [],
+      "cron_count": 1
+    },
+    {
+      "id": "realtime-watch",
+      "workflow": "realtime-watch.yml",
+      "cron_utc": "7,37 * * * *",
+      "cron_kst": "30분마다 (매시 07·37분)",
+      "description": "👀 실시간 감시 DRY-RUN (읽기 전용)",
+      "category": "monitoring",
+      "priority": 2,
+      "enabled": true,
+      "timeout_minutes": 5,
+      "retry_on_failure": false,
+      "max_retries": 0,
+      "depends_on": [],
+      "cron_count": 1
     }
   ],
   "categories": {

@@ -24,6 +24,7 @@ CLI 사용법:
 
 import argparse
 import json
+import re
 import logging
 import os
 import sys
@@ -250,6 +251,22 @@ def _normalize_url(url: str) -> str:
 def _build_gsc_lookup(gsc_page_data: dict[str, dict]) -> dict[str, dict]:
     """정규화 키로 조회 가능한 GSC 데이터 사본을 만듭니다."""
     return {_normalize_url(u): v for u, v in (gsc_page_data or {}).items() if u}
+
+
+_POST_URL_RE = re.compile(r"/\d{4}/\d{2}/[^/]+\.html$")
+
+
+def _is_post_url(url: str) -> bool:
+    """Blogger 글 URL(/YYYY/MM/slug.html)인지. 홈·라벨·검색·고정 페이지는 제외합니다.
+
+    GSC page 차원은 글이 아닌 URL(홈, /search/label/…)도 돌려주므로, 그런 URL이
+    '글과 매칭 안 됨'으로 세어지면 URL 조인이 정상이어도 불일치로 오판합니다.
+    """
+    from urllib.parse import urlparse
+    try:
+        return bool(_POST_URL_RE.search(urlparse((url or "").strip()).path or ""))
+    except Exception:
+        return False
 
 
 def estimate_post_pageviews(
@@ -526,6 +543,11 @@ def run_analytics(
     # 검색의도별 성과 — 어떤 의도의 글이 실제로 잘 나가는지 비교용 (search_intent.py)
     search_intent_breakdown: dict[str, dict] = {}
     total_gsc_urls_seen = 0   # GSC가 돌려준 URL 총 개수 (블로그 전체 누적)
+    # URL 조인 자체의 건전성 — '노출이 붙은 글 비율'(gscMatchRate)과 별개로 센다.
+    # 검색 유입이 거의 없으면 조인이 정상이어도 gscMatchRate는 0이 된다 (2026-12-08 AIOPS-216).
+    gsc_post_urls_seen = 0
+    gsc_urls_joined = 0
+    gsc_unmatched_post_urls: list[str] = []
     any_gsc_data = False
 
     cfg_by_id = {c.get("id", "blog1"): c for c in blog_configs}
@@ -550,6 +572,15 @@ def run_analytics(
 
         gsc_lookup = _build_gsc_lookup(gsc_page_data)
         total_gsc_urls_seen += len(gsc_page_data or {})
+        _post_keys = {_normalize_url(p.get("blogUrl", "")) for p in blog_posts if p.get("blogUrl")}
+        for _u in (gsc_page_data or {}):
+            if not _is_post_url(_u):
+                continue
+            gsc_post_urls_seen += 1
+            if _normalize_url(_u) in _post_keys:
+                gsc_urls_joined += 1
+            elif len(gsc_unmatched_post_urls) < 10:
+                gsc_unmatched_post_urls.append(_u)
         blog_bd = {"posts": len(blog_posts), "grade_counts": {"S": 0, "A": 0, "B": 0, "C": 0},
                    "pageviews30d": blog_views_30d, "gscClicks30d": blog_gsc_clicks}
 
@@ -678,6 +709,9 @@ def run_analytics(
             # GSC가 데이터를 돌려줬는데 우리 글과 매칭된 비율 — 도메인 전환·URL 형식
             # 불일치로 성과가 조용히 0으로 집계되는 것을 감지하기 위한 지표
             "gscUrlsSeen": total_gsc_urls_seen,
+            "gscPostUrlsSeen": gsc_post_urls_seen,
+            "gscUrlsJoined": gsc_urls_joined,
+            "gscUnmatchedPostUrls": gsc_unmatched_post_urls,
             "gscMatchRate": round(
                 sum(1 for p in posts if p.get("gscImpressions30d", 0) > 0) / len(posts) * 100, 1
             ) if posts else 0.0,

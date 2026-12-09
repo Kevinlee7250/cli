@@ -17,7 +17,8 @@
 
 적용 범위
 ─────────
-스케줄 실행에만 씁니다. 수동 발행(workflow_dispatch의 blog_id·posts_per_run,
+자동 실행(스케줄, 또는 trigger_source=external_schedule인 외부 트리거)에만
+씁니다. 사람의 수동 발행(workflow_dispatch의 blog_id·posts_per_run,
 manual-publish 워크플로)은 이 계획과 무관하게 그대로 동작합니다 — 급할 때
 설정을 건드리지 않고 바로 올릴 수 있어야 하기 때문입니다.
 """
@@ -31,6 +32,8 @@ from datetime import datetime, timedelta, timezone
 logger = logging.getLogger(__name__)
 
 SCHEDULE_PATH = os.path.join(os.path.dirname(__file__), "publish_schedule.json")
+
+REGISTRY_PATH = os.path.join(os.path.dirname(__file__), "logs", "post_registry.json")
 
 BLOG_IDS = ("blog1", "blog2", "blog3")
 MAX_POSTS_PER_DAY = 5
@@ -109,13 +112,57 @@ def plan_for_today(schedule: dict | None = None,
     return {b: posts_for_today(b, sched, now) for b in BLOG_IDS}
 
 
+# ── 중복 발행 가드 (AIOPS-175) ───────────────────────────────────────────────
+# 외부 정시 트리거(workflow_dispatch)와 예약 cron을 함께 켜 두면 같은 날 두 번
+# 불립니다. 자동 실행은 '계획 편수 − 오늘 이미 발행한 편수'만 발행합니다.
+
+def published_today(blog_id: str, registry_path: str = REGISTRY_PATH,
+                    now: datetime | None = None) -> int:
+    """오늘(KST) 이 블로그에 자동 발행(source=auto)된 글 수.
+
+    원장을 못 읽으면 예외를 그대로 올립니다. 0으로 보면 이미 올린 글을 또
+    올릴 수 있으므로, 설정 파일과 달리 여기서는 멈추는 쪽이 안전합니다.
+    publishedAt에 시간대가 없으면 UTC로 봅니다(GitHub 러너 기준).
+    """
+    with open(registry_path, encoding="utf-8") as f:
+        registry = json.load(f)
+    if not isinstance(registry, list):
+        raise ValueError("발행 원장 형식이 list가 아닙니다")
+
+    today = (now or datetime.now(KST)).astimezone(KST).date()
+    count = 0
+    for post in registry:
+        if (post.get("blogId") != blog_id or post.get("status") != "published"
+                or post.get("source") != "auto" or not post.get("publishedAt")):
+            continue
+        at = datetime.fromisoformat(post["publishedAt"].replace("Z", "+00:00"))
+        if at.tzinfo is None:
+            at = at.replace(tzinfo=timezone.utc)
+        if at.astimezone(KST).date() == today:
+            count += 1
+    return count
+
+
+def remaining_plan(plan: dict[str, int], registry_path: str = REGISTRY_PATH,
+                   now: datetime | None = None) -> dict[str, int]:
+    """계획에서 오늘 이미 발행한 편수를 뺍니다 (음수는 0)."""
+    return {
+        b: max(0, n - published_today(b, registry_path, now)) if n else 0
+        for b, n in plan.items()
+    }
+
+
 def main() -> int:
     p = argparse.ArgumentParser(description="오늘의 블로그별 발행 계획을 출력합니다")
     p.add_argument("--github-output", action="store_true",
                    help="GITHUB_OUTPUT 형식으로 기록 (워크플로에서 사용)")
+    p.add_argument("--subtract-published", action="store_true",
+                   help="오늘(KST) 이미 자동 발행한 편수를 뺍니다 (자동 실행 중복 방지)")
     args = p.parse_args()
 
     plan = plan_for_today()
+    if args.subtract_published:
+        plan = remaining_plan(plan)
     total = sum(plan.values())
     for blog, n in plan.items():
         print(f"  {blog}: {n}편" + (" (오늘 쉼)" if n == 0 else ""))

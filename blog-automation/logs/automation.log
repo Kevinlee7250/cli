@@ -1,107 +1,3 @@
-2026-12-07 23:01:43,437 [INFO] adsense_validator — AdSense 검증 ✅ [UPLOAD] 점수: 84/100 — '모로코 여행 혼자 가도 괜찮을까, 후기와 안전 정보 종합 정리'
-2026-12-07 23:01:43,437 [INFO] adsense_validator —   ⚠️ 구조 및 가독성: H2 4개는 적절하나 '아쉬웠다는 반응' 등 일부 단락이 500자 이상으로 길게 이어짐
-2026-12-07 23:01:43,437 [INFO] adsense_validator —   ⚠️ 이미지 정책: Pixabay 출처 이미지 1개로 저작권 문제는 없으나 정책상 이미지 관련 항목은 기본 warn 처리
-2026-12-07 23:01:43,437 [INFO] adsense_validator —   ⚠️ AI 생성 의심도: '~라는 평가가 많다/후기가 많다' 등 유사 문형이 반복되어 AI 생성 패턴 의심
-2026-12-07 23:01:43,437 [INFO] main —   ✅ AdSense 검증 통과 (점수: 84/100) — 업로드
-2026-12-07 23:01:43,920 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-07 23:02:53,326 [WARNING] config — 응답이 max_tokens로 잘림 — 이어쓰기 요청
-2026-12-07 23:02:53,844 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-07 23:03:41,513 [WARNING] final_editor —   ⚠️ 경험 주장 제목이라 교체하지 않음: '모로코 여행 혼자 가도 괜찮을까, 솔직 후기와 안전 정보 정리'
-2026-12-07 23:03:41,513 [INFO] final_editor —   ✏️ 메타 설명 교정 (120자)
-2026-12-07 23:03:41,513 [INFO] final_editor —   ✅ 3차 최종 편집 완료 — 긴 문단을 2~4문장 단위로 분리하고 H3 소제목을 추가해 가독성을 높였으며, 요약 박스·체크리스트 표·자료 정리 메모·주의사항·FAQ·작성자 메모를 모두 배치해 발행 가능한 형태로 완성했습니다.
-2026-12-07 23:03:41,628 [INFO] related_posts — 내려간 글 1편을 관련 포스트 후보에서 제외
-2026-12-07 23:03:41,630 [INFO] related_posts — 관련 포스트 3개 섹션 생성
-2026-12-07 23:03:41,630 [INFO] blogger_uploader — 업로드 대상 블로그: HOGU 여행,스포츠,연예 (blog_id=8903166932049624994)
-2026-12-07 23:03:42,383 [INFO] blogger_uploader — 업로드 성공: https://hogugolfntraval.blogspot.com/2026/12/blog-post_08.html
-2026-12-07 23:03:42,398 [INFO] main —   ✅ 업로드 성공: https://hogugolfntraval.blogspot.com/2026/12/blog-post_08.html
-2026-12-07 23:03:42,402 [INFO] main —   📱 소셜 콘텐츠 스위치 꺼짐 — 생성 건너뜀
-2026-12-07 23:03:42,410 [WARNING] dotenv.main — python-dotenv could not parse statement starting at line 34
-2026-12-07 23:03:42,411 [INFO] comment_manager — 
-🌱 씨앗 댓글 작성: '모로코 여행 혼자 가도 괜찮을까, 후기와 안전 정보 종합 정리'
-2026-12-07 23:03:43,177 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-07 23:03:46,766 [INFO] comment_manager —   생성된 댓글: 유심 관련해서 하나 팁 드리자면, 모로코는 오렌지(Orange)나 이노이(inwi) 통신사 유심을 공항이나 시내 매장에서 바로 살 수 있는데 혼...
-2026-12-07 23:06:46,924 [WARNING] comment_manager —   ⚠️ 댓글 게시 실패 [404]: <!DOCTYPE html>
-<html lang=en>
-  <meta charset=utf-8>
-  <meta name=viewport content="initial-scale=1, minimum-scale=1, width=device-width">
-  <title>Error 404 (Not Found)!!1</title>
-  <style>
-    *{ma — 큐잉
-2026-12-07 23:06:46,925 [INFO] comment_manager —   📥 댓글 큐잉: pending_comments.json (1개)
-2026-12-07 23:06:46,925 [INFO] main — 
-============================================================
-2026-12-07 23:06:46,926 [INFO] main — [HOGU 여행,스포츠,연예] 완료: 성공 1개 / 실패 0개
-2026-12-07 23:06:46,926 [INFO] main — ============================================================
-2026-12-07 23:06:46,943 [INFO] dashboard_exporter — 실행 이력 저장 완료 (총 164개)
-2026-12-07 23:06:47,002 [INFO] dashboard_exporter — 분석 필드 유지: 37/64개 (등급·조회수·수익)
-2026-12-07 23:06:47,014 [INFO] dashboard_exporter —   시리즈: 50개 내보내기 완료
-2026-12-07 23:06:47,026 [INFO] dashboard_exporter —   SNS 데이터: 50개 내보내기 완료
-2026-12-07 23:06:47,358 [INFO] gsc_fetcher — GSC 데이터 수집 완료: 0개 쿼리 / 0개 카테고리
-2026-12-07 23:06:47,627 [INFO] gsc_fetcher — GSC 데이터 수집 완료: 0개 쿼리 / 0개 카테고리
-2026-12-07 23:06:47,628 [INFO] gsc_fetcher — GSC 대시보드 데이터 저장: /home/runner/work/cli/cli/blog-automation/../docs/data/gsc.json
-2026-12-07 23:06:47,631 [INFO] dashboard_exporter —   학습 이력: 12주 내보내기 완료
-2026-12-07 23:06:47,634 [INFO] dashboard_exporter —   수리 이력: 50건 내보내기 완료
-2026-12-07 23:06:47,653 [INFO] post_manager —   포스트 레지스트리: 전체 300개 (게시 252 / 실패 0 / 대기 32)
-2026-12-07 23:06:47,654 [INFO] dashboard_exporter — 대시보드 데이터 내보내기 완료 → /home/runner/work/cli/cli/blog-automation/../docs/data
-2026-12-07 23:06:47,654 [INFO] dashboard_exporter —   포스트: 64개 / 실행 이력: 120개 / 블로그: 3개
-2026-12-07 23:06:47,654 [INFO] main — 대시보드 데이터 업데이트 완료
-2026-12-07 23:06:47,655 [INFO] main — 발행 요약: 게시 1건 / 검토 대기 0건 / 실패 0건
-2026-12-07 23:07:41,168 [WARNING] dotenv.main — python-dotenv could not parse statement starting at line 34
-2026-12-07 23:07:42,107 [INFO] main — ============================================================
-2026-12-07 23:07:42,107 [INFO] main — [금융NEWS] 블로그 자동화 시작: 2026-12-07 23:07:42
-2026-12-07 23:07:42,107 [INFO] main — ============================================================
-2026-12-07 23:07:42,121 [INFO] keyword_collector — 타 블로그 최근 키워드 12개 중복 방지 코퍼스 합류
-2026-12-07 23:07:42,122 [INFO] keyword_collector — 포스팅 이력 코퍼스: 246개 항목 로드 (blog_id=blog3 중복 방지 기준)
-2026-12-07 23:07:42,126 [INFO] keyword_collector — 행사가 지난 시즌 예약 키워드 35개 제외: ['2026 추석 연휴 볼만한 영화 추천 방법', '10월 신작 드라마 OTT 비교 정리', '2026 가을 드라마 편성표 추천']...
-2026-12-07 23:07:46,825 [INFO] keyword_collector — Naver 실시간 뉴스 헤드라인 수집: 40개
-2026-12-07 23:07:52,056 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-07 23:07:52,066 [INFO] keyword_collector — Naver 뉴스 → 블로그 키워드 변환: 4개
-2026-12-07 23:07:52,066 [INFO] keyword_collector — 네이버 실시간 뉴스 키워드: 4개
-2026-12-07 23:07:52,572 [INFO] keyword_collector — 고CPC 키워드 1개 주입 (blog_id=blog3): ['주택담보대출 금리 최저 은행 2026 직접 발품 팔아 비교']
-2026-12-07 23:07:52,980 [INFO] gsc_fetcher — GSC 데이터 수집 완료: 0개 쿼리 / 0개 카테고리
-2026-12-07 23:07:52,981 [INFO] gsc_fetcher — GSC 고성과 카테고리 순위: []
-2026-12-07 23:07:52,987 [INFO] keyword_collector — 유사 주제 제외 1개: ['주택담보대출 금리 최저 은행 2026 직접 발품 팔아 비교']
-2026-12-07 23:07:52,988 [INFO] keyword_collector —   [naver_realtime] 2개: ['서학개미 미국주식 24시간 거래 시작, 투자자가 알아야 할 것', '반도체 메모리 고점론 2026 코스피 전망과 대응 전략']
-2026-12-07 23:07:52,988 [INFO] keyword_collector — 최종 선정 키워드 2개: ['서학개미 미국주식 24시간 거래 시작, 투자자가 알아야 할 것', '반도체 메모리 고점론 2026 코스피 전망과 대응 전략']
-2026-12-07 23:07:52,988 [INFO] main — 수집된 키워드 2개: ['서학개미 미국주식 24시간 거래 시작, 투자자가 알아야 할 것', '반도체 메모리 고점론 2026 코스피 전망과 대응 전략']
-2026-12-07 23:07:52,993 [INFO] main — 자동 시리즈 대기 중 (마지막 시리즈 0일 전, 7일 후 활성화)
-2026-12-07 23:07:52,993 [INFO] main — 단독 포스트 대상 키워드 1개: ['서학개미 미국주식 24시간 거래 시작, 투자자가 알아야 할 것']
-2026-12-07 23:07:53,003 [INFO] main — 
-[1/1] 키워드: '서학개미 미국주식 24시간 거래 시작, 투자자가 알아야 할 것'
-2026-12-07 23:07:53,003 [INFO] content_generator — 포스트 생성 중: '서학개미 미국주식 24시간 거래 시작, 투자자가 알아야 할 것'
-2026-12-07 23:08:00,005 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-07 23:08:00,006 [INFO] research_collector — 검색 의도: 서학개미(해외주식 투자 한국인 개인투자자)가 미국주식 24시간 거래 서비스의 시행 여부, 시기, 이용 방법과
-2026-12-07 23:08:12,641 [INFO] research_collector — 자료 조사: 8개 수집 (신뢰 도메인 0개) — '서학개미 미국주식 24시간 거래 시작, 투자자가 알아야 할 것'
-2026-12-07 23:08:25,310 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-07 23:08:25,311 [INFO] evidence_builder — 자료팩 생성: 사실 6개 — '서학개미 미국주식 24시간 거래 시작, 투자자가 알아야 할 것'
-2026-12-07 23:08:52,381 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-07 23:08:52,382 [INFO] source_validator — 출처 검증: 5/6개 통과, 등급 분포 {'C': 4, 'X': 1, 'B': 1}
-2026-12-07 23:08:52,384 [INFO] evidence_builder — 자료팩: 중요 사실 4개 제외 (A/B 등급 출처 없음)
-2026-12-07 23:08:52,384 [INFO] content_generator —   AI 제공자: CLAUDE (시도 1/3)
-2026-12-07 23:08:52,388 [WARNING] config — anthropic SDK가 'temperature' 인자를 받지 않아 제외하고 재시도합니다
-2026-12-07 23:08:52,947 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-07 23:10:42,580 [INFO] content_generator —   📌 핵심 요약 박스 삽입
-2026-12-07 23:10:42,581 [WARNING] content_generator — 읽기 난이도 기준 미달(['전문용어 1개(스프레드)가 쉬운 설명 없이 사용됨']) — 재작성 요청 1/3
-2026-12-07 23:10:44,581 [INFO] content_generator —   AI 제공자: CLAUDE (시도 2/3)
-2026-12-07 23:10:44,582 [WARNING] config — anthropic SDK가 'temperature' 인자를 받지 않아 제외하고 재시도합니다
-2026-12-07 23:10:45,081 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-07 23:12:02,115 [INFO] content_generator —   📌 핵심 요약 박스 삽입
-2026-12-07 23:12:02,572 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-07 23:12:23,376 [INFO] content_generator — 팩트체크: 이슈 5건 발견, 4건 자동 수정 적용
-2026-12-07 23:12:23,377 [INFO] content_generator — 이미지 계획 2건 사용: ['night stock trading smartphone', 'stock market extended hours chart']
-2026-12-07 23:12:23,581 [INFO] image_fetcher — 이미지 수집 성공: 'night stock trading smartphone' → 제목='stock / iphone / business / mobile / pho' (관련성=0.50)
-2026-12-07 23:12:24,019 [WARNING] image_fetcher — 이미지 없음: 'stock market extended hours chart'
-2026-12-07 23:12:24,223 [INFO] image_mirror — 🖼️ 이미지 자체 호스팅 1장 (docs/images)
-2026-12-07 23:12:24,223 [INFO] content_generator — 이미지 1장 수집 완료 (최소 1 / 최대 3)
-2026-12-07 23:12:24,229 [INFO] content_generator — 이미지 1개 본문 삽입 완료
-2026-12-07 23:12:24,230 [INFO] content_generator — 포스트 생성 완료: '미국 주식 24시간 거래, 서학개미가 지금 확인해야 할 것들' (3234자, 이미지 1개)
-2026-12-07 23:12:24,658 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-07 23:12:45,806 [WARNING] config — 응답이 max_tokens로 잘림 — 이어쓰기 요청
-2026-12-07 23:12:46,221 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-07 23:12:50,875 [INFO] adsense_validator — AdSense 검증 ⚠️ [REVIEW] 점수: 69/100 — '미국 주식 24시간 거래, 서학개미가 지금 확인해야 할 것들'
-2026-12-07 23:12:50,875 [INFO] adsense_validator —   ⚠️ 원본성 및 품질: 글자수(3234자)는 기준 충족하나 핵심 문장('공식 거래소는 안 바뀜' vs '이미 23시간 거래로 확대됨')이 서로 모순되어 정보 정확성이 떨어짐
-2026-12-07 23:12:50,875 [INFO] adsense_validator —   ⚠️ 구조 및 가독성: H2 7개로 구조는 양호하나 일부 단락(거래시간 설명부)이 500자 이상으로 길게 이어짐
-2026-12-07 23:12:50,875 [INFO] adsense_validator —   ⚠️ 유해/금지 콘텐츠: 투자 리스크 안내는 있으나 '공식 거래소가 이미 23시간 운영 확대됨'이라는 사실과 다른 단정적 서술이 혼재해 오해 유발 가능
 2026-12-07 23:12:50,876 [INFO] adsense_validator —   ⚠️ E-E-A-T 신뢰도: 6개 출처·날짜 인용은 긍정적이나 본문 내 사실 모순(거래소 공식 확대 여부)이 신뢰도를 저해함
 2026-12-07 23:12:50,876 [INFO] adsense_validator —   ⚠️ 이미지 정책: Pixabay 출처 이미지 1개 포함(저작권 문제 없음)이나 alt 텍스트 명시 여부 불명확, 정책상 기본 warn
 2026-12-07 23:12:50,876 [INFO] adsense_validator —   ⚠️ AI 생성 의심도: 
@@ -602,3 +498,106 @@
 2026-12-09 22:55:44,350 [INFO] dashboard_exporter —   포스트: 69개 / 실행 이력: 120개 / 블로그: 3개
 2026-12-09 22:55:44,350 [INFO] main — 대시보드 데이터 업데이트 완료
 2026-12-09 22:55:44,351 [INFO] main — 발행 요약: 게시 1건 / 검토 대기 0건 / 실패 0건
+2026-12-09 22:56:38,631 [WARNING] dotenv.main — python-dotenv could not parse statement starting at line 34
+2026-12-09 22:56:40,067 [INFO] main — ============================================================
+2026-12-09 22:56:40,068 [INFO] main — [HOGU 여행,스포츠,연예] 블로그 자동화 시작: 2026-12-09 22:56:40
+2026-12-09 22:56:40,068 [INFO] main — ============================================================
+2026-12-09 22:56:40,086 [INFO] keyword_collector — 타 블로그 최근 키워드 8개 중복 방지 코퍼스 합류
+2026-12-09 22:56:40,086 [INFO] keyword_collector — 포스팅 이력 코퍼스: 202개 항목 로드 (blog_id=blog2 중복 방지 기준)
+2026-12-09 22:56:40,100 [INFO] keyword_collector — 행사가 지난 시즌 예약 키워드 35개 제외: ['2026 추석 연휴 볼만한 영화 추천 방법', '10월 신작 드라마 OTT 비교 정리', '2026 가을 드라마 편성표 추천']...
+2026-12-09 22:56:44,719 [INFO] keyword_collector — Naver 실시간 뉴스 헤드라인 수집: 60개
+2026-12-09 22:56:49,083 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-09 22:56:49,098 [INFO] keyword_collector — Naver 뉴스 → 블로그 키워드 변환: 4개
+2026-12-09 22:56:49,098 [INFO] keyword_collector — 네이버 실시간 뉴스 키워드: 4개
+2026-12-09 22:56:49,728 [INFO] gsc_fetcher — GSC 데이터 수집 완료: 0개 쿼리 / 0개 카테고리
+2026-12-09 22:56:49,729 [INFO] gsc_fetcher — GSC 고성과 카테고리 순위: []
+2026-12-09 22:56:49,730 [INFO] keyword_collector — 시간대 기반 주제 우선순위 적용: morning → travel
+2026-12-09 22:56:49,755 [INFO] keyword_collector — 유사 주제 제외 12개: ['호텔 AI 컨시어지 서비스 도입 현황과 활용법', '가을 단풍 골프장 추천 베스트 코스', '연말 아울렛 쇼핑 할인 정보 총정리', '제주도 여행 현지인처럼 즐기는 방법 솔직 후기', '부산 1박2일 혼자 여행 현실 비용 공개']
+2026-12-09 22:56:49,755 [INFO] keyword_collector —   [fallback] 2개: ['국내 프로축구 K리그 직관 좌석 추천과 관람 팁', '테니스 입문자가 처음 라켓 살 때 알아야 할 것']
+2026-12-09 22:56:49,755 [INFO] keyword_collector — 최종 선정 키워드 2개: ['국내 프로축구 K리그 직관 좌석 추천과 관람 팁', '테니스 입문자가 처음 라켓 살 때 알아야 할 것']
+2026-12-09 22:56:49,755 [INFO] main — 수집된 키워드 2개: ['국내 프로축구 K리그 직관 좌석 추천과 관람 팁', '테니스 입문자가 처음 라켓 살 때 알아야 할 것']
+2026-12-09 22:56:49,761 [INFO] main — 자동 시리즈 대기 중 (마지막 시리즈 2일 전, 5일 후 활성화)
+2026-12-09 22:56:49,762 [INFO] main — 단독 포스트 대상 키워드 1개: ['국내 프로축구 K리그 직관 좌석 추천과 관람 팁']
+2026-12-09 22:56:49,774 [INFO] main — 
+[1/1] 키워드: '국내 프로축구 K리그 직관 좌석 추천과 관람 팁'
+2026-12-09 22:56:49,774 [INFO] content_generator — 포스트 생성 중: '국내 프로축구 K리그 직관 좌석 추천과 관람 팁'
+2026-12-09 22:56:55,957 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-09 22:56:55,958 [INFO] research_collector — 검색 의도: K리그 경기장별 좌석 위치와 직관 꿀팁을 알고 싶어하는 축구 팬을 위한 정보 탐색
+2026-12-09 22:57:05,929 [INFO] research_collector — 자료 조사: 8개 수집 (신뢰 도메인 3개) — '국내 프로축구 K리그 직관 좌석 추천과 관람 팁'
+2026-12-09 22:57:21,786 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-09 22:57:21,787 [INFO] evidence_builder — 자료팩 생성: 사실 8개 — '국내 프로축구 K리그 직관 좌석 추천과 관람 팁'
+2026-12-09 22:57:31,216 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-09 22:57:31,218 [INFO] source_validator — 출처 검증: 6/8개 통과, 등급 분포 {'D': 5, 'X': 2, 'A': 1}
+2026-12-09 22:57:31,220 [INFO] evidence_builder — 자료팩: 중요 사실 4개 제외 (A/B 등급 출처 없음)
+2026-12-09 22:57:31,220 [INFO] content_generator —   AI 제공자: CLAUDE (시도 1/3)
+2026-12-09 22:57:31,225 [WARNING] config — anthropic SDK가 'temperature' 인자를 받지 않아 제외하고 재시도합니다
+2026-12-09 22:57:31,696 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-09 22:58:37,278 [INFO] content_generator —   📌 핵심 요약 박스 삽입
+2026-12-09 22:58:37,774 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-09 22:58:50,346 [INFO] content_generator — 팩트체크: 이슈 4건 발견, 4건 자동 수정 적용
+2026-12-09 22:58:50,346 [INFO] content_generator — 이미지 계획 2건 사용: ['korean football stadium crowd', 'stadium seating sections view']
+2026-12-09 22:58:50,606 [INFO] image_fetcher — 이미지 수집 성공: 'korean football stadium crowd' → 제목='audience / soccer / stadium / soccer sta' (관련성=0.75)
+2026-12-09 22:58:50,829 [INFO] image_fetcher — 이미지 수집 성공: 'stadium seating sections view' → 제목='stadium / rows of seats / grandstand / s' (관련성=0.50)
+2026-12-09 22:58:51,707 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-09 22:58:52,328 [INFO] image_mirror — 🖼️ 이미지 자체 호스팅 2장 (docs/images)
+2026-12-09 22:58:52,329 [INFO] content_generator — 이미지 2장 수집 완료 (최소 1 / 최대 3)
+2026-12-09 22:58:52,336 [INFO] content_generator — 이미지 2개 본문 삽입 완료
+2026-12-09 22:58:52,338 [INFO] content_generator — 포스트 생성 완료: 'K리그 직관 좌석 추천, 구역별 특징과 예매 체크리스트' (2630자, 이미지 2개)
+2026-12-09 22:58:52,758 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-09 22:59:14,205 [WARNING] config — 응답이 max_tokens로 잘림 — 이어쓰기 요청
+2026-12-09 22:59:14,607 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-09 22:59:17,654 [INFO] adsense_validator — AdSense 검증 ✅ [UPLOAD] 점수: 90/100 — 'K리그 직관 좌석 추천, 구역별 특징과 예매 체크리스트'
+2026-12-09 22:59:17,654 [INFO] adsense_validator —   ⚠️ 이미지 정책: Pixabay 라이선스 이미지로 저작권 위반은 없으나 alt 텍스트 명시 여부 불확실하여 warn
+2026-12-09 22:59:17,655 [INFO] adsense_validator —   ⚠️ AI 생성 의심도: 
+2026-12-09 22:59:17,658 [INFO] internal_linker — 내부 링크 후보 3개 발견
+2026-12-09 22:59:17,663 [INFO] internal_linker —   [1/5] '커뮤니티' -> https://hogugolfntraval.blogspot.com/2026/12/2026.html
+2026-12-09 22:59:17,663 [INFO] internal_linker — 내부 링크 1개 삽입 완료
+2026-12-09 22:59:17,663 [INFO] main —   제목: K리그 직관 좌석 추천, 구역별 특징과 예매 체크리스트
+2026-12-09 22:59:17,663 [INFO] main —   이미지: 2개 삽입
+2026-12-09 22:59:17,663 [INFO] main —   글자 수: 2630자
+2026-12-09 22:59:18,076 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-09 22:59:34,975 [INFO] adsense_validator — AdSense 검증 ✅ [UPLOAD] 점수: 90/100 — 'K리그 직관 좌석 추천, 구역별 특징과 예매 체크리스트'
+2026-12-09 22:59:34,975 [INFO] adsense_validator —   ⚠️ 이미지 정책: Pixabay 라이선스 명시로 저작권 문제는 없으나 정책상 기본 warn 처리
+2026-12-09 22:59:34,975 [INFO] adsense_validator —   ⚠️ AI 생성 의심도: '핵심 요약' 박스 중복, 표 형식 나열 등 다소 정형화된 AI스러운 구성 패턴 존재
+2026-12-09 22:59:34,975 [INFO] main —   ✅ AdSense 검증 통과 (점수: 90/100) — 업로드
+2026-12-09 22:59:35,428 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-09 23:00:05,954 [INFO] final_editor —   ✏️ 제목 최종 교정: 'K리그 직관 좌석 추천, 구역별 특징과 예매 체크리스트' → 'K리그 직관 좌석 추천과 구역별 특징, 예매 체크리스트'
+2026-12-09 23:00:05,954 [INFO] final_editor —   ✏️ 메타 설명 교정 (117자)
+2026-12-09 23:00:05,954 [INFO] final_editor —   ✅ 3차 최종 편집 완료 — 제목·메타·슬러그를 발행 기준에 맞게 정리하고, 이미지 alt 텍스트를 구체화했으며 내부 링크 후보와 참고 자료 출처를 명확히 구분해 추가했습니다.
+2026-12-09 23:00:06,133 [INFO] related_posts — 내려간 글 1편을 관련 포스트 후보에서 제외
+2026-12-09 23:00:06,134 [INFO] related_posts — 관련 포스트 1개 섹션 생성
+2026-12-09 23:00:06,135 [INFO] blogger_uploader — 업로드 대상 블로그: HOGU 여행,스포츠,연예 (blog_id=8903166932049624994)
+2026-12-09 23:00:07,090 [INFO] blogger_uploader — 업로드 성공: https://hogugolfntraval.blogspot.com/2026/12/k.html
+2026-12-09 23:00:07,103 [INFO] main —   ✅ 업로드 성공: https://hogugolfntraval.blogspot.com/2026/12/k.html
+2026-12-09 23:00:07,107 [INFO] main —   📱 소셜 콘텐츠 스위치 꺼짐 — 생성 건너뜀
+2026-12-09 23:00:07,115 [WARNING] dotenv.main — python-dotenv could not parse statement starting at line 34
+2026-12-09 23:00:07,116 [INFO] comment_manager — 
+🌱 씨앗 댓글 작성: 'K리그 직관 좌석 추천과 구역별 특징, 예매 체크리스트'
+2026-12-09 23:00:07,635 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-09 23:00:10,357 [INFO] comment_manager —   생성된 댓글: 덧붙이자면 여름철 데이, 나이트 경기 구분해서 좌석 고르는 것도 은근 중요해요. 오후 경기는 메인스탠드라도 해 방향에 따라 눈부심이 꽤 심한 구...
+2026-12-09 23:03:10,654 [WARNING] comment_manager —   ⚠️ 댓글 게시 실패 [404]: <!DOCTYPE html>
+<html lang=en>
+  <meta charset=utf-8>
+  <meta name=viewport content="initial-scale=1, minimum-scale=1, width=device-width">
+  <title>Error 404 (Not Found)!!1</title>
+  <style>
+    *{ma — 큐잉
+2026-12-09 23:03:10,656 [INFO] comment_manager —   📥 댓글 큐잉: pending_comments.json (1개)
+2026-12-09 23:03:10,656 [INFO] main — 
+============================================================
+2026-12-09 23:03:10,656 [INFO] main — [HOGU 여행,스포츠,연예] 완료: 성공 1개 / 실패 0개
+2026-12-09 23:03:10,656 [INFO] main — ============================================================
+2026-12-09 23:03:10,671 [INFO] dashboard_exporter — 실행 이력 저장 완료 (총 170개)
+2026-12-09 23:03:10,677 [INFO] dashboard_exporter — 분석 필드 유지: 68/70개 (등급·조회수·수익)
+2026-12-09 23:03:10,690 [INFO] dashboard_exporter —   시리즈: 50개 내보내기 완료
+2026-12-09 23:03:10,700 [INFO] dashboard_exporter —   SNS 데이터: 50개 내보내기 완료
+2026-12-09 23:03:11,078 [INFO] gsc_fetcher — GSC 데이터 수집 완료: 0개 쿼리 / 0개 카테고리
+2026-12-09 23:03:11,424 [INFO] gsc_fetcher — GSC 데이터 수집 완료: 0개 쿼리 / 0개 카테고리
+2026-12-09 23:03:11,425 [INFO] gsc_fetcher — GSC 대시보드 데이터 저장: /home/runner/work/cli/cli/blog-automation/../docs/data/gsc.json
+2026-12-09 23:03:11,427 [INFO] dashboard_exporter —   학습 이력: 12주 내보내기 완료
+2026-12-09 23:03:11,431 [INFO] dashboard_exporter —   수리 이력: 50건 내보내기 완료
+2026-12-09 23:03:11,447 [INFO] post_manager —   포스트 레지스트리: 전체 300개 (게시 251 / 실패 0 / 대기 33)
+2026-12-09 23:03:11,447 [INFO] dashboard_exporter — 대시보드 데이터 내보내기 완료 → /home/runner/work/cli/cli/blog-automation/../docs/data
+2026-12-09 23:03:11,447 [INFO] dashboard_exporter —   포스트: 70개 / 실행 이력: 120개 / 블로그: 3개
+2026-12-09 23:03:11,448 [INFO] main — 대시보드 데이터 업데이트 완료
+2026-12-09 23:03:11,448 [INFO] main — 발행 요약: 게시 1건 / 검토 대기 0건 / 실패 0건

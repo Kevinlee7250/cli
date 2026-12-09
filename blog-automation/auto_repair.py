@@ -189,7 +189,9 @@ def _diagnose_measurement_health() -> list[dict]:
     # gscMatchRate는 'URL 일치율'이 아니라 '노출이 붙은 글 비율'이다. 검색 유입이 거의
     # 없으면(2026-12 기준 30일 클릭 1회) 조인이 정상이어도 0이 되므로 이것만으로는
     # 불일치를 단정하지 않는다 (2026-12-08 AIOPS-216, 12/5~12/7 반복 기록).
-    #  - 조인 실측(gscUrlsJoined)이 있으면: 글 URL을 2개 이상 받았는데 하나도 못 붙었을 때만.
+    #  - 조인 실측(gscUrlsJoined)이 있으면: 글 URL을 2개 이상 받았는데 하나도 못 붙였을 때만.
+    #    (blog_analytics가 추적 시작 이전 달의 레거시 URL은 gscPostUrlsSeen에서 이미 뺀다 —
+    #     2026-12-09 AIOPS-216 b안. 골프 블로그 10월 글 2건이 그 경우였음.)
     #  - 없는 옛 요약이면: URL이 충분히(GSC_MISMATCH_MIN_URLS) 많을 때만 옛 규칙 적용.
     if ds.get("gscPageData") and ds.get("gscUrlsSeen", 0) > 0:
         if "gscUrlsJoined" in ds:

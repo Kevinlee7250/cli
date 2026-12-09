@@ -152,3 +152,49 @@ def test_no_alert_before_first_analysis(tmp_path, monkeypatch):
     import auto_repair as ar
     monkeypatch.setattr(ar, "ANALYTICS_SUMMARY", str(tmp_path / "nope.json"))
     assert ar._diagnose_measurement_health() == []
+
+
+# ──────────────────────────────────────────────────────────────────────────────
+# 2026-12-08 AIOPS-216: gsc_url_mismatch 가 12/5~12/7 내내 반복 기록됨
+# ──────────────────────────────────────────────────────────────────────────────
+
+def test_low_traffic_does_not_trigger_url_mismatch_legacy_summary(tmp_path, monkeypatch):
+    """2026-12-07 실제 값(gscUrlsSeen 4 / matchRate 0.0). 30일 GSC 클릭이 1회뿐이라
+    조인이 정상이어도 '노출 있는 글 비율'은 0이 된다 — URL 4개는 표본 부족."""
+    ar = _write_summary(tmp_path, monkeypatch, {
+        "totalPosts": 61,
+        "dataSource": {"bloggerApi": True, "gscPageData": True, "gscUrlsMatched": 0,
+                       "gscUrlsSeen": 4, "gscMatchRate": 0.0, "postsWithoutUrl": 0},
+    })
+    assert not any(i["id"] == "gsc_url_mismatch" for i in ar._diagnose_measurement_health())
+
+
+def test_joined_urls_present_means_no_mismatch(tmp_path, monkeypatch):
+    ar = _write_summary(tmp_path, monkeypatch, {
+        "totalPosts": 61,
+        "dataSource": {"bloggerApi": True, "gscPageData": True, "gscUrlsSeen": 4,
+                       "gscPostUrlsSeen": 3, "gscUrlsJoined": 3, "gscMatchRate": 0.0,
+                       "postsWithoutUrl": 0},
+    })
+    assert not any(i["id"] == "gsc_url_mismatch" for i in ar._diagnose_measurement_health())
+
+
+def test_post_urls_all_unjoined_is_mismatch_even_with_few_urls(tmp_path, monkeypatch):
+    """도메인 전환 사고: 글 URL을 2개 이상 받았는데 하나도 못 붙으면 URL 수가 적어도 경보."""
+    ar = _write_summary(tmp_path, monkeypatch, {
+        "totalPosts": 61,
+        "dataSource": {"bloggerApi": True, "gscPageData": True, "gscUrlsSeen": 4,
+                       "gscPostUrlsSeen": 4, "gscUrlsJoined": 0, "gscMatchRate": 0.0,
+                       "postsWithoutUrl": 0},
+    })
+    assert any(i["id"] == "gsc_url_mismatch" for i in ar._diagnose_measurement_health())
+
+
+def test_is_post_url_excludes_home_label_and_pages():
+    import blog_analytics as ba
+    assert ba._is_post_url("https://www.hoguwhat.com/2026/12/2026_01862056410.html")
+    assert ba._is_post_url("https://hoguasset.blogspot.com/2026/12/blog-post_07.html")
+    assert not ba._is_post_url("https://www.hoguwhat.com/")
+    assert not ba._is_post_url("https://hogugolfntraval.blogspot.com/search/label/영화")
+    assert not ba._is_post_url("https://www.hoguwhat.com/p/about.html")
+    assert not ba._is_post_url("")

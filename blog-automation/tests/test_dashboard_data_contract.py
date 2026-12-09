@@ -61,6 +61,9 @@ KNOWN_UNDISPLAYED = {
     "curation_result.json": "비공개 전환 실행 결과 — Actions 로그·아티팩트로 확인",
     "live_posts.json": "지금 공개 상태인 글 주소 — related_posts가 내려간 글을 "
                        "관련 포스트 후보에서 빼는 데 씁니다 (화면용 아님)",
+    "silent_failures.json": "운영 감시(ops-watch) 결과 — 문제가 있으면 Actions 오류 표시로 알림, 패널 없음",
+    "link_policy.json": "운영 감시(ops-watch)의 제휴 링크 규칙 점검 보고서 — 아직 패널 없음",
+    "cross_blog_dups.json": "운영 감시(ops-watch)의 블로그 간 중복 주제 보고서 — 아직 패널 없음",
 }
 
 

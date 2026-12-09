@@ -254,6 +254,38 @@ def _build_gsc_lookup(gsc_page_data: dict[str, dict]) -> dict[str, dict]:
 
 
 _POST_URL_RE = re.compile(r"/\d{4}/\d{2}/[^/]+\.html$")
+_URL_DATE_RE = re.compile(r"/(\d{4})/(\d{2})/")
+
+
+def _url_year_month(url: str) -> tuple[int, int] | None:
+    """Blogger 글 URL(/YYYY/MM/slug.html)에서 발행 연·월을 뽑습니다. 없으면 None."""
+    from urllib.parse import urlparse
+    try:
+        m = _URL_DATE_RE.search(urlparse((url or "").strip()).path or "")
+    except Exception:
+        return None
+    if not m:
+        return None
+    return int(m.group(1)), int(m.group(2))
+
+
+def _tracking_start_year_month(posts: list[dict]) -> tuple[int, int] | None:
+    """posts.json에 남아 있는 가장 이른 글의 연·월 — 자동화가 추적을 시작한 시점.
+
+    이 달보다 앞선 URL은 우리가 등록·관리한 적이 없는 레거시 글입니다. 매일
+    조회하는 블로그에는 그런 옛 글이 남아 있을 수 있고, posts.json에 없으니
+    URL 조인이 될 수 없습니다. 그런 URL을 '글 URL이 있는데 조인 0'으로 세면
+    영원히 gsc_url_mismatch로 남습니다 (2026-12-09 AIOPS-216, b안).
+    """
+    months: list[tuple[int, int]] = []
+    for p in posts or []:
+        head = str(p.get("date") or "")[:7]
+        try:
+            y, m = head.split("-")
+            months.append((int(y), int(m)))
+        except ValueError:
+            continue
+    return min(months) if months else None
 
 
 def _is_post_url(url: str) -> bool:
@@ -548,6 +580,10 @@ def run_analytics(
     gsc_post_urls_seen = 0
     gsc_urls_joined = 0
     gsc_unmatched_post_urls: list[str] = []
+    # 추적 시작 이전 달의 글 URL — 집계에서 빼되, 몇 건이었는지는 남겨 둡니다.
+    gsc_pre_tracking_url_count = 0
+    gsc_pre_tracking_urls: list[str] = []
+    tracking_start = _tracking_start_year_month(posts)
     any_gsc_data = False
 
     cfg_by_id = {c.get("id", "blog1"): c for c in blog_configs}
@@ -576,10 +612,19 @@ def run_analytics(
         for _u in (gsc_page_data or {}):
             if not _is_post_url(_u):
                 continue
-            gsc_post_urls_seen += 1
             if _normalize_url(_u) in _post_keys:
+                gsc_post_urls_seen += 1
                 gsc_urls_joined += 1
-            elif len(gsc_unmatched_post_urls) < 10:
+                continue
+            _ym = _url_year_month(_u)
+            if tracking_start and _ym and _ym < tracking_start:
+                # 추적 시작 전 레거시 글 — 조인 실패가 아니라 애초에 대상이 아님
+                gsc_pre_tracking_url_count += 1
+                if len(gsc_pre_tracking_urls) < 10:
+                    gsc_pre_tracking_urls.append(_u)
+                continue
+            gsc_post_urls_seen += 1
+            if len(gsc_unmatched_post_urls) < 10:
                 gsc_unmatched_post_urls.append(_u)
         blog_bd = {"posts": len(blog_posts), "grade_counts": {"S": 0, "A": 0, "B": 0, "C": 0},
                    "pageviews30d": blog_views_30d, "gscClicks30d": blog_gsc_clicks}
@@ -712,6 +757,11 @@ def run_analytics(
             "gscPostUrlsSeen": gsc_post_urls_seen,
             "gscUrlsJoined": gsc_urls_joined,
             "gscUnmatchedPostUrls": gsc_unmatched_post_urls,
+            # 추적 시작(가장 이른 posts.json 글) 이전 달이라 집계에서 뺀 URL.
+            # 도메인 전환 사고가 아니라 우리가 관리하지 않은 옛 글입니다.
+            "gscTrackingStart": f"{tracking_start[0]:04d}-{tracking_start[1]:02d}" if tracking_start else "",
+            "gscPreTrackingUrls": gsc_pre_tracking_url_count,
+            "gscPreTrackingUrlExamples": gsc_pre_tracking_urls,
             "gscMatchRate": round(
                 sum(1 for p in posts if p.get("gscImpressions30d", 0) > 0) / len(posts) * 100, 1
             ) if posts else 0.0,

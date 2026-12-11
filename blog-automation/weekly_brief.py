@@ -4,9 +4,11 @@
 "이번 주에 무슨 일이 있었는지"를 한 문단으로 파악할 수 있게 만듭니다.
 
 Usage:
-  python weekly_brief.py
+  python weekly_brief.py                     # 지금 바로 생성
+  python weekly_brief.py --if-stale 7        # 기존 브리프가 7일보다 오래됐을 때만 생성
 """
 
+import argparse
 import json
 import logging
 import os
@@ -176,5 +178,30 @@ def generate_brief() -> dict:
     return brief
 
 
+def is_brief_stale(if_stale_days: float, path: str = _OUT_FILE) -> tuple[bool, float | None]:
+    """기존 브리프가 if_stale_days보다 오래됐는지 돌려줍니다. (오래됐는지, 지난 일수)"""
+    existing = _load(path, {}) or {}
+    generated = _parse_dt(str(existing.get("generated_at") or ""))
+    if generated is None:
+        return True, None
+    age = (datetime.now(timezone.utc) - generated).total_seconds() / 86400
+    return age >= if_stale_days, age
+
+
 if __name__ == "__main__":
+    _parser = argparse.ArgumentParser(description="주간 운영 브리핑 생성")
+    _parser.add_argument(
+        "--if-stale", type=float, default=0, metavar="DAYS",
+        help="기존 weekly_brief.json의 generated_at이 이 일수보다 오래됐을 때만 생성 "
+             "(기본 0 = 항상 생성)",
+    )
+    _args = _parser.parse_args()
+    if _args.if_stale:
+        _stale, _age = is_brief_stale(_args.if_stale)
+        if not _stale:
+            logger.info(
+                f"[WeeklyBrief] 최신 상태 ({_age:.1f}일 전, 기준 {_args.if_stale}일) — 건너뜀"
+            )
+            raise SystemExit(0)
+        logger.info(f"[WeeklyBrief] {_age}일 경과 (기준 {_args.if_stale}일) — 캐치업 실행")
     generate_brief()

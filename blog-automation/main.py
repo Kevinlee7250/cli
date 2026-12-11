@@ -352,19 +352,29 @@ def run_once(
         # 실제로 위험한 것은 "검증되지 않은 내용을 찾았는데 고치지 못한" 글
         # 입니다 — 같은 80편에서 8편(10%)이고, 사람이 보면 되는 양입니다.
         _fc = post_data.get("fact_check") or {}
-        _unfixed = _fc.get("issues_found", 0) and not _fc.get("fixes_applied", 0)
+        _issues = int(_fc.get("issues_found", 0) or 0)
+        _fixed = int(_fc.get("fixes_applied", 0) or 0)
+        # 이슈를 하나라도 고치지 못했으면 보류합니다.
+        # 예전 식(`issues_found and not fixes_applied`)은 5건 중 3건만 고친 글을
+        # 통과시켜, 고치지 못한 주장이 본문에 남은 채 발행될 수 있었습니다.
+        # 12/09·12/10 blog3 연속 보류가 이 판정으로 원인을 흐렸습니다 (AIOPS-245).
+        _unfixed = _issues > _fixed
         # 문장을 훼손할 치환을 건너뛴 글도 그 주장이 본문에 남아 있어 사람이 봅니다.
         _broken = _fc.get("broken_fixes", 0)
         if not (dry_run or review) and (_unfixed or _broken):
             _probs = "; ".join(i.get("problem", "")[:60]
                                for i in (_fc.get("issues") or [])[:3])
-            _left = _fc["issues_found"] - _fc.get("fixes_applied", 0)
+            _left = max(_issues - _fixed, 0)
+            if _left:
+                _why = f"팩트체크 미수정 {_left}건"
+            else:
+                _why = f"문장 훼손 치환 {int(_broken or 0)}건 건너뜀"
             logger.warning(
                 f"  ⚠️ 팩트체크 이슈 {_left}건을 고치지 못했습니다 "
                 f"— pending 저장: '{title}'")
             logger.warning(f"     {_probs}")
             post_data["status"] = "pending"
-            post_data["pending_reason"] = f"팩트체크 미수정 {_left}건: {_probs}"[:200]
+            post_data["pending_reason"] = f"{_why}: {_probs}"[:200]
             _pid = register_post(post_data, PostStatus.PENDING, blog_config, source=_source, run_number=_run_number)
             save_draft(_pid, post_data)
             save_pending_posts([post_data], blog_config)
@@ -1368,6 +1378,41 @@ def _github_escape(text: str) -> str:
     return text.replace("%", "%25").replace("\r", "%0D").replace("\n", "%0A")
 
 
+def summarize_pending_reasons(limit: int = 3) -> str:
+    """검토 대기 글의 보류 사유를 실제 값으로 집계합니다.
+
+    예전에는 게시 0건일 때 "ADSENSE_MIN_SCORE 미달이거나 글자 수 미달"을
+    고정으로 찍었습니다. 2026-12-09·12-10 blog3는 두 기준을 모두 넣고도
+    팩트체크 게이트에서 막혔는데, 요약이 점수 문제로 읽혀 원인 파악이
+    하루 늦었습니다. 이제 pending 저장소의 사유를 세어 보여 줍니다.
+    """
+    try:
+        import pending_store
+        entries = pending_store.load() or []
+    except Exception as exc:      # 집계 실패로 발행 판정을 막지는 않습니다
+        logger.debug(f"보류 사유 집계 생략: {exc}")
+        return "사유 미기록"
+
+    counts: dict[str, int] = {}
+    for entry in entries:
+        if not isinstance(entry, dict):
+            continue
+        if entry.get("status") not in ("pending", "expired"):
+            continue
+        reason = (entry.get("pendingReason") or entry.get("pending_reason") or "").strip()
+        label = reason.split(":", 1)[0].strip() if reason else ""
+        label = re.sub(r"\s*\d+\s*건.*$", "", label).strip()[:40] or "사유 미기록"
+        counts[label] = counts.get(label, 0) + 1
+
+    if not counts:
+        return "사유 미기록"
+    ordered = sorted(counts.items(), key=lambda kv: (-kv[1], kv[0]))
+    shown = [f"{label} {n}건" if n > 1 else label for label, n in ordered[:limit]]
+    if len(ordered) > limit:
+        shown.append(f"외 {len(ordered) - limit}종")
+    return " · ".join(shown)
+
+
 def _surface_publish_status(status: str, attempted: int, published: int,
                             pending: int, failed: int) -> None:
     """잡 출력·스텝 요약·어노테이션으로 결과를 드러냅니다.
@@ -1498,7 +1543,7 @@ def _exit_on_publish_failure(summaries: list[dict]) -> None:
     else:
         logger.warning(bar)
         logger.warning(f"⚠️ 게시 0건 — 생성은 됐지만 {pending}건 모두 검토 대기로 빠졌습니다")
-        logger.warning("   품질 기준(ADSENSE_MIN_SCORE) 미달이거나 글자 수 미달입니다")
+        logger.warning(f"   보류 사유: {summarize_pending_reasons()}")
         logger.warning("   품질 게이트가 의도대로 막은 것입니다 — 대시보드 검토 대기에서 확인하세요")
         for s in summaries:
             for msg in (s.get("errors") or [])[:3]:

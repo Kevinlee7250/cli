@@ -38,6 +38,11 @@ REPORT_PATH = os.path.join(_BASE_DIR, "..", "docs", "data", "pending_report.json
 
 TERMINAL_STATUSES = ("published", "expired", "skipped")
 DEFAULT_EXPIRE_DAYS = 30
+# 재검증 점수를 통과했더라도 그대로 내보내면 안 되는 보류 사유.
+# 2026-12-09·12-10 blog3 연속 보류에서 드러난 문제: readyToPublish가 AdSense
+# 재검증 점수만 보고 판단해, 팩트체크를 고치지 못한 글과 1인칭 경험 주장이
+# 남은 글이 "발행 가능"으로 표시됐습니다. (AIOPS-245)
+UNPUBLISHABLE_REASON_PATTERNS = ("팩트체크 미수정", "경험 주장")
 # 끝난 건은 이 기간이 지나면 본문을 버림 (되돌릴 일이 사실상 없는 시점)
 CONTENT_KEEP_DAYS = 3
 
@@ -77,6 +82,33 @@ def _entry_date(entry: dict) -> datetime | None:
 def _age_days(entry: dict) -> int | None:
     dt = _entry_date(entry)
     return (datetime.now() - dt).days if dt else None
+
+
+def _entry_reason(entry: dict) -> str:
+    """검토 대기 항목의 보류 사유. 저장 경로마다 키 이름이 다릅니다."""
+    return (entry.get("pendingReason") or entry.get("pending_reason") or "").strip()
+
+
+def is_ready_to_publish(entry: dict, expire_days: int = DEFAULT_EXPIRE_DAYS) -> bool:
+    """재검증 통과 표시가 남은 글이 실제로 게시해도 되는 글인지 판단합니다.
+
+    revalidated=True는 "그때 AdSense 점수를 다시 넘겼다"는 표시일 뿐입니다.
+    팩트체크 미수정·경험 주장 보류·만료된 글을 발행 가능으로 보여 주면
+    대시보드와 운영 보고가 그대로 발행 후보로 읽습니다 (AIOPS-245).
+    """
+    if not entry.get("revalidated"):
+        return False
+    if (entry.get("status") or "pending") != "pending":
+        return False
+    if not (entry.get("content") or entry.get("content_html") or "").strip():
+        return False
+    reason = _entry_reason(entry)
+    if any(pattern in reason for pattern in UNPUBLISHABLE_REASON_PATTERNS):
+        return False
+    age = _age_days(entry)
+    if age is not None and age >= expire_days:
+        return False
+    return True
 
 
 # ──────────────────────────────────────────────────────────────────────────────
@@ -263,7 +295,7 @@ def run(apply_changes: bool, expire_days: int, revalidate_limit: int) -> dict:
         "readyToPublish": [
             {"id": e.get("id"), "title": e.get("title", "")[:80],
              "score": e.get("revalidatedScore"), "blogId": e.get("blogId")}
-            for e in pending if e.get("revalidated")
+            for e in pending if is_ready_to_publish(e, expire_days)
         ],
     }
 

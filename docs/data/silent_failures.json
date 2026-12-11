@@ -1,12 +1,12 @@
 {
-  "checkedAt": "2026-12-10T15:18:39.724616+00:00",
-  "problems": 0,
+  "checkedAt": "2026-12-11T16:19:21.935311+00:00",
+  "problems": 1,
   "checks": [
     {
       "kind": "freshness",
       "file": "index_status.json",
-      "at": "2026-12-10T13:43:19.651367+00:00",
-      "ageHours": 1.6,
+      "at": "2026-12-11T14:14:45.226635+00:00",
+      "ageHours": 2.1,
       "limitHours": 48,
       "status": "ok",
       "by": "gsc-indexing.yml 매일"
@@ -14,8 +14,8 @@
     {
       "kind": "freshness",
       "file": "gsc_diagnosis.json",
-      "at": "2026-12-10T13:38:11.415977+00:00",
-      "ageHours": 1.7,
+      "at": "2026-12-11T14:09:32.924965+00:00",
+      "ageHours": 2.2,
       "limitHours": 48,
       "status": "ok",
       "by": "gsc-indexing.yml 매일"
@@ -23,8 +23,8 @@
     {
       "kind": "freshness",
       "file": "sitemap_status.json",
-      "at": "2026-12-10T13:38:13.816478+00:00",
-      "ageHours": 1.7,
+      "at": "2026-12-11T14:09:35.480405+00:00",
+      "ageHours": 2.2,
       "limitHours": 48,
       "status": "ok",
       "by": "gsc-indexing.yml·blog-run.yml 매일"
@@ -32,8 +32,8 @@
     {
       "kind": "freshness",
       "file": "live_posts.json",
-      "at": "2026-12-10T10:19:11.948446+00:00",
-      "ageHours": 5.0,
+      "at": "2026-12-11T11:36:05.459685+00:00",
+      "ageHours": 4.7,
       "limitHours": 48,
       "status": "ok",
       "by": "blog-run.yml 매일"
@@ -41,8 +41,8 @@
     {
       "kind": "freshness",
       "file": "alerts.json",
-      "at": "2026-12-10T08:54:45.726176+00:00",
-      "ageHours": 6.4,
+      "at": "2026-12-11T10:24:44.033436+00:00",
+      "ageHours": 5.9,
       "limitHours": 48,
       "status": "ok",
       "by": "alert-watchdog.yml 매일"
@@ -50,8 +50,8 @@
     {
       "kind": "freshness",
       "file": "auth_health.json",
-      "at": "2026-12-10T10:19:59.063811+00:00",
-      "ageHours": 5.0,
+      "at": "2026-12-11T11:36:57.629072+00:00",
+      "ageHours": 4.7,
       "limitHours": 192,
       "status": "ok",
       "by": "auto-repair.yml 매주 일"
@@ -60,16 +60,16 @@
       "kind": "freshness",
       "file": "required_pages.json",
       "at": "2026-12-02T18:05:41.717174+00:00",
-      "ageHours": 189.2,
+      "ageHours": 214.2,
       "limitHours": 192,
-      "status": "ok",
+      "status": "stale",
       "by": "adsense-audit.yml 매주 화"
     },
     {
       "kind": "freshness",
       "file": "weekly_brief.json",
       "at": "2026-12-10T09:25:10.408097+00:00",
-      "ageHours": 5.9,
+      "ageHours": 30.9,
       "limitHours": 192,
       "status": "ok",
       "by": "weekly-brief.yml 매주 월"
@@ -77,19 +77,19 @@
     {
       "kind": "runs",
       "blogId": "blog1",
-      "lastRunAt": "2026-12-09T22:55:43.199215+00:00",
-      "ageHours": 16.4,
-      "zeroStreak": 0,
+      "lastRunAt": "2026-12-11T11:35:55.670562+00:00",
+      "ageHours": 4.7,
+      "zeroStreak": 1,
       "heldStreak": 0,
-      "lastOutcome": "published",
-      "errors7d": 1,
+      "lastOutcome": "idle",
+      "errors7d": 0,
       "status": "ok"
     },
     {
       "kind": "runs",
       "blogId": "blog2",
-      "lastRunAt": "2026-12-09T23:03:10.660695+00:00",
-      "ageHours": 16.3,
+      "lastRunAt": "2026-12-11T09:33:20.310821+00:00",
+      "ageHours": 6.8,
       "zeroStreak": 0,
       "heldStreak": 0,
       "lastOutcome": "published",
@@ -99,8 +99,8 @@
     {
       "kind": "runs",
       "blogId": "blog3",
-      "lastRunAt": "2026-12-10T10:19:03.948528+00:00",
-      "ageHours": 5.0,
+      "lastRunAt": "2026-12-11T09:46:24.832237+00:00",
+      "ageHours": 6.5,
       "zeroStreak": 0,
       "heldStreak": 0,
       "lastOutcome": "published",

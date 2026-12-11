@@ -283,6 +283,16 @@ jobs:
         working-directory: blog-automation
         run: python template_advisor.py --export || true
 
+      # 주간 브리프 캐치업 (AIOPS-245)
+      # weekly-brief.yml의 월요일 예약이 GitHub 혼잡으로 아예 생성되지 않은
+      # 회차가 있습니다(11/9·11/16·12/7 — 실패 기록도 없음). 그때 weekly_brief.json이
+      # 며칠씩 순어서 운영 감시가 실패로 잡았습니다. 매일 도는 여기서 7일이
+      # 지난 경우에만 따라잡습니다(최신이면 weekly_brief.py가 스스로 건너뜁니다).
+      - name: 주간 브리프 캐치업 (blog1)
+        if: always()
+        working-directory: blog-automation
+        run: python weekly_brief.py --if-stale 7 || true
+
       - name: AI 사용량 내보내기 (blog1)
         if: always()
         working-directory: blog-automation
@@ -352,7 +362,7 @@ jobs:
             blog-automation/logs/series.json blog-automation/logs/learning.json \
             blog-automation/logs/learned_keywords.json blog-automation/logs/automation.log \
             blog-automation/logs/post_registry.json blog-automation/logs/ai_usage.json blog-automation/logs/used_images.json docs/data/image_mirror.json \
-            blog-automation/logs/scheduled_keywords.json; do
+            blog-automation/logs/scheduled_keywords.json docs/data/weekly_brief.json; do
             [ -f "$f" ] && git add -f "$f"
           done
           # 자체 호스팅 이미지 — 파일과 매니페스트가 함께 커밋돼야 본문 src가 살아 있습니다

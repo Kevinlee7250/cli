@@ -14,7 +14,11 @@ on:
       publish_all:
         description: '모든 pending 포스트 일괄 게시'
         required: false
-        default: 'true'
+        # 2026-12-11 (AIOPS-245): 기본값을 true에서 false로 내렸습니다.
+        # 예전에는 입력 없이 실행하면 17건이 그대로 게시됐고, 그중에는
+        # 팩트체크 미수정·점수 미달 글과 30일 만료 글이 섞여 있었습니다.
+        # 일괄 게시는 대시보드처럼 publish_all=true를 명시한 호출만 합니다.
+        default: 'false'
         type: choice
         options:
           - 'true'

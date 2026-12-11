@@ -15,6 +15,8 @@ on:
 
 permissions:
   contents: write
+  # 주간 브리프가 오래되면 weekly-brief.yml을 다시 돌립니다 (AIOPS-245)
+  actions: write
 
 concurrency:
   group: ops-watch
@@ -54,6 +56,15 @@ jobs:
           LOG_LEVEL=info
           ENVEOF
 
+      - name: 주간 브리프 정체 자동 복구
+        id: brief
+        if: always()
+        working-directory: blog-automation
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python weekly_brief_watch.py
+
       - name: 조용한 실패 감시
         id: silent
         working-directory: blog-automation
@@ -77,7 +88,7 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           # docs/.gitignore(npm/cli 템플릿)가 docs/* 를 무시하므로 -f 필요
-          for f in docs/data/silent_failures.json docs/data/link_policy.json docs/data/cross_blog_dups.json; do
+          for f in docs/data/silent_failures.json docs/data/link_policy.json docs/data/cross_blog_dups.json docs/data/weekly_brief_watch.json; do
             [ -f "$f" ] && git add -f "$f"
           done
           if git diff --staged --quiet; then
@@ -98,6 +109,9 @@ jobs:
         if: always()
         run: |
           # 문제를 찾았으면 실행 화면에 빨간 표시를 남깁니다(보고서는 이미 올라갔습니다).
+          if [ "${{ steps.brief.outcome }}" = "failure" ]; then
+            echo "::warning title=주간 브리프 자동 복구 실패::docs/data/weekly_brief_watch.json 을 확인하세요"
+          fi
           if [ "${{ steps.silent.outcome }}" = "failure" ]; then
             echo "::error title=조용한 실패 감지::docs/data/silent_failures.json 을 확인하세요"
             exit 1

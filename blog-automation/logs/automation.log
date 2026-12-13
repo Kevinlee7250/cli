@@ -1,116 +1,3 @@
-2026-12-12 09:32:39,854 [INFO] dashboard_exporter — 실행 이력 저장 완료 (총 180개)
-2026-12-12 09:32:39,862 [INFO] dashboard_exporter — 분석 필드 유지: 68/81개 (등급·조회수·수익)
-2026-12-12 09:32:39,876 [INFO] dashboard_exporter —   시리즈: 50개 내보내기 완료
-2026-12-12 09:32:39,886 [INFO] dashboard_exporter —   SNS 데이터: 50개 내보내기 완료
-2026-12-12 09:32:40,276 [INFO] gsc_fetcher — GSC 데이터 수집 완료: 0개 쿼리 / 0개 카테고리
-2026-12-12 09:32:40,607 [INFO] gsc_fetcher — GSC 데이터 수집 완료: 0개 쿼리 / 0개 카테고리
-2026-12-12 09:32:40,609 [INFO] gsc_fetcher — GSC 대시보드 데이터 저장: /home/runner/work/cli/cli/blog-automation/../docs/data/gsc.json
-2026-12-12 09:32:40,611 [INFO] dashboard_exporter —   학습 이력: 12주 내보내기 완료
-2026-12-12 09:32:40,615 [INFO] dashboard_exporter —   수리 이력: 50건 내보내기 완료
-2026-12-12 09:32:40,630 [INFO] post_manager —   포스트 레지스트리: 전체 300개 (게시 245 / 실패 0 / 대기 39)
-2026-12-12 09:32:40,630 [INFO] dashboard_exporter — 대시보드 데이터 내보내기 완료 → /home/runner/work/cli/cli/blog-automation/../docs/data
-2026-12-12 09:32:40,630 [INFO] dashboard_exporter —   포스트: 81개 / 실행 이력: 120개 / 블로그: 3개
-2026-12-12 09:32:40,631 [INFO] main — 대시보드 데이터 업데이트 완료
-2026-12-12 09:32:40,632 [INFO] main — 발행 요약: 게시 1건 / 검토 대기 0건 / 실패 0건
-2026-12-12 11:44:11,951 [WARNING] dotenv.main — python-dotenv could not parse statement starting at line 34
-2026-12-12 11:44:13,320 [INFO] main — ============================================================
-2026-12-12 11:44:13,320 [INFO] main — [HOGU What?] 블로그 자동화 시작: 2026-12-12 11:44:13
-2026-12-12 11:44:13,320 [INFO] main — ============================================================
-2026-12-12 11:44:13,338 [INFO] keyword_collector — 타 블로그 최근 키워드 14개 중복 방지 코퍼스 합류
-2026-12-12 11:44:13,338 [INFO] keyword_collector — 포스팅 이력 코퍼스: 200개 항목 로드 (blog_id=blog1 중복 방지 기준)
-2026-12-12 11:44:13,352 [INFO] keyword_collector — 행사가 지난 시즌 예약 키워드 35개 제외: ['2026 추석 연휴 볼만한 영화 추천 방법', '10월 신작 드라마 OTT 비교 정리', '2026 가을 드라마 편성표 추천']...
-2026-12-12 11:44:13,352 [INFO] keyword_collector — 시즌 예약 키워드 1개 로드 (blog=blog1): ['2026 연말 개봉 영화 추천 직접 본 후기']
-2026-12-12 11:44:16,696 [INFO] keyword_collector — Naver 실시간 뉴스 헤드라인 수집: 40개
-2026-12-12 11:44:21,272 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-12 11:44:21,283 [INFO] keyword_collector — Naver 뉴스 → 블로그 키워드 변환: 4개
-2026-12-12 11:44:21,283 [INFO] keyword_collector — 네이버 실시간 뉴스 키워드: 4개
-2026-12-12 11:44:21,571 [INFO] keyword_collector — 고CPC 키워드 1개 주입 (blog_id=blog1): ['드라마 OST 저작권 유튜브 사용 가능 여부 직접 확인']
-2026-12-12 11:44:21,921 [INFO] gsc_fetcher — GSC 데이터 수집 완료: 0개 쿼리 / 0개 카테고리
-2026-12-12 11:44:21,922 [INFO] gsc_fetcher — GSC 고성과 카테고리 순위: []
-2026-12-12 11:44:21,923 [INFO] keyword_collector — 시간대 기반 주제 우선순위 적용: evening → drama
-2026-12-12 11:44:21,931 [INFO] keyword_collector — 유사 주제 제외 4개: ['드라마 OST 저작권 유튜브 사용 가능 여부 직접 확인', '2026 연말 개봉 영화 추천 직접 본 후기', '드라마 OST 빠지면 아쉬운 명곡 모음 시청자 반응', '아이돌 컴백 2026 상반기 기대작 사전 정보 정리']
-2026-12-12 11:44:21,933 [INFO] keyword_collector —   [fallback] 2개: ['2026 K-POP 신보 이달의 주목 음반 솔직 리뷰', '배우 최근 작품과 근황 솔직 팬심 없는 평가']
-2026-12-12 11:44:21,933 [INFO] keyword_collector — 최종 선정 키워드 2개: ['2026 K-POP 신보 이달의 주목 음반 솔직 리뷰', '배우 최근 작품과 근황 솔직 팬심 없는 평가']
-2026-12-12 11:44:21,933 [INFO] main — 수집된 키워드 2개: ['2026 K-POP 신보 이달의 주목 음반 솔직 리뷰', '배우 최근 작품과 근황 솔직 팬심 없는 평가']
-2026-12-12 11:44:21,939 [INFO] main — 자동 시리즈 대기 중 (마지막 시리즈 1일 전, 6일 후 활성화)
-2026-12-12 11:44:21,939 [INFO] main — 단독 포스트 대상 키워드 1개: ['2026 K-POP 신보 이달의 주목 음반 솔직 리뷰']
-2026-12-12 11:44:21,951 [INFO] main — 
-[1/1] 키워드: '2026 K-POP 신보 이달의 주목 음반 솔직 리뷰'
-2026-12-12 11:44:21,951 [INFO] content_generator — 포스트 생성 중: '2026 K-POP 신보 이달의 주목 음반 솔직 리뷰'
-2026-12-12 11:44:27,788 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-12 11:44:27,789 [INFO] research_collector — 검색 의도: 2026년 특정 월에 발매된 K-POP 신보 중 주목할 만한 음반을 선별해 솔직한 평가를 제공하는 글을 찾는
-2026-12-12 11:44:37,101 [INFO] research_collector — 자료 조사: 8개 수집 (신뢰 도메인 3개) — '2026 K-POP 신보 이달의 주목 음반 솔직 리뷰'
-2026-12-12 11:44:48,965 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-12 11:44:48,966 [INFO] evidence_builder — 자료팩 생성: 사실 7개 — '2026 K-POP 신보 이달의 주목 음반 솔직 리뷰'
-2026-12-12 11:45:02,542 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-12 11:45:02,543 [INFO] source_validator — 출처 검증: 6/7개 통과, 등급 분포 {'B': 6, 'X': 1}
-2026-12-12 11:45:03,741 [INFO] content_generator — K-POP 참고 데이터 수집 완료: '2026 K-POP 신보 이달의 주목 음반 솔직 리뷰'
-2026-12-12 11:45:03,741 [INFO] content_generator —   AI 제공자: CLAUDE (시도 1/3)
-2026-12-12 11:45:03,746 [WARNING] config — anthropic SDK가 'temperature' 인자를 받지 않아 제외하고 재시도합니다
-2026-12-12 11:45:04,178 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-12 11:46:26,833 [INFO] content_generator —   📌 핵심 요약 박스 삽입
-2026-12-12 11:46:27,395 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-12 11:46:44,121 [WARNING] content_generator — 팩트체크 치환이 문장을 훼손 — 건너뜀: '사전 투표와 생방송 투표 점수를 합하면 3,000점으로 전체 점수의 약 '
-2026-12-12 11:46:44,121 [INFO] content_generator — 팩트체크: 이슈 5건 발견, 4건 자동 수정 적용
-2026-12-12 11:46:44,121 [INFO] content_generator — 이미지 계획 2건 사용: ['kpop music show stage lights', 'music award trophy stage']
-2026-12-12 11:46:44,423 [INFO] image_fetcher — 이미지 수집 성공: 'kpop music show stage lights' → 제목='monkey / music / concert / guitar / natu' (관련성=0.40)
-2026-12-12 11:46:44,826 [INFO] image_fetcher — 이미지 수집 성공: 'music award trophy stage' → 제목='singer / music / concert / stage / show ' (관련성=0.50)
-2026-12-12 11:46:46,155 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-12 11:46:46,156 [INFO] image_fetcher — 이미지 관련성 검증: 1개 제거, 1개 유지
-2026-12-12 11:46:46,430 [INFO] image_mirror — 🖼️ 이미지 자체 호스팅 1장 (docs/images)
-2026-12-12 11:46:46,431 [INFO] content_generator — 이미지 1장 수집 완료 (최소 1 / 최대 3)
-2026-12-12 11:46:46,437 [INFO] content_generator — 이미지 1개 본문 삽입 완료
-2026-12-12 11:46:46,438 [INFO] content_generator — 포스트 생성 완료: '2026년 12월 K팝 신보, 성적표로 본 명암' (3583자, 이미지 1개)
-2026-12-12 11:46:46,730 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-12 11:47:04,150 [INFO] adsense_validator — AdSense 검증 ✅ [UPLOAD] 점수: 84/100 — '2026년 12월 K팝 신보, 성적표로 본 명암'
-2026-12-12 11:47:04,150 [INFO] adsense_validator —   ⚠️ 구조 및 가독성: H2 6개로 구조는 양호하나 섹션 내 단락이 500자 이상으로 길게 이어지는 부분이 있음
-2026-12-12 11:47:04,150 [INFO] adsense_validator —   ⚠️ 이미지 정책: 이미지 1개에 출처(Pixabay)는 명시됐으나 alt 텍스트 여부 확인 불가
-2026-12-12 11:47:04,150 [INFO] adsense_validator —   ⚠️ AI 생성 의심도: '~로 보는 게 더 정확합니다', '양날의 검' 등 분석형 정형 문구가 반복적으로 사용됨
-2026-12-12 11:47:04,154 [INFO] internal_linker — 내부 링크 후보 5개 발견
-2026-12-12 11:47:04,160 [INFO] internal_linker — 내부 링크 삽입 대상 텍스트 없음 (키워드 미등장)
-2026-12-12 11:47:04,160 [INFO] main —   제목: 2026년 12월 K팝 신보, 성적표로 본 명암
-2026-12-12 11:47:04,160 [INFO] main —   이미지: 1개 삽입
-2026-12-12 11:47:04,160 [INFO] main —   글자 수: 3583자
-2026-12-12 11:47:04,160 [WARNING] main —   ⚠️ 팩트체크 이슈 1건을 고치지 못했습니다 — pending 저장: '2026년 12월 K팝 신보, 성적표로 본 명암'
-2026-12-12 11:47:04,160 [WARNING] main —      근거 없는 구체적 현장 묘사로, 확인 불가능한 1인칭·목격 서술에 해당; 자료팩에 따르면 글로벌 음원 부문(4,500점)과 사전·생방송 투표(각 1,500점)는 별개 항목인데, 사전; 자료팩에 없는 구체적 발표 일시로 검증 불가능한 수치
-2026-12-12 11:47:04,184 [INFO] dashboard_exporter —   검토 대기 저장: 2026년 12월 K팝 신보, 성적표로 본 명암 (11542자 HTML)
-2026-12-12 11:47:04,205 [INFO] pending_store — 검토 대기 저장: 목록 23건 / 보관 203건 / 본문 23건
-2026-12-12 11:47:04,206 [INFO] dashboard_exporter — 검토 대기 포스트 저장 완료: 1개 추가 (총 226개)
-2026-12-12 11:47:04,207 [INFO] main — 
-============================================================
-2026-12-12 11:47:04,207 [INFO] main — [HOGU What?] 완료: 성공 1개 / 실패 0개
-2026-12-12 11:47:04,207 [INFO] main — ============================================================
-2026-12-12 11:47:04,223 [INFO] dashboard_exporter — 실행 이력 저장 완료 (총 181개)
-2026-12-12 11:47:04,231 [INFO] dashboard_exporter — 분석 필드 유지: 68/82개 (등급·조회수·수익)
-2026-12-12 11:47:04,244 [INFO] dashboard_exporter —   시리즈: 50개 내보내기 완료
-2026-12-12 11:47:04,256 [INFO] dashboard_exporter —   SNS 데이터: 50개 내보내기 완료
-2026-12-12 11:47:04,570 [INFO] gsc_fetcher — GSC 데이터 수집 완료: 0개 쿼리 / 0개 카테고리
-2026-12-12 11:47:04,871 [INFO] gsc_fetcher — GSC 데이터 수집 완료: 0개 쿼리 / 0개 카테고리
-2026-12-12 11:47:04,872 [INFO] gsc_fetcher — GSC 대시보드 데이터 저장: /home/runner/work/cli/cli/blog-automation/../docs/data/gsc.json
-2026-12-12 11:47:04,874 [INFO] dashboard_exporter —   학습 이력: 12주 내보내기 완료
-2026-12-12 11:47:04,877 [INFO] dashboard_exporter —   수리 이력: 50건 내보내기 완료
-2026-12-12 11:47:04,894 [INFO] post_manager —   포스트 레지스트리: 전체 300개 (게시 245 / 실패 0 / 대기 39)
-2026-12-12 11:47:04,894 [INFO] dashboard_exporter — 대시보드 데이터 내보내기 완료 → /home/runner/work/cli/cli/blog-automation/../docs/data
-2026-12-12 11:47:04,894 [INFO] dashboard_exporter —   포스트: 82개 / 실행 이력: 120개 / 블로그: 3개
-2026-12-12 11:47:04,895 [INFO] main — 대시보드 데이터 업데이트 완료
-2026-12-12 11:47:04,896 [WARNING] main — ============================================================
-2026-12-12 11:47:04,896 [WARNING] main — ⚠️ 게시 0건 — 생성은 됐지만 1건 모두 검토 대기로 빠졌습니다
-2026-12-12 11:47:04,907 [WARNING] main —    보류 사유: 사유 미기록 183건 · 팩트체크 미수정 19건 · 근거 없는 경험 주장 3건
-2026-12-12 11:47:04,907 [WARNING] main —    품질 게이트가 의도대로 막은 것입니다 — 대시보드 검토 대기에서 확인하세요
-2026-12-12 11:47:04,907 [WARNING] main — ============================================================
-2026-12-12 11:47:51,772 [WARNING] dotenv.main — python-dotenv could not parse statement starting at line 34
-2026-12-12 11:47:52,914 [INFO] main — ============================================================
-2026-12-12 11:47:52,914 [INFO] main — [HOGU 여행,스포츠,연예] 블로그 자동화 시작: 2026-12-12 11:47:52
-2026-12-12 11:47:52,914 [INFO] main — ============================================================
-2026-12-12 11:47:52,931 [INFO] keyword_collector — 타 블로그 최근 키워드 12개 중복 방지 코퍼스 합류
-2026-12-12 11:47:52,931 [INFO] keyword_collector — 포스팅 이력 코퍼스: 212개 항목 로드 (blog_id=blog2 중복 방지 기준)
-2026-12-12 11:47:52,936 [INFO] keyword_collector — 행사가 지난 시즌 예약 키워드 35개 제외: ['2026 추석 연휴 볼만한 영화 추천 방법', '10월 신작 드라마 OTT 비교 정리', '2026 가을 드라마 편성표 추천']...
-2026-12-12 11:47:57,638 [INFO] keyword_collector — Naver 실시간 뉴스 헤드라인 수집: 60개
-2026-12-12 11:48:03,029 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-12 11:48:03,042 [INFO] keyword_collector — Naver 뉴스 → 블로그 키워드 변환: 4개
-2026-12-12 11:48:03,042 [INFO] keyword_collector — 네이버 실시간 뉴스 키워드: 4개
-2026-12-12 11:48:03,784 [INFO] gsc_fetcher — GSC 데이터 수집 완료: 0개 쿼리 / 0개 카테고리
-2026-12-12 11:48:03,785 [INFO] gsc_fetcher — GSC 고성과 카테고리 순위: []
 2026-12-12 11:48:03,786 [INFO] keyword_collector — 시간대 기반 주제 우선순위 적용: evening → drama
 2026-12-12 11:48:03,794 [INFO] keyword_collector — 유사 주제 제외 2개: ['호텔 AI 컨시어지 서비스 활용법 2026', '가을 단풍 골프장 추천 BEST']
 2026-12-12 11:48:03,795 [INFO] keyword_collector —   [naver_realtime] 2개: ['연말 대형마트 아울렛 할인 정보 총정리', 'AI 스포츠 경기 분석 플랫폼 비교']
@@ -611,3 +498,103 @@
 2026-12-13 09:37:42,658 [INFO] dashboard_exporter —   포스트: 87개 / 실행 이력: 120개 / 블로그: 3개
 2026-12-13 09:37:42,659 [INFO] main — 대시보드 데이터 업데이트 완료
 2026-12-13 09:37:42,660 [INFO] main — 발행 요약: 게시 1건 / 검토 대기 0건 / 실패 0건
+2026-12-13 09:38:29,431 [WARNING] dotenv.main — python-dotenv could not parse statement starting at line 34
+2026-12-13 09:38:31,021 [INFO] main — ============================================================
+2026-12-13 09:38:31,021 [INFO] main — [HOGU 여행,스포츠,연예] 블로그 자동화 시작: 2026-12-13 09:38:31
+2026-12-13 09:38:31,022 [INFO] main — ============================================================
+2026-12-13 09:38:31,041 [INFO] keyword_collector — 타 블로그 최근 키워드 14개 중복 방지 코퍼스 합류
+2026-12-13 09:38:31,042 [INFO] keyword_collector — 포스팅 이력 코퍼스: 218개 항목 로드 (blog_id=blog2 중복 방지 기준)
+2026-12-13 09:38:31,058 [INFO] keyword_collector — 행사가 지난 시즌 예약 키워드 35개 제외: ['2026 추석 연휴 볼만한 영화 추천 방법', '10월 신작 드라마 OTT 비교 정리', '2026 가을 드라마 편성표 추천']...
+2026-12-13 09:38:37,160 [INFO] keyword_collector — Naver 실시간 뉴스 헤드라인 수집: 60개
+2026-12-13 09:38:45,498 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-13 09:38:45,514 [INFO] keyword_collector — Naver 뉴스 → 블로그 키워드 변환: 4개
+2026-12-13 09:38:45,514 [INFO] keyword_collector — 네이버 실시간 뉴스 키워드: 4개
+2026-12-13 09:38:46,217 [INFO] gsc_fetcher — GSC 데이터 수집 완료: 0개 쿼리 / 0개 카테고리
+2026-12-13 09:38:46,218 [INFO] gsc_fetcher — GSC 고성과 카테고리 순위: []
+2026-12-13 09:38:46,219 [INFO] keyword_collector — 시간대 기반 주제 우선순위 적용: evening → drama
+2026-12-13 09:38:46,250 [INFO] keyword_collector — 유사 주제 제외 15개: ['호텔 AI 컨시어지 서비스 도입 트렌드 2026', '가을 단풍 골프장 추천 베스트 코스', '골프 커뮤니티 앱 추천 비교 2026', '제주도 여행 현지인처럼 즐기는 방법 솔직 후기', '부산 1박2일 혼자 여행 현실 비용 공개']
+2026-12-13 09:38:46,251 [INFO] keyword_collector —   [naver_realtime] 1개: ['연말 이마트 롯데아울렛 할인정보 총정리']
+2026-12-13 09:38:46,251 [INFO] keyword_collector —   [fallback] 1개: ['러닝화 처음 구매할 때 나이키 vs 아디다스 비교']
+2026-12-13 09:38:46,251 [INFO] keyword_collector — 최종 선정 키워드 2개: ['연말 이마트 롯데아울렛 할인정보 총정리', '러닝화 처음 구매할 때 나이키 vs 아디다스 비교']
+2026-12-13 09:38:46,251 [INFO] main — 수집된 키워드 2개: ['연말 이마트 롯데아울렛 할인정보 총정리', '러닝화 처음 구매할 때 나이키 vs 아디다스 비교']
+2026-12-13 09:38:46,257 [INFO] main — 자동 시리즈 대기 중 (마지막 시리즈 5일 전, 2일 후 활성화)
+2026-12-13 09:38:46,257 [INFO] main — 단독 포스트 대상 키워드 1개: ['연말 이마트 롯데아울렛 할인정보 총정리']
+2026-12-13 09:38:46,271 [INFO] main — 
+[1/1] 키워드: '연말 이마트 롯데아울렛 할인정보 총정리'
+2026-12-13 09:38:46,271 [INFO] content_generator — 포스트 생성 중: '연말 이마트 롯데아울렛 할인정보 총정리'
+2026-12-13 09:38:50,919 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-13 09:38:50,920 [INFO] research_collector — 검색 의도: 연말 이마트와 롯데아울렛의 할인 행사 정보를 한눈에 확인하고 싶은 소비자의 검색
+2026-12-13 09:39:02,940 [INFO] research_collector — 자료 조사: 8개 수집 (신뢰 도메인 0개) — '연말 이마트 롯데아울렛 할인정보 총정리'
+2026-12-13 09:39:18,280 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-13 09:39:18,281 [INFO] evidence_builder — 자료팩 생성: 사실 5개 — '연말 이마트 롯데아울렛 할인정보 총정리'
+2026-12-13 09:39:37,764 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-13 09:39:37,766 [INFO] source_validator — 출처 검증: 3/5개 통과, 등급 분포 {'C': 1, 'D': 2, 'X': 2}
+2026-12-13 09:39:37,768 [INFO] evidence_builder — 자료팩: 중요 사실 3개 제외 (A/B 등급 출처 없음)
+2026-12-13 09:39:37,768 [INFO] content_generator —   AI 제공자: CLAUDE (시도 1/3)
+2026-12-13 09:39:37,773 [WARNING] config — anthropic SDK가 'temperature' 인자를 받지 않아 제외하고 재시도합니다
+2026-12-13 09:39:38,120 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-13 09:41:02,000 [INFO] content_generator —   📌 핵심 요약 박스 삽입
+2026-12-13 09:41:02,001 [WARNING] content_generator — 컨텐츠 너무 짧음(2057자, 최소 2500자) — 재시도 1/3
+2026-12-13 09:41:05,001 [INFO] content_generator —   AI 제공자: CLAUDE (시도 2/3)
+2026-12-13 09:41:05,002 [WARNING] config — anthropic SDK가 'temperature' 인자를 받지 않아 제외하고 재시도합니다
+2026-12-13 09:41:05,418 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-13 09:42:20,095 [INFO] content_generator —   📌 핵심 요약 박스 삽입
+2026-12-13 09:42:20,096 [WARNING] content_generator — 컨텐츠 너무 짧음(2328자, 최소 2500자) — 재시도 2/3
+2026-12-13 09:42:23,096 [INFO] content_generator —   AI 제공자: CLAUDE (시도 3/3)
+2026-12-13 09:42:23,096 [WARNING] config — anthropic SDK가 'temperature' 인자를 받지 않아 제외하고 재시도합니다
+2026-12-13 09:42:23,649 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-13 09:43:25,839 [INFO] content_generator —   📌 핵심 요약 박스 삽입
+2026-12-13 09:43:25,840 [WARNING] content_generator — 최소 분량 미달(2281자) — 재시도 소진, 해당 분량으로 진행
+2026-12-13 09:43:26,497 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-13 09:43:34,232 [WARNING] content_generator — 팩트체크 치환이 문장을 훼손 — 건너뜀: '어떤 매장은 할인율이 낮고 바로 옆 매장은 훨씬 높은 경우가 흔하다고 합'
+2026-12-13 09:43:34,232 [INFO] content_generator — 팩트체크: 이슈 1건 발견, 0건 자동 수정 적용
+2026-12-13 09:43:34,232 [INFO] content_generator — 이미지 계획 2건 사용: ['outlet store sportswear rack', 'winter golf apparel sale rack']
+2026-12-13 09:43:34,446 [INFO] image_fetcher — 이미지 수집 성공: 'outlet store sportswear rack' → 제목='hangers / clothing / shopping / market /' (관련성=0.50)
+2026-12-13 09:43:34,799 [INFO] image_fetcher — 이미지 수집 성공: 'winter golf apparel sale rack' → 제목='golf / golf ball / hole / golf course / ' (관련성=0.20)
+2026-12-13 09:43:36,888 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-13 09:43:36,890 [INFO] image_fetcher — 이미지 관련성 검증: 1개 제거, 1개 유지
+2026-12-13 09:43:37,075 [INFO] image_mirror — 🖼️ 이미지 자체 호스팅 1장 (docs/images)
+2026-12-13 09:43:37,075 [INFO] content_generator — 이미지 1장 수집 완료 (최소 1 / 최대 3)
+2026-12-13 09:43:37,081 [INFO] content_generator — 이미지 1개 본문 삽입 완료
+2026-12-13 09:43:37,083 [INFO] content_generator — 포스트 생성 완료: '연말 이마트·롯데아울렛 스포츠브랜드 할인정보 총정리, 골프웨어는 얼마나 저렴해질까' (2281자, 이미지 1개)
+2026-12-13 09:43:37,627 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-13 09:43:59,060 [WARNING] config — 응답이 max_tokens로 잘림 — 이어쓰기 요청
+2026-12-13 09:43:59,396 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-13 09:44:03,130 [INFO] adsense_validator — AdSense 검증 ⚠️ [REVIEW] 점수: 74/100 — '연말 이마트·롯데아울렛 스포츠브랜드 할인정보 총정리, 골프웨어는'
+2026-12-13 09:44:03,130 [INFO] adsense_validator —   ⚠️ 원본성 및 품질: 글자 수 2281자로 2000~2499자 구간에 해당하며, 비교표·체크리스트 등 재구성 노력은 있으나 분량이 기준 미달
+2026-12-13 09:44:03,130 [INFO] adsense_validator —   ⚠️ SEO 최적화: 핵심 키워드 '연말 이마트 롯데아울렛 할인정보'가 전체 글에 비해 과도하게 반복 배치되고, 요약 박스(📌/💡)가 거의 동일 내용으로 중복됨
+2026-12-13 09:44:03,131 [INFO] adsense_validator —   ⚠️ 구조 및 가독성: H2 6개로 구조는 양호하나 일부 단락(운영방식 비교, 후기 단락)이 500자 이상으로 길게 이어짐
+2026-12-13 09:44:03,131 [INFO] adsense_validator —   ⚠️ E-E-A-T 신뢰도: 출처 5개 명시했다고 하나 본문 내 '관계자 설명 종합' 식 모호한 인용이 많아 기관명·시점 구체성이 부족
+2026-12-13 09:44:03,131 [INFO] adsense_validator —   ⚠️ AI 생성 의심도: 핵심 요약 박스 중복, 체크리스트·격식체 문장 패턴 등 AI 생성 특유의 반복 구조가 다수 보임
+2026-12-13 09:44:03,135 [INFO] internal_linker — 내부 링크 후보 5개 발견
+2026-12-13 09:44:03,138 [INFO] internal_linker —   [1/5] '12월' -> https://hogugolfntraval.blogspot.com/2026/12/12.html
+2026-12-13 09:44:03,142 [INFO] internal_linker — 내부 링크 1개 삽입 완료
+2026-12-13 09:44:03,142 [INFO] main —   제목: 연말 이마트·롯데아울렛 스포츠브랜드 할인정보 총정리, 골프웨어는 얼마나 저렴해질까
+2026-12-13 09:44:03,142 [INFO] main —   이미지: 1개 삽입
+2026-12-13 09:44:03,142 [INFO] main —   글자 수: 2281자
+2026-12-13 09:44:03,142 [WARNING] main —   ⚠️ 글자 수 미달 — pending 저장: '연말 이마트·롯데아울렛 스포츠브랜드 할인정보 총정리, 골프웨어는 얼마나 저렴해질까' (2281자 < 2500자)
+2026-12-13 09:44:03,169 [INFO] dashboard_exporter —   검토 대기 저장: 연말 이마트·롯데아울렛 스포츠브랜드 할인정보 총정리, 골프웨어는 얼마나 저렴해질까 (9885자 HTML)
+2026-12-13 09:44:03,194 [INFO] pending_store — 검토 대기 저장: 목록 27건 / 보관 203건 / 본문 27건
+2026-12-13 09:44:03,194 [INFO] dashboard_exporter — 검토 대기 포스트 저장 완료: 1개 추가 (총 230개)
+2026-12-13 09:44:03,195 [INFO] main — 
+============================================================
+2026-12-13 09:44:03,195 [INFO] main — [HOGU 여행,스포츠,연예] 완료: 성공 1개 / 실패 0개
+2026-12-13 09:44:03,195 [INFO] main — ============================================================
+2026-12-13 09:44:03,214 [INFO] dashboard_exporter — 실행 이력 저장 완료 (총 187개)
+2026-12-13 09:44:03,224 [INFO] dashboard_exporter — 분석 필드 유지: 68/88개 (등급·조회수·수익)
+2026-12-13 09:44:03,238 [INFO] dashboard_exporter —   시리즈: 50개 내보내기 완료
+2026-12-13 09:44:03,251 [INFO] dashboard_exporter —   SNS 데이터: 50개 내보내기 완료
+2026-12-13 09:44:03,630 [INFO] gsc_fetcher — GSC 데이터 수집 완료: 0개 쿼리 / 0개 카테고리
+2026-12-13 09:44:03,994 [INFO] gsc_fetcher — GSC 데이터 수집 완료: 0개 쿼리 / 0개 카테고리
+2026-12-13 09:44:03,995 [INFO] gsc_fetcher — GSC 대시보드 데이터 저장: /home/runner/work/cli/cli/blog-automation/../docs/data/gsc.json
+2026-12-13 09:44:03,998 [INFO] dashboard_exporter —   학습 이력: 12주 내보내기 완료
+2026-12-13 09:44:04,002 [INFO] dashboard_exporter —   수리 이력: 50건 내보내기 완료
+2026-12-13 09:44:04,020 [INFO] post_manager —   포스트 레지스트리: 전체 300개 (게시 241 / 실패 0 / 대기 43)
+2026-12-13 09:44:04,020 [INFO] dashboard_exporter — 대시보드 데이터 내보내기 완료 → /home/runner/work/cli/cli/blog-automation/../docs/data
+2026-12-13 09:44:04,021 [INFO] dashboard_exporter —   포스트: 88개 / 실행 이력: 120개 / 블로그: 3개
+2026-12-13 09:44:04,021 [INFO] main — 대시보드 데이터 업데이트 완료
+2026-12-13 09:44:04,022 [WARNING] main — ============================================================
+2026-12-13 09:44:04,022 [WARNING] main — ⚠️ 게시 0건 — 생성은 됐지만 1건 모두 검토 대기로 빠졌습니다
+2026-12-13 09:44:04,034 [WARNING] main —    보류 사유: 사유 미기록 184건 · 팩트체크 미수정 22건 · 근거 없는 경험 주장 3건
+2026-12-13 09:44:04,034 [WARNING] main —    품질 게이트가 의도대로 막은 것입니다 — 대시보드 검토 대기에서 확인하세요
+2026-12-13 09:44:04,034 [WARNING] main — ============================================================

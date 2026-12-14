@@ -1,107 +1,3 @@
-2026-12-12 11:56:47,859 [INFO] dashboard_exporter —   SNS 데이터: 50개 내보내기 완료
-2026-12-12 11:56:48,459 [INFO] gsc_fetcher — GSC 데이터 수집 완료: 0개 쿼리 / 0개 카테고리
-2026-12-12 11:56:48,863 [INFO] gsc_fetcher — GSC 데이터 수집 완료: 0개 쿼리 / 0개 카테고리
-2026-12-12 11:56:48,864 [INFO] gsc_fetcher — GSC 대시보드 데이터 저장: /home/runner/work/cli/cli/blog-automation/../docs/data/gsc.json
-2026-12-12 11:56:48,867 [INFO] dashboard_exporter —   학습 이력: 12주 내보내기 완료
-2026-12-12 11:56:48,871 [INFO] dashboard_exporter —   수리 이력: 50건 내보내기 완료
-2026-12-12 11:56:48,889 [INFO] post_manager —   포스트 레지스트리: 전체 300개 (게시 245 / 실패 0 / 대기 39)
-2026-12-12 11:56:48,889 [INFO] dashboard_exporter — 대시보드 데이터 내보내기 완료 → /home/runner/work/cli/cli/blog-automation/../docs/data
-2026-12-12 11:56:48,889 [INFO] dashboard_exporter —   포스트: 83개 / 실행 이력: 120개 / 블로그: 3개
-2026-12-12 11:56:48,889 [INFO] main — 대시보드 데이터 업데이트 완료
-2026-12-12 11:56:48,890 [INFO] main — 발행 요약: 게시 1건 / 검토 대기 0건 / 실패 0건
-2026-12-12 12:16:44,262 [INFO] main — 다중 블로그 모드: 3개 블로그 순차 실행
-2026-12-12 12:16:44,262 [INFO] main —   - [blog1] HOGU What?
-2026-12-12 12:16:44,262 [INFO] main —   - [blog2] HOGU 여행,스포츠,연예
-2026-12-12 12:16:44,262 [INFO] main —   - [blog3] 금융NEWS
-2026-12-12 12:16:44,267 [INFO] main — 오늘 처리할 발행 예약 편이 없습니다
-2026-12-13 09:15:41,027 [WARNING] dotenv.main — python-dotenv could not parse statement starting at line 34
-2026-12-13 09:15:42,032 [INFO] main — ============================================================
-2026-12-13 09:15:42,032 [INFO] main — [HOGU What?] 블로그 자동화 시작: 2026-12-13 09:15:42
-2026-12-13 09:15:42,032 [INFO] main — ============================================================
-2026-12-13 09:15:42,048 [INFO] keyword_collector — 타 블로그 최근 키워드 18개 중복 방지 코퍼스 합류
-2026-12-13 09:15:42,048 [INFO] keyword_collector — 포스팅 이력 코퍼스: 201개 항목 로드 (blog_id=blog1 중복 방지 기준)
-2026-12-13 09:15:42,067 [INFO] keyword_collector — 행사가 지난 시즌 예약 키워드 35개 제외: ['2026 추석 연휴 볼만한 영화 추천 방법', '10월 신작 드라마 OTT 비교 정리', '2026 가을 드라마 편성표 추천']...
-2026-12-13 09:15:42,067 [INFO] keyword_collector — 시즌 예약 키워드 1개 로드 (blog=blog1): ['2026 연말 개봉 영화 추천 직접 본 후기']
-2026-12-13 09:15:46,330 [INFO] keyword_collector — Naver 실시간 뉴스 헤드라인 수집: 40개
-2026-12-13 09:15:51,722 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-13 09:15:51,732 [INFO] keyword_collector — Naver 뉴스 → 블로그 키워드 변환: 4개
-2026-12-13 09:15:51,732 [INFO] keyword_collector — 네이버 실시간 뉴스 키워드: 4개
-2026-12-13 09:15:52,017 [INFO] keyword_collector — 고CPC 키워드 1개 주입 (blog_id=blog1): ['드라마 OST 저작권 유튜브 사용 가능 여부 직접 확인']
-2026-12-13 09:15:52,546 [INFO] gsc_fetcher — GSC 데이터 수집 완료: 0개 쿼리 / 0개 카테고리
-2026-12-13 09:15:52,547 [INFO] gsc_fetcher — GSC 고성과 카테고리 순위: []
-2026-12-13 09:15:52,548 [INFO] keyword_collector — 시간대 기반 주제 우선순위 적용: evening → drama
-2026-12-13 09:15:52,557 [INFO] keyword_collector — 최근 사용 제외 1개: ['엔저 일본여행 저렴하게 가는 방법 2026']
-2026-12-13 09:15:52,557 [INFO] keyword_collector — 유사 주제 제외 5개: ['드라마 OST 저작권 유튜브 사용 가능 여부 직접 확인', '2026 연말 개봉 영화 추천 직접 본 후기', '드라마 OST 빠지면 아쉬운 명곡 모음 시청자 반응', '아이돌 컴백 2026 상반기 기대작 사전 정보 정리', '연말 겨울 여행 항공 호텔 할인 정보 총정리']
-2026-12-13 09:15:52,639 [INFO] keyword_collector —   [fallback] 1개: ['아이돌 팬미팅 처음 가는 사람을 위한 준비 가이드']
-2026-12-13 09:15:52,640 [INFO] keyword_collector —   [naver_realtime] 1개: ['메타 뮤즈 vs 챗GPT 제미나이 AI 비서 비교']
-2026-12-13 09:15:52,640 [INFO] keyword_collector — 최종 선정 키워드 2개: ['아이돌 팬미팅 처음 가는 사람을 위한 준비 가이드', '메타 뮤즈 vs 챗GPT 제미나이 AI 비서 비교']
-2026-12-13 09:15:52,640 [INFO] main — 수집된 키워드 2개: ['아이돌 팬미팅 처음 가는 사람을 위한 준비 가이드', '메타 뮤즈 vs 챗GPT 제미나이 AI 비서 비교']
-2026-12-13 09:15:52,646 [INFO] main — 자동 시리즈 대기 중 (마지막 시리즈 1일 전, 6일 후 활성화)
-2026-12-13 09:15:52,646 [INFO] main — 단독 포스트 대상 키워드 1개: ['아이돌 팬미팅 처음 가는 사람을 위한 준비 가이드']
-2026-12-13 09:15:52,656 [INFO] main — 
-[1/1] 키워드: '아이돌 팬미팅 처음 가는 사람을 위한 준비 가이드'
-2026-12-13 09:15:52,656 [INFO] content_generator — 포스트 생성 중: '아이돌 팬미팅 처음 가는 사람을 위한 준비 가이드'
-2026-12-13 09:15:58,252 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-13 09:15:58,253 [INFO] research_collector — 검색 의도: 아이돌 팬미팅을 처음 가는 사람이 준비물, 절차, 에티켓 등을 미리 알고 싶어함
-2026-12-13 09:16:09,519 [INFO] research_collector — 자료 조사: 8개 수집 (신뢰 도메인 1개) — '아이돌 팬미팅 처음 가는 사람을 위한 준비 가이드'
-2026-12-13 09:16:22,675 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-13 09:16:22,675 [INFO] evidence_builder — 자료팩 생성: 사실 7개 — '아이돌 팬미팅 처음 가는 사람을 위한 준비 가이드'
-2026-12-13 09:16:43,615 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-13 09:16:43,616 [INFO] source_validator — 출처 검증: 5/7개 통과, 등급 분포 {'B': 2, 'C': 1, 'D': 2, 'X': 2}
-2026-12-13 09:16:45,776 [INFO] content_generator — K-POP 참고 데이터 수집 완료: '아이돌 팬미팅 처음 가는 사람을 위한 준비 가이드'
-2026-12-13 09:16:45,777 [INFO] evidence_builder — 자료팩: 중요 사실 2개 제외 (A/B 등급 출처 없음)
-2026-12-13 09:16:45,777 [INFO] content_generator —   AI 제공자: CLAUDE (시도 1/3)
-2026-12-13 09:16:45,781 [WARNING] config — anthropic SDK가 'temperature' 인자를 받지 않아 제외하고 재시도합니다
-2026-12-13 09:16:46,207 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-13 09:18:22,140 [INFO] content_generator —   📌 핵심 요약 박스 삽입
-2026-12-13 09:18:22,500 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-13 09:18:33,244 [WARNING] content_generator — 팩트체크 치환이 문장을 훼손 — 건너뜀: '공연 후 팬들과 인사하는 순서가 있었다고 합니다'
-2026-12-13 09:18:33,244 [WARNING] content_generator — 팩트체크 치환이 문장을 훼손 — 건너뜀: '최근에도 첫 대면 팬미팅을 앞둔 그룹들의 인터뷰가 종종 보도되고 있습니다'
-2026-12-13 09:18:33,244 [WARNING] content_generator — 팩트체크 치환이 문장을 훼손 — 건너뜀: '설경구 팬미팅처럼 긴 시간 구성되는 경우도 있으니 참고 정도로 보면 됩니'
-2026-12-13 09:18:33,244 [INFO] content_generator — 팩트체크: 이슈 3건 발견, 0건 자동 수정 적용
-2026-12-13 09:18:33,244 [INFO] content_generator — 이미지 계획 2건 사용: ['fans waiting concert hall line', 'fan meeting hi touch line']
-2026-12-13 09:18:33,415 [INFO] image_fetcher — 이미지 수집 성공: 'fans waiting concert hall line' → 제목='dua lipa / concert / audience / crowd / ' (관련성=0.40)
-2026-12-13 09:18:33,586 [INFO] image_fetcher — 이미지 수집 성공: 'fan meeting hi touch line' → 제목='woman / model / nature / flower backgrou' (관련성=0.25)
-2026-12-13 09:18:36,079 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-13 09:18:36,080 [INFO] image_fetcher — 이미지 관련성 검증: 1개 제거, 1개 유지
-2026-12-13 09:18:36,261 [INFO] image_mirror — 🖼️ 이미지 자체 호스팅 1장 (docs/images)
-2026-12-13 09:18:36,261 [INFO] content_generator — 이미지 1장 수집 완료 (최소 1 / 최대 3)
-2026-12-13 09:18:36,266 [INFO] content_generator — 이미지 1개 본문 삽입 완료
-2026-12-13 09:18:36,267 [INFO] content_generator — 포스트 생성 완료: '아이돌 팬미팅 처음 가는 사람 준비 체크리스트' (3188자, 이미지 1개)
-2026-12-13 09:18:36,670 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-13 09:18:53,720 [INFO] adsense_validator — AdSense 검증 ✅ [UPLOAD] 점수: 95/100 — '아이돌 팬미팅 처음 가는 사람 준비 체크리스트'
-2026-12-13 09:18:53,720 [INFO] adsense_validator —   ⚠️ 이미지 정책: Pixabay 라이선스 이미지로 저작권 문제는 없으나 alt 텍스트 명시 여부 불명확하여 warn
-2026-12-13 09:18:53,723 [INFO] internal_linker — 내부 링크 후보 5개 발견
-2026-12-13 09:18:53,726 [INFO] internal_linker —   [1/5] '콘서트' -> https://www.hoguwhat.com/2026/11/blog-post_29.html
-2026-12-13 09:18:53,727 [INFO] internal_linker —   [2/5] '2026년' -> https://www.hoguwhat.com/2026/12/2026_01862056410.html
-2026-12-13 09:18:53,728 [INFO] internal_linker —   [3/5] '준비하는' -> https://hoguasset.blogspot.com/2026/12/blog-post.html
-2026-12-13 09:18:53,729 [INFO] internal_linker —   [4/5] '준비하는' -> https://hogugolfntraval.blogspot.com/2026/11/blog-post_22.ht
-2026-12-13 09:18:53,731 [INFO] internal_linker —   [5/5] '준비하는' -> https://hoguasset.blogspot.com/2026/11/blog-post_21.html
-2026-12-13 09:18:53,731 [INFO] internal_linker — 내부 링크 5개 삽입 완료
-2026-12-13 09:18:53,731 [INFO] main —   제목: 아이돌 팬미팅 처음 가는 사람 준비 체크리스트
-2026-12-13 09:18:53,731 [INFO] main —   이미지: 1개 삽입
-2026-12-13 09:18:53,731 [INFO] main —   글자 수: 3188자
-2026-12-13 09:18:53,731 [WARNING] main —   ⚠️ 팩트체크 이슈 3건을 고치지 못했습니다 — pending 저장: '아이돌 팬미팅 처음 가는 사람 준비 체크리스트'
-2026-12-13 09:18:53,731 [WARNING] main —      자료팩에 없는 구체적 인원수와 하이터치 세부 내용이 추가되어 검증 불가능; 출처나 그룹명 없는 특정 날짜의 미래 행사 주장으로 검증 불가능; 설경구 팬미팅 한 사례만으로 일반적인 팬미팅 진행 시간을 단정하는 과장된 일반화
-2026-12-13 09:18:53,751 [INFO] dashboard_exporter —   검토 대기 저장: 아이돌 팬미팅 처음 가는 사람 준비 체크리스트 (18196자 HTML)
-2026-12-13 09:18:53,771 [INFO] pending_store — 검토 대기 저장: 목록 24건 / 보관 203건 / 본문 24건
-2026-12-13 09:18:53,771 [INFO] dashboard_exporter — 검토 대기 포스트 저장 완료: 1개 추가 (총 227개)
-2026-12-13 09:18:53,772 [INFO] main — 
-============================================================
-2026-12-13 09:18:53,772 [INFO] main — [HOGU What?] 완료: 성공 1개 / 실패 0개
-2026-12-13 09:18:53,772 [INFO] main — ============================================================
-2026-12-13 09:18:53,786 [INFO] dashboard_exporter — 실행 이력 저장 완료 (총 183개)
-2026-12-13 09:18:53,793 [INFO] dashboard_exporter — 분석 필드 유지: 68/84개 (등급·조회수·수익)
-2026-12-13 09:18:53,804 [INFO] dashboard_exporter —   시리즈: 50개 내보내기 완료
-2026-12-13 09:18:53,815 [INFO] dashboard_exporter —   SNS 데이터: 50개 내보내기 완료
-2026-12-13 09:18:54,245 [INFO] gsc_fetcher — GSC 데이터 수집 완료: 0개 쿼리 / 0개 카테고리
-2026-12-13 09:18:54,653 [INFO] gsc_fetcher — GSC 데이터 수집 완료: 0개 쿼리 / 0개 카테고리
-2026-12-13 09:18:54,654 [INFO] gsc_fetcher — GSC 대시보드 데이터 저장: /home/runner/work/cli/cli/blog-automation/../docs/data/gsc.json
-2026-12-13 09:18:54,656 [INFO] dashboard_exporter —   학습 이력: 12주 내보내기 완료
-2026-12-13 09:18:54,659 [INFO] dashboard_exporter —   수리 이력: 50건 내보내기 완료
-2026-12-13 09:18:54,674 [INFO] post_manager —   포스트 레지스트리: 전체 300개 (게시 244 / 실패 0 / 대기 40)
-2026-12-13 09:18:54,674 [INFO] dashboard_exporter — 대시보드 데이터 내보내기 완료 → /home/runner/work/cli/cli/blog-automation/../docs/data
-2026-12-13 09:18:54,674 [INFO] dashboard_exporter —   포스트: 84개 / 실행 이력: 120개 / 블로그: 3개
 2026-12-13 09:18:54,675 [INFO] main — 대시보드 데이터 업데이트 완료
 2026-12-13 09:18:54,676 [WARNING] main — ============================================================
 2026-12-13 09:18:54,676 [WARNING] main — ⚠️ 게시 0건 — 생성은 됐지만 1건 모두 검토 대기로 빠졌습니다
@@ -602,3 +498,112 @@
 2026-12-13 09:58:10,367 [INFO] main —   - [blog2] HOGU 여행,스포츠,연예
 2026-12-13 09:58:10,367 [INFO] main —   - [blog3] 금융NEWS
 2026-12-13 09:58:10,373 [INFO] main — 오늘 처리할 발행 예약 편이 없습니다
+2026-12-14 09:16:02,242 [WARNING] dotenv.main — python-dotenv could not parse statement starting at line 34
+2026-12-14 09:16:03,687 [INFO] main — ============================================================
+2026-12-14 09:16:03,687 [INFO] main — [HOGU What?] 블로그 자동화 시작: 2026-12-14 09:16:03
+2026-12-14 09:16:03,687 [INFO] main — ============================================================
+2026-12-14 09:16:03,707 [INFO] keyword_collector — 타 블로그 최근 키워드 20개 중복 방지 코퍼스 합류
+2026-12-14 09:16:03,707 [INFO] keyword_collector — 포스팅 이력 코퍼스: 199개 항목 로드 (blog_id=blog1 중복 방지 기준)
+2026-12-14 09:16:03,747 [INFO] keyword_collector — 행사가 지난 시즌 예약 키워드 35개 제외: ['2026 추석 연휴 볼만한 영화 추천 방법', '10월 신작 드라마 OTT 비교 정리', '2026 가을 드라마 편성표 추천']...
+2026-12-14 09:16:03,747 [INFO] keyword_collector — 시즌 예약 키워드 1개 로드 (blog=blog1): ['2026 연말 개봉 영화 추천 직접 본 후기']
+2026-12-14 09:16:08,134 [INFO] keyword_collector — Naver 실시간 뉴스 헤드라인 수집: 40개
+2026-12-14 09:16:17,265 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-14 09:16:17,279 [INFO] keyword_collector — Naver 뉴스 → 블로그 키워드 변환: 4개
+2026-12-14 09:16:17,279 [INFO] keyword_collector — 네이버 실시간 뉴스 키워드: 4개
+2026-12-14 09:16:17,553 [INFO] keyword_collector — 고CPC 키워드 1개 주입 (blog_id=blog1): ['드라마 OST 저작권 유튜브 사용 가능 여부 직접 확인']
+2026-12-14 09:16:17,964 [INFO] gsc_fetcher — GSC 데이터 수집 완료: 0개 쿼리 / 0개 카테고리
+2026-12-14 09:16:17,964 [INFO] gsc_fetcher — GSC 고성과 카테고리 순위: []
+2026-12-14 09:16:17,965 [INFO] keyword_collector — 시간대 기반 주제 우선순위 적용: evening → drama
+2026-12-14 09:16:17,974 [INFO] keyword_collector — 최근 사용 제외 1개: ['엔저 일본여행 저렴하게 가는 방법 2026']
+2026-12-14 09:16:17,974 [INFO] keyword_collector — 유사 주제 제외 3개: ['드라마 OST 저작권 유튜브 사용 가능 여부 직접 확인', '2026 연말 개봉 영화 추천 직접 본 후기', '드라마 OST 빠지면 아쉬운 명곡 모음 시청자 반응']
+2026-12-14 09:16:17,976 [INFO] keyword_collector —   [naver_realtime] 2개: ['12월 OTT 추천 연말 볼만한 드라마 영화 모음', '태국 소도시 여행 코스 추천 방콕 푸켓 대신']
+2026-12-14 09:16:17,976 [INFO] keyword_collector — 최종 선정 키워드 2개: ['12월 OTT 추천 연말 볼만한 드라마 영화 모음', '태국 소도시 여행 코스 추천 방콕 푸켓 대신']
+2026-12-14 09:16:17,976 [INFO] main — 수집된 키워드 2개: ['12월 OTT 추천 연말 볼만한 드라마 영화 모음', '태국 소도시 여행 코스 추천 방콕 푸켓 대신']
+2026-12-14 09:16:17,983 [INFO] main — 자동 시리즈 대기 중 (마지막 시리즈 2일 전, 5일 후 활성화)
+2026-12-14 09:16:17,983 [INFO] main — 단독 포스트 대상 키워드 1개: ['12월 OTT 추천 연말 볼만한 드라마 영화 모음']
+2026-12-14 09:16:17,997 [INFO] main — 
+[1/1] 키워드: '12월 OTT 추천 연말 볼만한 드라마 영화 모음'
+2026-12-14 09:16:17,997 [INFO] content_generator — 포스트 생성 중: '12월 OTT 추천 연말 볼만한 드라마 영화 모음'
+2026-12-14 09:16:23,661 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-14 09:16:23,662 [INFO] research_collector — 검색 의도: 12월(연말)에 넷플릭스, 티빙, 웨이브 등 OTT에서 새로 공개되거나 시청 가능한 추천 드라마/영화 목록을
+2026-12-14 09:17:01,247 [INFO] research_collector — 자료 조사: 8개 수집 (신뢰 도메인 2개) — '12월 OTT 추천 연말 볼만한 드라마 영화 모음'
+2026-12-14 09:17:18,451 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-14 09:17:18,452 [INFO] evidence_builder — 자료팩 생성: 사실 4개 — '12월 OTT 추천 연말 볼만한 드라마 영화 모음'
+2026-12-14 09:17:28,605 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-14 09:17:28,606 [INFO] source_validator — 출처 검증: 2/4개 통과, 등급 분포 {'B': 1, 'X': 2, 'C': 1}
+2026-12-14 09:17:30,318 [INFO] content_generator — 드라마/영화 참고 데이터 수집 완료: '12월 OTT 추천 연말 볼만한 드라마 영화 모음'
+2026-12-14 09:17:30,318 [INFO] evidence_builder — 자료팩: 중요 사실 1개 제외 (A/B 등급 출처 없음)
+2026-12-14 09:17:30,318 [INFO] content_generator —   AI 제공자: CLAUDE (시도 1/3)
+2026-12-14 09:17:30,323 [WARNING] config — anthropic SDK가 'temperature' 인자를 받지 않아 제외하고 재시도합니다
+2026-12-14 09:17:30,876 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-14 09:19:06,119 [WARNING] content_generator — JSON 자동 복구 후 파싱 성공
+2026-12-14 09:19:06,119 [INFO] content_generator —   📌 핵심 요약 박스 삽입
+2026-12-14 09:19:06,528 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-14 09:19:25,238 [INFO] content_generator — 팩트체크: 이슈 4건 발견, 4건 자동 수정 적용
+2026-12-14 09:19:25,238 [INFO] content_generator — 이미지 계획 2건 사용: ['camping tent watching movie tablet winter', 'glamping lounge smart tv wifi']
+2026-12-14 09:19:25,526 [INFO] image_fetcher — 이미지 수집 성공: 'camping tent watching movie tablet winter' → 제목='tent / camp / night / camping / stars / ' (관련성=0.33)
+2026-12-14 09:19:25,803 [INFO] image_fetcher — 이미지 수집 성공: 'glamping lounge smart tv wifi' → 제목='tent / nature / sea / ocean / clouds / f' (관련성=0.25)
+2026-12-14 09:19:27,899 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-14 09:19:28,299 [INFO] image_mirror — 🖼️ 이미지 자체 호스팅 2장 (docs/images)
+2026-12-14 09:19:28,300 [INFO] content_generator — 이미지 2장 수집 완료 (최소 1 / 최대 3)
+2026-12-14 09:19:28,307 [INFO] content_generator — 이미지 2개 본문 삽입 완료
+2026-12-14 09:19:28,309 [INFO] content_generator — 포스트 생성 완료: '12월 OTT 추천, 연말 몰아보기 좋은 작품 모음' (3026자, 이미지 2개)
+2026-12-14 09:19:28,630 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-14 09:19:35,811 [INFO] adsense_validator — AdSense 검증 ✅ [UPLOAD] 점수: 90/100 — '12월 OTT 추천, 연말 몰아보기 좋은 작품 모음'
+2026-12-14 09:19:35,812 [INFO] adsense_validator —   ⚠️ 이미지 정책: Pixabay 출처 명시로 저작권 문제는 낮으나 alt 텍스트 명시 여부 확인 불가
+2026-12-14 09:19:35,812 [INFO] adsense_validator —   ⚠️ AI 생성 의심도: 일부 '~것입니다/~됩니다' 식 설명체와 체크리스트 패턴이 반복되어 AI 요약투 느낌이 일부 있음
+2026-12-14 09:19:35,815 [INFO] internal_linker — 내부 링크 후보 5개 발견
+2026-12-14 09:19:35,825 [INFO] internal_linker — 내부 링크 삽입 대상 텍스트 없음 (키워드 미등장)
+2026-12-14 09:19:35,825 [INFO] main —   제목: 12월 OTT 추천, 연말 몰아보기 좋은 작품 모음
+2026-12-14 09:19:35,825 [INFO] main —   이미지: 2개 삽입
+2026-12-14 09:19:35,825 [INFO] main —   글자 수: 3026자
+2026-12-14 09:19:36,155 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-14 09:19:51,186 [INFO] adsense_validator — AdSense 검증 ✅ [UPLOAD] 점수: 90/100 — '12월 OTT 추천, 연말 몰아보기 좋은 작품 모음'
+2026-12-14 09:19:51,186 [INFO] adsense_validator —   ⚠️ 이미지 정책: Pixabay 출처 명시로 저작권 문제는 없으나 정책상 이미지 관련은 warn 처리
+2026-12-14 09:19:51,187 [INFO] adsense_validator —   ⚠️ AI 생성 의심도: 핵심 요약/핵심 포인트 박스와 체크리스트식 목록화 패턴이 다소 AI스러운 구조를 보임
+2026-12-14 09:19:51,187 [INFO] main —   ✅ AdSense 검증 통과 (점수: 90/100) — 업로드
+2026-12-14 09:19:51,544 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-14 09:21:05,113 [WARNING] config — 응답이 max_tokens로 잘림 — 이어쓰기 요청
+2026-12-14 09:21:05,624 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-14 09:22:07,636 [WARNING] config — 응답이 max_tokens로 잘림 — 이어쓰기 요청
+2026-12-14 09:22:08,139 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-14 09:22:09,933 [INFO] final_editor —   ✏️ 제목 최종 교정: '12월 OTT 추천, 연말 몰아보기 좋은 작품 모음' → '12월 OTT 추천, 연말 볼만한 드라마·영화 모음 총정리'
+2026-12-14 09:22:09,933 [INFO] final_editor —   ✏️ 메타 설명 교정 (127자)
+2026-12-14 09:22:09,933 [INFO] final_editor —   ✅ 3차 최종 편집 완료 — 중복된 요약 문구를 통합 요약 박스로 정리하고, 어색한 문장을 수정했으며, 표·FAQ·자료 정리 메모·주의사항·작성자 메모를 규격에 맞춰 재구성했습니다. 이미지와 내부 링크는 실제 삽입 없이 위치와 설명만 제안했습니다.
+2026-12-14 09:22:10,074 [INFO] related_posts — 내려간 글 1편을 관련 포스트 후보에서 제외
+2026-12-14 09:22:10,076 [INFO] related_posts — 관련 포스트 3개 섹션 생성
+2026-12-14 09:22:10,076 [INFO] blogger_uploader — 업로드 대상 블로그: HOGU What? (blog_id=4782599180249292575)
+2026-12-14 09:22:10,827 [INFO] blogger_uploader — 업로드 성공: https://www.hoguwhat.com/2026/12/12-ott.html
+2026-12-14 09:22:10,842 [INFO] main —   ✅ 업로드 성공: https://www.hoguwhat.com/2026/12/12-ott.html
+2026-12-14 09:22:10,846 [INFO] main —   📱 소셜 콘텐츠 스위치 꺼짐 — 생성 건너뜀
+2026-12-14 09:22:10,854 [WARNING] dotenv.main — python-dotenv could not parse statement starting at line 34
+2026-12-14 09:22:10,855 [INFO] comment_manager — 
+🌱 씨앗 댓글 작성: '12월 OTT 추천, 연말 볼만한 드라마·영화 모음 총정리'
+2026-12-14 09:22:11,362 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-14 09:22:13,643 [INFO] comment_manager —   생성된 댓글: 캠핑장이나 펜션 예약하실 때 와이파이 유무만 확인하지 마시고 '객실 TV 넷플릭스 앱 지원' 여부까지 꼭 체크하시는 걸 추천드려요. 의외로 와이...
+2026-12-14 09:25:13,777 [WARNING] comment_manager —   ⚠️ 댓글 게시 실패 [404]: <!DOCTYPE html>
+<html lang=en>
+  <meta charset=utf-8>
+  <meta name=viewport content="initial-scale=1, minimum-scale=1, width=device-width">
+  <title>Error 404 (Not Found)!!1</title>
+  <style>
+    *{ma — 큐잉
+2026-12-14 09:25:13,778 [INFO] comment_manager —   📥 댓글 큐잉: pending_comments.json (1개)
+2026-12-14 09:25:13,778 [INFO] main — 
+============================================================
+2026-12-14 09:25:13,779 [INFO] main — [HOGU What?] 완료: 성공 1개 / 실패 0개
+2026-12-14 09:25:13,779 [INFO] main — ============================================================
+2026-12-14 09:25:13,800 [INFO] dashboard_exporter — 실행 이력 저장 완료 (총 189개)
+2026-12-14 09:25:13,810 [INFO] dashboard_exporter — 분석 필드 유지: 68/90개 (등급·조회수·수익)
+2026-12-14 09:25:13,829 [INFO] dashboard_exporter —   시리즈: 50개 내보내기 완료
+2026-12-14 09:25:13,843 [INFO] dashboard_exporter —   SNS 데이터: 50개 내보내기 완료
+2026-12-14 09:25:14,247 [INFO] gsc_fetcher — GSC 데이터 수집 완료: 0개 쿼리 / 0개 카테고리
+2026-12-14 09:25:14,639 [INFO] gsc_fetcher — GSC 데이터 수집 완료: 0개 쿼리 / 0개 카테고리
+2026-12-14 09:25:14,640 [INFO] gsc_fetcher — GSC 대시보드 데이터 저장: /home/runner/work/cli/cli/blog-automation/../docs/data/gsc.json
+2026-12-14 09:25:14,643 [INFO] dashboard_exporter —   학습 이력: 13주 내보내기 완료
+2026-12-14 09:25:14,647 [INFO] dashboard_exporter —   수리 이력: 50건 내보내기 완료
+2026-12-14 09:25:14,667 [INFO] post_manager —   포스트 레지스트리: 전체 300개 (게시 240 / 실패 0 / 대기 44)
+2026-12-14 09:25:14,667 [INFO] dashboard_exporter — 대시보드 데이터 내보내기 완료 → /home/runner/work/cli/cli/blog-automation/../docs/data
+2026-12-14 09:25:14,667 [INFO] dashboard_exporter —   포스트: 90개 / 실행 이력: 120개 / 블로그: 3개
+2026-12-14 09:25:14,668 [INFO] main — 대시보드 데이터 업데이트 완료
+2026-12-14 09:25:14,669 [INFO] main — 발행 요약: 게시 1건 / 검토 대기 0건 / 실패 0건

@@ -1,112 +1,3 @@
-2026-12-14 10:00:12,427 [INFO] comment_manager —   📥 댓글 큐잉: pending_comments.json (1개)
-2026-12-14 10:00:12,427 [INFO] main — 
-============================================================
-2026-12-14 10:00:12,427 [INFO] main — [HOGU 여행,스포츠,연예] 완료: 성공 1개 / 실패 0개
-2026-12-14 10:00:12,428 [INFO] main — ============================================================
-2026-12-14 10:00:12,446 [INFO] dashboard_exporter — 실행 이력 저장 완료 (총 192개)
-2026-12-14 10:00:12,455 [INFO] dashboard_exporter — 분석 필드 유지: 68/93개 (등급·조회수·수익)
-2026-12-14 10:00:12,468 [INFO] dashboard_exporter —   시리즈: 50개 내보내기 완료
-2026-12-14 10:00:12,479 [INFO] dashboard_exporter —   SNS 데이터: 50개 내보내기 완료
-2026-12-14 10:00:12,992 [INFO] gsc_fetcher — GSC 데이터 수집 완료: 0개 쿼리 / 0개 카테고리
-2026-12-14 10:00:13,449 [INFO] gsc_fetcher — GSC 데이터 수집 완료: 0개 쿼리 / 0개 카테고리
-2026-12-14 10:00:13,450 [INFO] gsc_fetcher — GSC 대시보드 데이터 저장: /home/runner/work/cli/cli/blog-automation/../docs/data/gsc.json
-2026-12-14 10:00:13,452 [INFO] dashboard_exporter —   학습 이력: 13주 내보내기 완료
-2026-12-14 10:00:13,455 [INFO] dashboard_exporter —   수리 이력: 50건 내보내기 완료
-2026-12-14 10:00:13,468 [INFO] post_manager —   포스트 레지스트리: 전체 300개 (게시 238 / 실패 0 / 대기 46)
-2026-12-14 10:00:13,468 [INFO] dashboard_exporter — 대시보드 데이터 내보내기 완료 → /home/runner/work/cli/cli/blog-automation/../docs/data
-2026-12-14 10:00:13,468 [INFO] dashboard_exporter —   포스트: 93개 / 실행 이력: 120개 / 블로그: 3개
-2026-12-14 10:00:13,469 [INFO] main — 대시보드 데이터 업데이트 완료
-2026-12-14 10:00:13,469 [INFO] main — 발행 요약: 게시 1건 / 검토 대기 0건 / 실패 0건
-2026-12-14 10:01:04,411 [WARNING] dotenv.main — python-dotenv could not parse statement starting at line 34
-2026-12-14 10:01:05,388 [INFO] main — ============================================================
-2026-12-14 10:01:05,388 [INFO] main — [금융NEWS] 블로그 자동화 시작: 2026-12-14 10:01:05
-2026-12-14 10:01:05,388 [INFO] main — ============================================================
-2026-12-14 10:01:05,401 [INFO] keyword_collector — 타 블로그 최근 키워드 18개 중복 방지 코퍼스 합류
-2026-12-14 10:01:05,401 [INFO] keyword_collector — 포스팅 이력 코퍼스: 259개 항목 로드 (blog_id=blog3 중복 방지 기준)
-2026-12-14 10:01:05,406 [INFO] keyword_collector — 행사가 지난 시즌 예약 키워드 35개 제외: ['2026 추석 연휴 볼만한 영화 추천 방법', '10월 신작 드라마 OTT 비교 정리', '2026 가을 드라마 편성표 추천']...
-2026-12-14 10:01:09,383 [INFO] keyword_collector — Naver 실시간 뉴스 헤드라인 수집: 40개
-2026-12-14 10:01:13,430 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-14 10:01:13,441 [INFO] keyword_collector — Naver 뉴스 → 블로그 키워드 변환: 4개
-2026-12-14 10:01:13,441 [INFO] keyword_collector — 네이버 실시간 뉴스 키워드: 4개
-2026-12-14 10:01:13,981 [INFO] keyword_collector — 고CPC 키워드 1개 주입 (blog_id=blog3): ['주택담보대출 금리 최저 은행 2026 직접 발품 팔아 비교']
-2026-12-14 10:01:14,579 [INFO] gsc_fetcher — GSC 데이터 수집 완료: 0개 쿼리 / 0개 카테고리
-2026-12-14 10:01:14,580 [INFO] gsc_fetcher — GSC 고성과 카테고리 순위: []
-2026-12-14 10:01:14,586 [INFO] keyword_collector — 유사 주제 제외 2개: ['주택담보대출 금리 최저 은행 2026 직접 발품 팔아 비교', '금값 하락 지금 사도 될까 2026 금투자 타이밍']
-2026-12-14 10:01:14,586 [INFO] keyword_collector —   [naver_realtime] 2개: ['AI 거품 붕괴 우려 2026 증시 투자 전략', 'KT 이음큐브 AI 서비스 비교 및 활용법']
-2026-12-14 10:01:14,586 [INFO] keyword_collector — 최종 선정 키워드 2개: ['AI 거품 붕괴 우려 2026 증시 투자 전략', 'KT 이음큐브 AI 서비스 비교 및 활용법']
-2026-12-14 10:01:14,586 [INFO] main — 수집된 키워드 2개: ['AI 거품 붕괴 우려 2026 증시 투자 전략', 'KT 이음큐브 AI 서비스 비교 및 활용법']
-2026-12-14 10:01:14,591 [INFO] main — 자동 시리즈 대기 중 (마지막 시리즈 6일 전, 1일 후 활성화)
-2026-12-14 10:01:14,591 [INFO] main — 단독 포스트 대상 키워드 1개: ['AI 거품 붕괴 우려 2026 증시 투자 전략']
-2026-12-14 10:01:14,601 [INFO] main — 
-[1/1] 키워드: 'AI 거품 붕괴 우려 2026 증시 투자 전략'
-2026-12-14 10:01:14,601 [INFO] content_generator — 포스트 생성 중: 'AI 거품 붕괴 우려 2026 증시 투자 전략'
-2026-12-14 10:01:21,231 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-14 10:01:21,232 [INFO] research_collector — 검색 의도: AI 산업 거품 붕괴 가능성과 2026년 증시 전망을 바탕으로 한 투자 전략 정보를 찾는 의도
-2026-12-14 10:01:32,064 [INFO] research_collector — 자료 조사: 8개 수집 (신뢰 도메인 5개) — 'AI 거품 붕괴 우려 2026 증시 투자 전략'
-2026-12-14 10:01:42,959 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-14 10:01:42,960 [INFO] evidence_builder — 자료팩 생성: 사실 6개 — 'AI 거품 붕괴 우려 2026 증시 투자 전략'
-2026-12-14 10:01:57,103 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-14 10:01:57,104 [INFO] source_validator — 출처 검증: 5/6개 통과, 등급 분포 {'B': 5, 'X': 1}
-2026-12-14 10:01:57,106 [INFO] content_generator —   AI 제공자: CLAUDE (시도 1/3)
-2026-12-14 10:01:57,110 [WARNING] config — anthropic SDK가 'temperature' 인자를 받지 않아 제외하고 재시도합니다
-2026-12-14 10:01:57,504 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-14 10:03:10,186 [INFO] content_generator —   📌 핵심 요약 박스 삽입
-2026-12-14 10:03:11,099 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-14 10:03:26,694 [WARNING] content_generator — 팩트체크 치환이 문장을 훼손 — 건너뜀: '사상 최대 영업이익 전망이 근거로 꼽혔습니다'
-2026-12-14 10:03:26,694 [WARNING] content_generator — 팩트체크 치환이 문장을 훼손 — 건너뜀: '주가수익비율(PER)이 M7 빅테크 종목 중 높은 수준이라는 분석도 나옵'
-2026-12-14 10:03:26,694 [WARNING] content_generator — 팩트체크 치환이 문장을 훼손 — 건너뜀: '같은 기간 반도체 업종 지수 상승률을 크게 웃돌았습니다'
-2026-12-14 10:03:26,694 [INFO] content_generator — 팩트체크: 이슈 5건 발견, 2건 자동 수정 적용
-2026-12-14 10:03:26,694 [INFO] content_generator — 이미지 계획 3건 사용: ['stock chart semiconductor chip', 'semiconductor stock volatility chart', 'korea stock market KOSPI board']
-2026-12-14 10:03:27,265 [WARNING] image_fetcher — 🚫 부적합 이미지 차단: 'astrology / divination / chart / horoscope / zodia' (검색어 'stock chart semiconduc')
-2026-12-14 10:03:31,815 [WARNING] image_fetcher — 이미지 없음: 'stock chart semiconductor chip'
-2026-12-14 10:03:32,213 [INFO] image_fetcher — 이미지 수집 성공: 'semiconductor stock volatility chart' → 제목='hill / wooden fence / sunset / sunrise /' (관련성=0.00)
-2026-12-14 10:03:32,864 [INFO] image_fetcher — 이미지 수집 성공: 'korea stock market KOSPI board' → 제목='building / architecture / city / constru' (관련성=0.20)
-2026-12-14 10:03:33,234 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-14 10:03:33,235 [INFO] image_fetcher — 이미지 관련성 검증: 관련 이미지 없음 — 전체 제거
-2026-12-14 10:03:33,235 [INFO] image_fetcher — IMGBB_API_KEY 없음 — AI 생성 이미지 호스팅 불가, SVG 썸네일로 폴백
-2026-12-14 10:03:33,235 [INFO] image_fetcher — 제목 썸네일 생성: 'AI 거품 붕괴 우려 속 2026년 말 증시, 반도체·' (data URI, 1171B)
-2026-12-14 10:03:33,485 [INFO] image_mirror — 🖼️ 이미지 자체 호스팅 1장 (docs/images)
-2026-12-14 10:03:33,485 [INFO] content_generator — 이미지 1장 수집 완료 (최소 1 / 최대 3)
-2026-12-14 10:03:33,489 [INFO] content_generator — 이미지 1개 본문 삽입 완료
-2026-12-14 10:03:33,491 [INFO] content_generator — 포스트 생성 완료: 'AI 거품 붕괴 우려 속 2026년 말 증시, 반도체·빅테크 사례로 본 투자 전략 점검' (3341자, 이미지 1개)
-2026-12-14 10:03:33,795 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-14 10:03:53,915 [WARNING] config — 응답이 max_tokens로 잘림 — 이어쓰기 요청
-2026-12-14 10:03:54,255 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-14 10:03:57,888 [INFO] adsense_validator — AdSense 검증 ✅ [UPLOAD] 점수: 84/100 — 'AI 거품 붕괴 우려 속 2026년 말 증시, 반도체·빅테크 사'
-2026-12-14 10:03:57,888 [INFO] adsense_validator —   ⚠️ 구조 및 가독성: H2 5개는 양호하나 거품론·반도체주·애플 섹션 등 500자 이상 단락이 3개 이상 존재
-2026-12-14 10:03:57,888 [INFO] adsense_validator —   ⚠️ 이미지 정책: 이미지 1장(직접 제작)으로 저작권 문제는 없으나 alt 텍스트 및 추가 이미지 확인 불가로 warn 처리
-2026-12-14 10:03:57,888 [INFO] adsense_validator —   ⚠️ AI 생성 의심도: '다음 섹션에서 확인해보겠습니다' 식 전환 문구 반복과 '전해집니다고 합니다' 같은 비문이 AI 생성 패턴을 시사함
-2026-12-14 10:03:57,891 [INFO] internal_linker — 내부 링크 후보 5개 발견
-2026-12-14 10:03:57,892 [INFO] internal_linker —   [1/5] '투자자' -> https://hoguasset.blogspot.com/2026/12/24-7.html
-2026-12-14 10:03:57,896 [INFO] internal_linker — 내부 링크 1개 삽입 완료
-2026-12-14 10:03:57,896 [INFO] main —   제목: AI 거품 붕괴 우려 속 2026년 말 증시, 반도체·빅테크 사례로 본 투자 전략 점검
-2026-12-14 10:03:57,896 [INFO] main —   이미지: 1개 삽입
-2026-12-14 10:03:57,897 [INFO] main —   글자 수: 3341자
-2026-12-14 10:03:57,897 [WARNING] main —   ⚠️ 팩트체크 이슈 3건을 고치지 못했습니다 — pending 저장: 'AI 거품 붕괴 우려 속 2026년 말 증시, 반도체·빅테크 사례로 본 투자 전략 점검'
-2026-12-14 10:03:57,897 [WARNING] main —      자료팩에 없는 구체적 코스피 전망 수치로 검증 불가; 자료팩에 없는 구체적 수치로 검증 불가; 자료팩에 없는 구체적 수치로 검증 불가
-2026-12-14 10:03:57,917 [INFO] dashboard_exporter —   검토 대기 저장: AI 거품 붕괴 우려 속 2026년 말 증시, 반도체·빅테크 사례로 본 투자 전략 점검 (11206자 HTML)
-2026-12-14 10:03:57,939 [INFO] pending_store — 검토 대기 저장: 목록 31건 / 보관 203건 / 본문 31건
-2026-12-14 10:03:57,939 [INFO] dashboard_exporter — 검토 대기 포스트 저장 완료: 1개 추가 (총 234개)
-2026-12-14 10:03:57,940 [INFO] main — 
-============================================================
-2026-12-14 10:03:57,940 [INFO] main — [금융NEWS] 완료: 성공 1개 / 실패 0개
-2026-12-14 10:03:57,940 [INFO] main — ============================================================
-2026-12-14 10:03:57,956 [INFO] dashboard_exporter — 실행 이력 저장 완료 (총 193개)
-2026-12-14 10:03:57,963 [INFO] dashboard_exporter — 분석 필드 유지: 68/94개 (등급·조회수·수익)
-2026-12-14 10:03:57,975 [INFO] dashboard_exporter —   시리즈: 50개 내보내기 완료
-2026-12-14 10:03:57,985 [INFO] dashboard_exporter —   SNS 데이터: 50개 내보내기 완료
-2026-12-14 10:03:58,450 [INFO] gsc_fetcher — GSC 데이터 수집 완료: 0개 쿼리 / 0개 카테고리
-2026-12-14 10:03:59,058 [INFO] gsc_fetcher — GSC 데이터 수집 완료: 0개 쿼리 / 0개 카테고리
-2026-12-14 10:03:59,060 [INFO] gsc_fetcher — GSC 대시보드 데이터 저장: /home/runner/work/cli/cli/blog-automation/../docs/data/gsc.json
-2026-12-14 10:03:59,062 [INFO] dashboard_exporter —   학습 이력: 13주 내보내기 완료
-2026-12-14 10:03:59,064 [INFO] dashboard_exporter —   수리 이력: 50건 내보내기 완료
-2026-12-14 10:03:59,077 [INFO] post_manager —   포스트 레지스트리: 전체 300개 (게시 237 / 실패 0 / 대기 47)
-2026-12-14 10:03:59,077 [INFO] dashboard_exporter — 대시보드 데이터 내보내기 완료 → /home/runner/work/cli/cli/blog-automation/../docs/data
-2026-12-14 10:03:59,077 [INFO] dashboard_exporter —   포스트: 94개 / 실행 이력: 120개 / 블로그: 3개
-2026-12-14 10:03:59,078 [INFO] main — 대시보드 데이터 업데이트 완료
-2026-12-14 10:03:59,078 [WARNING] main — ============================================================
-2026-12-14 10:03:59,079 [WARNING] main — ⚠️ 게시 0건 — 생성은 됐지만 1건 모두 검토 대기로 빠졌습니다
-2026-12-14 10:03:59,087 [WARNING] main —    보류 사유: 사유 미기록 185건 · 팩트체크 미수정 25건 · 근거 없는 경험 주장 3건
 2026-12-14 10:03:59,087 [WARNING] main —    품질 게이트가 의도대로 막은 것입니다 — 대시보드 검토 대기에서 확인하세요
 2026-12-14 10:03:59,087 [WARNING] main — ============================================================
 2026-12-14 10:38:45,118 [INFO] main — 다중 블로그 모드: 3개 블로그 순차 실행
@@ -607,3 +498,178 @@
 2026-12-15 16:06:16,957 [INFO] dashboard_exporter —   포스트: 100개 / 실행 이력: 120개 / 블로그: 3개
 2026-12-15 16:06:16,958 [INFO] main — 대시보드 데이터 업데이트 완료
 2026-12-15 16:06:16,958 [INFO] main — 발행 요약: 게시 1건 / 검토 대기 0건 / 실패 0건
+2026-12-15 16:07:11,075 [WARNING] dotenv.main — python-dotenv could not parse statement starting at line 34
+2026-12-15 16:07:12,150 [INFO] main — ============================================================
+2026-12-15 16:07:12,151 [INFO] main — [HOGU 여행,스포츠,연예] 블로그 자동화 시작: 2026-12-15 16:07:12
+2026-12-15 16:07:12,151 [INFO] main — ============================================================
+2026-12-15 16:07:12,168 [INFO] keyword_collector — 타 블로그 최근 키워드 12개 중복 방지 코퍼스 합류
+2026-12-15 16:07:12,168 [INFO] keyword_collector — 포스팅 이력 코퍼스: 217개 항목 로드 (blog_id=blog2 중복 방지 기준)
+2026-12-15 16:07:12,182 [INFO] keyword_collector — 행사가 지난 시즌 예약 키워드 35개 제외: ['2026 추석 연휴 볼만한 영화 추천 방법', '10월 신작 드라마 OTT 비교 정리', '2026 가을 드라마 편성표 추천']...
+2026-12-15 16:07:17,435 [INFO] keyword_collector — Naver 실시간 뉴스 헤드라인 수집: 60개
+2026-12-15 16:07:22,057 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-15 16:07:22,070 [INFO] keyword_collector — Naver 뉴스 → 블로그 키워드 변환: 4개
+2026-12-15 16:07:22,070 [INFO] keyword_collector — 네이버 실시간 뉴스 키워드: 4개
+2026-12-15 16:07:22,952 [INFO] gsc_fetcher — GSC 데이터 수집 완료: 0개 쿼리 / 0개 카테고리
+2026-12-15 16:07:22,953 [INFO] gsc_fetcher — GSC 고성과 카테고리 순위: []
+2026-12-15 16:07:22,954 [INFO] keyword_collector — 시간대 기반 주제 우선순위 적용: morning → travel
+2026-12-15 16:07:22,978 [INFO] keyword_collector — 유사 주제 제외 11개: ['호텔 AI 컨시어지 서비스 도입 현황과 활용법', '가을 단풍 골프장 추천 라운딩 코스 가이드', '제주도 여행 현지인처럼 즐기는 방법 솔직 후기', '부산 1박2일 혼자 여행 현실 비용 공개', '강원도 캠핑 처음 해봤을 때 몰랐던 것들']
+2026-12-15 16:07:22,979 [INFO] keyword_collector —   [naver_realtime] 2개: ['이케아 침대 매트리스 가성비 구매 가이드', '2027년형 AI TV 스포츠 모드 기능 비교 분석']
+2026-12-15 16:07:22,979 [INFO] keyword_collector — 최종 선정 키워드 2개: ['이케아 침대 매트리스 가성비 구매 가이드', '2027년형 AI TV 스포츠 모드 기능 비교 분석']
+2026-12-15 16:07:22,979 [INFO] main — 수집된 키워드 2개: ['이케아 침대 매트리스 가성비 구매 가이드', '2027년형 AI TV 스포츠 모드 기능 비교 분석']
+2026-12-15 16:07:23,025 [INFO] main — 자동 시리즈 조건 충족 (마지막 시리즈: 8일 전)
+2026-12-15 16:07:30,507 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-15 16:07:30,508 [INFO] series_planner — 자동 시리즈 키워드 선정: '2027년형 AI TV 스포츠 모드 기능 비교 분석'
+2026-12-15 16:07:30,508 [INFO] main — [자동 시리즈] '2027년형 AI TV 스포츠 모드 기능 비교 분석' 3편 기획 시작 (이후 단독 포스트 0개)
+2026-12-15 16:07:30,508 [INFO] main — ============================================================
+2026-12-15 16:07:30,508 [INFO] main — [HOGU 여행,스포츠,연예] 시리즈 모드 시작: '2027년형 AI TV 스포츠 모드 기능 비교 분석' 3편
+2026-12-15 16:07:30,508 [INFO] main — ============================================================
+2026-12-15 16:07:36,771 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-15 16:07:36,772 [INFO] series_planner — [blog1] 시리즈 기획 완료: '2027년형 AI TV 스포츠 모드 기능 비교 분석 자료로 정리한 시리즈' 3편
+2026-12-15 16:07:36,781 [INFO] main — 시리즈 기획 완료: '2027년형 AI TV 스포츠 모드 기능 비교 분석 자료로 정리한 시리즈'
+2026-12-15 16:07:36,781 [INFO] main —   편 1: [1편] AI TV 스포츠 모드, 왜 다들 헷갈릴까
+2026-12-15 16:07:36,781 [INFO] main —   편 2: [2편] 제조사별 스포츠 모드 알고리즘 비교
+2026-12-15 16:07:36,781 [INFO] main —   편 3: [3편] 2026년 현재 기준 구매 전 체크리스트
+2026-12-15 16:07:36,781 [INFO] main — 
+--- [1/3편] '2027년형 AI TV 스포츠 모드란' 생성 중 ---
+2026-12-15 16:07:36,781 [INFO] content_generator — 시리즈 포스트 생성: '2027년형 AI TV 스포츠 모드란' (1/3편)
+2026-12-15 16:07:43,456 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-15 16:07:43,457 [INFO] research_collector — 검색 의도: 2027년형 AI TV에 탑재된 스포츠 모드 기능이 무엇인지 알고 싶은 검색 의도 (출시 전 제품일 가능성 
+2026-12-15 16:07:55,928 [INFO] research_collector — 자료 조사: 8개 수집 (신뢰 도메인 5개) — '2027년형 AI TV 스포츠 모드란'
+2026-12-15 16:08:02,619 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-15 16:08:02,620 [INFO] evidence_builder — 자료팩 생성: 사실 6개 — '2027년형 AI TV 스포츠 모드란'
+2026-12-15 16:08:11,852 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-15 16:08:11,853 [INFO] source_validator — 출처 검증: 6/6개 통과, 등급 분포 {'B': 6}
+2026-12-15 16:08:11,855 [INFO] content_generator —   AI 제공자: CLAUDE (시도 1/3)
+2026-12-15 16:08:11,860 [WARNING] config — anthropic SDK가 'temperature' 인자를 받지 않아 제외하고 재시도합니다
+2026-12-15 16:08:12,204 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-15 16:08:36,388 [INFO] content_generator —   📌 핵심 요약 박스 삽입
+2026-12-15 16:08:36,389 [WARNING] content_generator — 컨텐츠 너무 짧음(388자, 최소 2500자) — 재시도 1/3
+2026-12-15 16:08:39,389 [INFO] content_generator —   AI 제공자: CLAUDE (시도 2/3)
+2026-12-15 16:08:39,389 [WARNING] config — anthropic SDK가 'temperature' 인자를 받지 않아 제외하고 재시도합니다
+2026-12-15 16:08:39,834 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-15 16:09:00,965 [INFO] content_generator —   📌 핵심 요약 박스 삽입
+2026-12-15 16:09:00,965 [WARNING] content_generator — 컨텐츠 너무 짧음(425자, 최소 2500자) — 재시도 2/3
+2026-12-15 16:09:03,965 [INFO] content_generator —   AI 제공자: CLAUDE (시도 3/3)
+2026-12-15 16:09:03,965 [WARNING] config — anthropic SDK가 'temperature' 인자를 받지 않아 제외하고 재시도합니다
+2026-12-15 16:09:04,302 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-15 16:09:25,136 [INFO] content_generator —   📌 핵심 요약 박스 삽입
+2026-12-15 16:09:25,137 [ERROR] content_generator — 컨텐츠 생성 실패: 418자 — thin content 방지를 위해 게시 거부
+2026-12-15 16:09:25,137 [ERROR] main — 편 1 생성 실패 — 건너뜀
+2026-12-15 16:09:25,140 [INFO] main — 
+--- [2/3편] '2027년형 AI TV 스포츠 모드 제조사 비교' 생성 중 ---
+2026-12-15 16:09:25,140 [INFO] content_generator — 시리즈 포스트 생성: '2027년형 AI TV 스포츠 모드 제조사 비교' (2/3편)
+2026-12-15 16:09:32,494 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-15 16:09:32,495 [INFO] research_collector — 검색 의도: 2027년 출시 예정 AI TV의 스포츠 모드 기능을 제조사별로 비교하여 구매 결정에 참고하려는 의도
+2026-12-15 16:09:47,043 [INFO] research_collector — 자료 조사: 8개 수집 (신뢰 도메인 1개) — '2027년형 AI TV 스포츠 모드 제조사 비교'
+2026-12-15 16:09:59,353 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-15 16:09:59,354 [INFO] evidence_builder — 자료팩 생성: 사실 4개 — '2027년형 AI TV 스포츠 모드 제조사 비교'
+2026-12-15 16:10:03,064 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-15 16:10:03,065 [INFO] source_validator — 출처 검증: 3/4개 통과, 등급 분포 {'X': 1, 'C': 3}
+2026-12-15 16:10:03,066 [INFO] evidence_builder — 자료팩: 중요 사실 3개 제외 (A/B 등급 출처 없음)
+2026-12-15 16:10:03,066 [INFO] content_generator —   AI 제공자: CLAUDE (시도 1/3)
+2026-12-15 16:10:03,066 [WARNING] config — anthropic SDK가 'temperature' 인자를 받지 않아 제외하고 재시도합니다
+2026-12-15 16:10:03,505 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-15 16:11:09,685 [INFO] content_generator —   📌 핵심 요약 박스 삽입
+2026-12-15 16:11:09,686 [WARNING] content_generator — 컨텐츠 너무 짧음(2413자, 최소 2500자) — 재시도 1/3
+2026-12-15 16:11:12,686 [INFO] content_generator —   AI 제공자: CLAUDE (시도 2/3)
+2026-12-15 16:11:12,686 [WARNING] config — anthropic SDK가 'temperature' 인자를 받지 않아 제외하고 재시도합니다
+2026-12-15 16:11:13,067 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-15 16:11:51,484 [INFO] content_generator —   📌 핵심 요약 박스 삽입
+2026-12-15 16:11:51,484 [WARNING] content_generator — 컨텐츠 너무 짧음(415자, 최소 2500자) — 재시도 2/3
+2026-12-15 16:11:54,484 [INFO] content_generator —   AI 제공자: CLAUDE (시도 3/3)
+2026-12-15 16:11:54,484 [WARNING] config — anthropic SDK가 'temperature' 인자를 받지 않아 제외하고 재시도합니다
+2026-12-15 16:11:54,927 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-15 16:12:53,206 [INFO] content_generator —   📌 핵심 요약 박스 삽입
+2026-12-15 16:12:53,677 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-15 16:13:32,211 [WARNING] content_generator — 팩트체크 치환이 문장을 훼손 — 건너뜀: '관심 객체로 보이는 요소를 분리해 추적하는 것으로 추정되는 방식이 자료에'
+2026-12-15 16:13:32,212 [WARNING] content_generator — 팩트체크 치환이 문장을 훼손 — 건너뜀: '객체 인식 기반 저지연 처리와 관련된 표현이 포함된 것으로 보입니다'
+2026-12-15 16:13:32,212 [INFO] content_generator — 팩트체크: 이슈 3건 발견, 1건 자동 수정 적용
+2026-12-15 16:13:32,212 [INFO] content_generator — 이미지 계획 3건 사용: ['family watching soccer tv', 'basketball game tv screen', 'electronics store tv display']
+2026-12-15 16:13:32,587 [INFO] image_fetcher — 이미지 수집 성공: 'family watching soccer tv' → 제목='extended family / family / siblings / ch' (관련성=0.33)
+2026-12-15 16:13:33,068 [INFO] image_fetcher — 이미지 수집 성공: 'basketball game tv screen' → 제목='ball / sport / beach / player / game / s' (관련성=0.67)
+2026-12-15 16:13:33,354 [INFO] image_fetcher — 이미지 수집 성공: 'electronics store tv display' → 제목='jars / herbs / shelves / store / shop / ' (관련성=0.33)
+2026-12-15 16:13:35,781 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-15 16:13:35,783 [INFO] image_fetcher — 이미지 관련성 검증: 관련 이미지 없음 — 전체 제거
+2026-12-15 16:13:35,783 [INFO] image_fetcher — IMGBB_API_KEY 없음 — AI 생성 이미지 호스팅 불가, SVG 썸네일로 폴백
+2026-12-15 16:13:35,783 [INFO] image_fetcher — 제목 썸네일 생성: '[2편] 2027년형 AI TV 스포츠 모드 제조사별 ' (data URI, 1159B)
+2026-12-15 16:13:36,322 [INFO] image_mirror — 🖼️ 이미지 자체 호스팅 1장 (docs/images)
+2026-12-15 16:13:36,322 [INFO] content_generator — 이미지 1장 수집 완료 (최소 1 / 최대 3)
+2026-12-15 16:13:36,330 [INFO] content_generator — 시리즈 포스트 생성 완료: '[2편] 2027년형 AI TV 스포츠 모드 제조사별 처리 방식 비교' (2559자, 이미지 1개)
+2026-12-15 16:13:36,330 [WARNING] main —   ⚠️ [편 2] 팩트체크 미수정 2건 (문장 훼손 치환 건너뜀) — pending 저장
+2026-12-15 16:13:36,333 [INFO] main — 
+--- [3/3편] '2027년형 AI TV 스포츠 모드 구매 가이드' 생성 중 ---
+2026-12-15 16:13:36,333 [INFO] content_generator — 시리즈 포스트 생성: '2027년형 AI TV 스포츠 모드 구매 가이드' (3/3편)
+2026-12-15 16:13:43,829 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-15 16:13:43,830 [INFO] research_collector — 검색 의도: 2027년 출시 예정인 AI 기능 탑재 TV의 스포츠 모드 성능을 비교하고 구매 결정을 돕기 위한 정보 탐색
+2026-12-15 16:13:53,446 [INFO] research_collector — 자료 조사: 8개 수집 (신뢰 도메인 1개) — '2027년형 AI TV 스포츠 모드 구매 가이드'
+2026-12-15 16:14:05,837 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-15 16:14:05,838 [INFO] evidence_builder — 자료팩 생성: 사실 1개 — '2027년형 AI TV 스포츠 모드 구매 가이드'
+2026-12-15 16:14:05,902 [INFO] source_validator — 출처 검증: 0/1개 통과, 등급 분포 {'X': 1}
+2026-12-15 16:14:05,903 [INFO] evidence_builder — 자료팩: 중요 사실 1개 제외 (A/B 등급 출처 없음)
+2026-12-15 16:14:05,903 [INFO] content_generator —   AI 제공자: CLAUDE (시도 1/3)
+2026-12-15 16:14:05,903 [WARNING] config — anthropic SDK가 'temperature' 인자를 받지 않아 제외하고 재시도합니다
+2026-12-15 16:14:06,306 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-15 16:15:11,436 [INFO] content_generator —   📌 핵심 요약 박스 삽입
+2026-12-15 16:15:11,841 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-15 16:15:24,019 [INFO] content_generator — 팩트체크: 통과
+2026-12-15 16:15:24,019 [INFO] content_generator — 이미지 계획 3건 사용: ['living room watching football TV', 'electronics store TV display', 'hand remote control TV']
+2026-12-15 16:15:24,304 [INFO] image_fetcher — 이미지 수집 성공: 'living room watching football TV' → 제목='dining room / living room / modern / whi' (관련성=0.50)
+2026-12-15 16:15:24,555 [INFO] image_fetcher — 이미지 수집 성공: 'electronics store TV display' → 제목='jars / herbs / shelves / store / shop / ' (관련성=0.33)
+2026-12-15 16:15:24,870 [INFO] image_fetcher — 이미지 수집 성공: 'hand remote control TV' → 제목='hand / remote bediehnung / tv / screen /' (관련성=0.67)
+2026-12-15 16:15:28,356 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-15 16:15:28,362 [INFO] image_fetcher — 이미지 관련성 검증: 관련 이미지 없음 — 전체 제거
+2026-12-15 16:15:28,362 [INFO] image_fetcher — IMGBB_API_KEY 없음 — AI 생성 이미지 호스팅 불가, SVG 썸네일로 폴백
+2026-12-15 16:15:28,362 [INFO] image_fetcher — 제목 썸네일 생성: '[3편] 2027년형 AI TV 스포츠모드 구매 전 체' (data URI, 1151B)
+2026-12-15 16:15:28,446 [INFO] image_mirror — 🖼️ 이미지 자체 호스팅 1장 (docs/images)
+2026-12-15 16:15:28,446 [INFO] content_generator — 이미지 1장 수집 완료 (최소 1 / 최대 3)
+2026-12-15 16:15:28,456 [INFO] content_generator — 시리즈 포스트 생성 완료: '[3편] 2027년형 AI TV 스포츠모드 구매 전 체크리스트' (2693자, 이미지 1개)
+2026-12-15 16:15:28,875 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-15 16:15:47,474 [INFO] adsense_validator — AdSense 검증 ✅ [UPLOAD] 점수: 95/100 — '[3편] 2027년형 AI TV 스포츠모드 구매 전 체크리스트'
+2026-12-15 16:15:47,474 [INFO] adsense_validator —   ⚠️ 이미지 정책: 이미지 1개 포함(직접 제작)이나 alt 텍스트 명시 여부 불확실하여 warn
+2026-12-15 16:15:47,814 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-15 16:16:16,488 [INFO] final_editor —   ✏️ 제목 최종 교정: '[3편] 2027년형 AI TV 스포츠모드 구매 전 체크리스트' → '2027년형 AI TV 스포츠모드 구매 체크리스트 총정리'
+2026-12-15 16:16:16,488 [INFO] final_editor —   ✏️ 메타 설명 교정 (109자)
+2026-12-15 16:16:16,488 [INFO] final_editor —   ✅ 3차 최종 편집 완료 — 긴 문단을 모바일 친화적으로 2~4문장 단위로 분할하고, 요약 박스·비교 표·자료 정리 메모·FAQ·작성자 메모를 추가해 발행 형식을 완성했습니다. 제목과 메타 설명 길이를 기준에 맞게 조정하고 내부 링크 후보와 참고 자료 출처를 정리했습니다.
+2026-12-15 16:16:16,597 [INFO] related_posts — 내려간 글 1편을 관련 포스트 후보에서 제외
+2026-12-15 16:16:16,599 [INFO] related_posts — 관련 포스트 3개 섹션 생성
+2026-12-15 16:16:16,600 [INFO] blogger_uploader — 업로드 대상 블로그: HOGU 여행,스포츠,연예 (blog_id=8903166932049624994)
+2026-12-15 16:16:17,379 [INFO] blogger_uploader — 업로드 성공: https://hogugolfntraval.blogspot.com/2026/12/2027-ai-tv.html
+2026-12-15 16:16:17,380 [INFO] main —   ✅ 편 3 업로드 완료: https://hogugolfntraval.blogspot.com/2026/12/2027-ai-tv.html
+2026-12-15 16:16:17,395 [INFO] dashboard_exporter —   검토 대기 저장: [2편] 2027년형 AI TV 스포츠 모드 제조사별 처리 방식 비교 (9676자 HTML)
+2026-12-15 16:16:17,422 [INFO] pending_store — 검토 대기 저장: 목록 35건 / 보관 203건 / 본문 35건
+2026-12-15 16:16:17,422 [INFO] dashboard_exporter — 검토 대기 포스트 저장 완료: 1개 추가 (총 238개)
+2026-12-15 16:16:17,443 [INFO] dashboard_exporter — 실행 이력 저장 완료 (총 199개)
+2026-12-15 16:16:17,450 [INFO] dashboard_exporter — 분석 필드 유지: 94/102개 (등급·조회수·수익)
+2026-12-15 16:16:17,465 [INFO] dashboard_exporter —   시리즈: 50개 내보내기 완료
+2026-12-15 16:16:17,477 [INFO] dashboard_exporter —   SNS 데이터: 50개 내보내기 완료
+2026-12-15 16:16:18,262 [INFO] gsc_fetcher — GSC 데이터 수집 완료: 0개 쿼리 / 0개 카테고리
+2026-12-15 16:16:18,743 [INFO] gsc_fetcher — GSC 데이터 수집 완료: 0개 쿼리 / 0개 카테고리
+2026-12-15 16:16:18,745 [INFO] gsc_fetcher — GSC 대시보드 데이터 저장: /home/runner/work/cli/cli/blog-automation/../docs/data/gsc.json
+2026-12-15 16:16:18,748 [INFO] dashboard_exporter —   학습 이력: 13주 내보내기 완료
+2026-12-15 16:16:18,751 [INFO] dashboard_exporter —   수리 이력: 50건 내보내기 완료
+2026-12-15 16:16:18,767 [INFO] post_manager —   포스트 레지스트리: 전체 300개 (게시 235 / 실패 0 / 대기 49)
+2026-12-15 16:16:18,767 [INFO] dashboard_exporter — 대시보드 데이터 내보내기 완료 → /home/runner/work/cli/cli/blog-automation/../docs/data
+2026-12-15 16:16:18,767 [INFO] dashboard_exporter —   포스트: 102개 / 실행 이력: 120개 / 블로그: 3개
+2026-12-15 16:16:18,768 [INFO] main — 대시보드 데이터 업데이트 완료
+2026-12-15 16:16:18,768 [INFO] main — 
+============================================================
+2026-12-15 16:16:18,768 [INFO] main — [HOGU 여행,스포츠,연예] 시리즈 완료: 1/3편 성공
+2026-12-15 16:16:18,768 [INFO] main — ============================================================
+2026-12-15 16:16:18,768 [INFO] main — 단독 포스트 대상 키워드 0개: []
+2026-12-15 16:16:18,783 [INFO] post_manager — run_history 마이그레이션: 2개 포스트 추가
+2026-12-15 16:16:18,784 [INFO] main — 
+============================================================
+2026-12-15 16:16:18,784 [INFO] main — [HOGU 여행,스포츠,연예] 완료: 성공 0개 / 실패 0개
+2026-12-15 16:16:18,784 [INFO] main — ============================================================
+2026-12-15 16:16:18,802 [INFO] dashboard_exporter — 실행 이력 저장 완료 (총 200개)
+2026-12-15 16:16:18,809 [INFO] dashboard_exporter — 분석 필드 유지: 94/102개 (등급·조회수·수익)
+2026-12-15 16:16:18,822 [INFO] dashboard_exporter —   시리즈: 50개 내보내기 완료
+2026-12-15 16:16:18,833 [INFO] dashboard_exporter —   SNS 데이터: 50개 내보내기 완료
+2026-12-15 16:16:18,834 [INFO] gsc_fetcher — GSC 대시보드 데이터 저장: /home/runner/work/cli/cli/blog-automation/../docs/data/gsc.json
+2026-12-15 16:16:18,836 [INFO] dashboard_exporter —   학습 이력: 13주 내보내기 완료
+2026-12-15 16:16:18,839 [INFO] dashboard_exporter —   수리 이력: 50건 내보내기 완료
+2026-12-15 16:16:18,854 [INFO] post_manager —   포스트 레지스트리: 전체 300개 (게시 235 / 실패 1 / 대기 49)
+2026-12-15 16:16:18,854 [INFO] dashboard_exporter — 대시보드 데이터 내보내기 완료 → /home/runner/work/cli/cli/blog-automation/../docs/data
+2026-12-15 16:16:18,854 [INFO] dashboard_exporter —   포스트: 102개 / 실행 이력: 120개 / 블로그: 3개
+2026-12-15 16:16:18,855 [INFO] main — 대시보드 데이터 업데이트 완료
+2026-12-15 16:16:18,856 [INFO] main — 발행 요약: 게시 1건 / 검토 대기 1건 / 실패 1건

@@ -1,189 +1,3 @@
-2026-12-14 09:31:44,570 [INFO] dashboard_exporter —   SNS 데이터: 50개 내보내기 완료
-2026-12-14 09:31:45,015 [INFO] gsc_fetcher — GSC 데이터 수집 완료: 0개 쿼리 / 0개 카테고리
-2026-12-14 09:31:45,578 [INFO] gsc_fetcher — GSC 데이터 수집 완료: 0개 쿼리 / 0개 카테고리
-2026-12-14 09:31:45,579 [INFO] gsc_fetcher — GSC 대시보드 데이터 저장: /home/runner/work/cli/cli/blog-automation/../docs/data/gsc.json
-2026-12-14 09:31:45,582 [INFO] dashboard_exporter —   학습 이력: 13주 내보내기 완료
-2026-12-14 09:31:45,586 [INFO] dashboard_exporter —   수리 이력: 50건 내보내기 완료
-2026-12-14 09:31:45,605 [INFO] post_manager —   포스트 레지스트리: 전체 300개 (게시 239 / 실패 0 / 대기 45)
-2026-12-14 09:31:45,605 [INFO] dashboard_exporter — 대시보드 데이터 내보내기 완료 → /home/runner/work/cli/cli/blog-automation/../docs/data
-2026-12-14 09:31:45,605 [INFO] dashboard_exporter —   포스트: 91개 / 실행 이력: 120개 / 블로그: 3개
-2026-12-14 09:31:45,606 [INFO] main — 대시보드 데이터 업데이트 완료
-2026-12-14 09:31:45,607 [WARNING] main — ============================================================
-2026-12-14 09:31:45,607 [WARNING] main — ⚠️ 게시 0건 — 생성은 됐지만 1건 모두 검토 대기로 빠졌습니다
-2026-12-14 09:31:45,621 [WARNING] main —    보류 사유: 사유 미기록 185건 · 팩트체크 미수정 23건 · 근거 없는 경험 주장 3건
-2026-12-14 09:31:45,621 [WARNING] main —    품질 게이트가 의도대로 막은 것입니다 — 대시보드 검토 대기에서 확인하세요
-2026-12-14 09:31:45,621 [WARNING] main — ============================================================
-2026-12-14 09:32:22,434 [WARNING] dotenv.main — python-dotenv could not parse statement starting at line 34
-2026-12-14 09:32:23,212 [INFO] main — ============================================================
-2026-12-14 09:32:23,212 [INFO] main — [금융NEWS] 블로그 자동화 시작: 2026-12-14 09:32:23
-2026-12-14 09:32:23,212 [INFO] main — ============================================================
-2026-12-14 09:32:23,223 [INFO] keyword_collector — 타 블로그 최근 키워드 16개 중복 방지 코퍼스 합류
-2026-12-14 09:32:23,223 [INFO] keyword_collector — 포스팅 이력 코퍼스: 261개 항목 로드 (blog_id=blog3 중복 방지 기준)
-2026-12-14 09:32:23,249 [INFO] keyword_collector — 행사가 지난 시즌 예약 키워드 35개 제외: ['2026 추석 연휴 볼만한 영화 추천 방법', '10월 신작 드라마 OTT 비교 정리', '2026 가을 드라마 편성표 추천']...
-2026-12-14 09:32:27,409 [INFO] keyword_collector — Naver 실시간 뉴스 헤드라인 수집: 40개
-2026-12-14 09:32:32,905 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-14 09:32:32,913 [INFO] keyword_collector — Naver 뉴스 → 블로그 키워드 변환: 4개
-2026-12-14 09:32:32,913 [INFO] keyword_collector — 네이버 실시간 뉴스 키워드: 4개
-2026-12-14 09:32:33,502 [INFO] keyword_collector — 고CPC 키워드 1개 주입 (blog_id=blog3): ['주택담보대출 금리 최저 은행 2026 직접 발품 팔아 비교']
-2026-12-14 09:32:34,175 [INFO] gsc_fetcher — GSC 데이터 수집 완료: 0개 쿼리 / 0개 카테고리
-2026-12-14 09:32:34,175 [INFO] gsc_fetcher — GSC 고성과 카테고리 순위: []
-2026-12-14 09:32:34,180 [INFO] keyword_collector — 유사 주제 제외 1개: ['주택담보대출 금리 최저 은행 2026 직접 발품 팔아 비교']
-2026-12-14 09:32:34,184 [INFO] keyword_collector —   [naver_realtime] 2개: ['2026 금값 전망 지금 투자해도 될까', 'AI 버블 붕괴 우려 투자 대응 전략 2026']
-2026-12-14 09:32:34,184 [INFO] keyword_collector — 최종 선정 키워드 2개: ['2026 금값 전망 지금 투자해도 될까', 'AI 버블 붕괴 우려 투자 대응 전략 2026']
-2026-12-14 09:32:34,184 [INFO] main — 수집된 키워드 2개: ['2026 금값 전망 지금 투자해도 될까', 'AI 버블 붕괴 우려 투자 대응 전략 2026']
-2026-12-14 09:32:34,187 [INFO] main — 자동 시리즈 대기 중 (마지막 시리즈 6일 전, 1일 후 활성화)
-2026-12-14 09:32:34,187 [INFO] main — 단독 포스트 대상 키워드 1개: ['2026 금값 전망 지금 투자해도 될까']
-2026-12-14 09:32:34,196 [INFO] main — 
-[1/1] 키워드: '2026 금값 전망 지금 투자해도 될까'
-2026-12-14 09:32:34,196 [INFO] content_generator — 포스트 생성 중: '2026 금값 전망 지금 투자해도 될까'
-2026-12-14 09:32:41,925 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-14 09:32:41,926 [INFO] research_collector — 검색 의도: 2026년 금값 전망을 파악하고 현재 시점에서 금 투자가 적절한지 판단하기 위한 정보 탐색
-2026-12-14 09:32:55,262 [INFO] research_collector — 자료 조사: 8개 수집 (신뢰 도메인 1개) — '2026 금값 전망 지금 투자해도 될까'
-2026-12-14 09:33:10,627 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-14 09:33:10,627 [INFO] evidence_builder — 자료팩 생성: 사실 7개 — '2026 금값 전망 지금 투자해도 될까'
-2026-12-14 09:33:26,847 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-14 09:33:26,848 [INFO] source_validator — 출처 검증: 6/7개 통과, 등급 분포 {'C': 5, 'B': 1, 'X': 1}
-2026-12-14 09:33:26,849 [INFO] evidence_builder — 자료팩: 중요 사실 5개 제외 (A/B 등급 출처 없음)
-2026-12-14 09:33:26,849 [INFO] content_generator —   AI 제공자: CLAUDE (시도 1/3)
-2026-12-14 09:33:26,853 [WARNING] config — anthropic SDK가 'temperature' 인자를 받지 않아 제외하고 재시도합니다
-2026-12-14 09:33:27,212 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-14 09:34:36,243 [INFO] content_generator —   📌 핵심 요약 박스 삽입
-2026-12-14 09:34:36,554 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-14 09:35:06,463 [WARNING] content_generator — 팩트체크 치환이 중복 문구 생성 — 건너뜀: '11월 기준으로는 국제 금 현물가격이 연초 최고치 대비 약 37% 하락했'
-2026-12-14 09:35:06,463 [INFO] content_generator — 팩트체크: 이슈 4건 발견, 3건 자동 수정 적용
-2026-12-14 09:35:06,463 [INFO] content_generator — 이미지 계획 1건 사용: ['gold bar price chart']
-2026-12-14 09:35:07,178 [INFO] image_fetcher — 이미지 수집 성공: 'gold bar price chart' → 제목='gold / bullion / ing / gold bullion / ba' (관련성=0.50)
-2026-12-14 09:35:07,435 [INFO] image_mirror — 🖼️ 이미지 자체 호스팅 1장 (docs/images)
-2026-12-14 09:35:07,436 [INFO] content_generator — 이미지 1장 수집 완료 (최소 1 / 최대 3)
-2026-12-14 09:35:07,439 [INFO] content_generator — 이미지 1개 본문 삽입 완료
-2026-12-14 09:35:07,440 [INFO] content_generator — 포스트 생성 완료: '한 돈 100만원 찍고 37% 폭락, 2026년 금값 지금 들어가도 될까' (2871자, 이미지 1개)
-2026-12-14 09:35:07,763 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-14 09:35:27,841 [INFO] adsense_validator — AdSense 검증 ✅ [UPLOAD] 점수: 84/100 — '한 돈 100만원 찍고 37% 폭락, 2026년 금값 지금 들어'
-2026-12-14 09:35:27,842 [INFO] adsense_validator —   ⚠️ 구조 및 가독성: H2 5개로 기준 충족하나 일부 섹션(출렁인 이유, 가격구조 설명)이 500자 이상 단락으로 길게 이어짐
-2026-12-14 09:35:27,842 [INFO] adsense_validator —   ⚠️ 이미지 정책: 이미지 1개로 Pixabay 라이선스 출처 명시되어 저작권 위반은 없으나 수량 부족으로 warn
-2026-12-14 09:35:27,842 [INFO] adsense_validator —   ⚠️ AI 생성 의심도: 📌💡 박스형 요약, 표 형식 등 전형적 AI 블로그 패턴이 다소 반복됨
-2026-12-14 09:35:27,850 [INFO] internal_linker — 내부 링크 후보 5개 발견
-2026-12-14 09:35:27,854 [INFO] internal_linker —   [1/5] '체크리스트' -> https://hoguasset.blogspot.com/2026/11/2026_077390023.html
-2026-12-14 09:35:27,863 [INFO] internal_linker —   [2/5] '투자자' -> https://hoguasset.blogspot.com/2026/12/24-7.html
-2026-12-14 09:35:27,863 [INFO] internal_linker — 내부 링크 2개 삽입 완료
-2026-12-14 09:35:27,863 [INFO] main —   제목: 한 돈 100만원 찍고 37% 폭락, 2026년 금값 지금 들어가도 될까
-2026-12-14 09:35:27,863 [INFO] main —   이미지: 1개 삽입
-2026-12-14 09:35:27,863 [INFO] main —   글자 수: 2871자
-2026-12-14 09:35:27,863 [WARNING] main —   ⚠️ 팩트체크 이슈 1건을 고치지 못했습니다 — pending 저장: '한 돈 100만원 찍고 37% 폭락, 2026년 금값 지금 들어가도 될까'
-2026-12-14 09:35:27,863 [WARNING] main —      자료팩에서 37% 하락은 국제 금 현물가격(온스당, 1월29일 최고가 대비 11월21일 기준)에 해당하는 수; 특정 언론사명과 보도 날짜를 구체적으로 명시했으나 자료팩에서 해당 매체의 보도 사실이 확인되지 않아 검증이 ; 국내 한 돈 가격의 연초 대비 하락률로 37%를 제시했으나, 자료팩에 따르면 이는 국제 금 현물가격의 하락률
-2026-12-14 09:35:27,884 [INFO] dashboard_exporter —   검토 대기 저장: 한 돈 100만원 찍고 37% 폭락, 2026년 금값 지금 들어가도 될까 (11323자 HTML)
-2026-12-14 09:35:27,921 [INFO] pending_store — 검토 대기 저장: 목록 30건 / 보관 203건 / 본문 30건
-2026-12-14 09:35:27,922 [INFO] dashboard_exporter — 검토 대기 포스트 저장 완료: 1개 추가 (총 233개)
-2026-12-14 09:35:27,923 [INFO] main — 
-============================================================
-2026-12-14 09:35:27,924 [INFO] main — [금융NEWS] 완료: 성공 1개 / 실패 0개
-2026-12-14 09:35:27,924 [INFO] main — ============================================================
-2026-12-14 09:35:27,953 [INFO] dashboard_exporter — 실행 이력 저장 완료 (총 191개)
-2026-12-14 09:35:27,968 [INFO] dashboard_exporter — 분석 필드 유지: 68/92개 (등급·조회수·수익)
-2026-12-14 09:35:27,981 [INFO] dashboard_exporter —   시리즈: 50개 내보내기 완료
-2026-12-14 09:35:27,990 [INFO] dashboard_exporter —   SNS 데이터: 50개 내보내기 완료
-2026-12-14 09:35:28,572 [INFO] gsc_fetcher — GSC 데이터 수집 완료: 0개 쿼리 / 0개 카테고리
-2026-12-14 09:35:29,039 [INFO] gsc_fetcher — GSC 데이터 수집 완료: 0개 쿼리 / 0개 카테고리
-2026-12-14 09:35:29,040 [INFO] gsc_fetcher — GSC 대시보드 데이터 저장: /home/runner/work/cli/cli/blog-automation/../docs/data/gsc.json
-2026-12-14 09:35:29,042 [INFO] dashboard_exporter —   학습 이력: 13주 내보내기 완료
-2026-12-14 09:35:29,044 [INFO] dashboard_exporter —   수리 이력: 50건 내보내기 완료
-2026-12-14 09:35:29,057 [INFO] post_manager —   포스트 레지스트리: 전체 300개 (게시 238 / 실패 0 / 대기 46)
-2026-12-14 09:35:29,057 [INFO] dashboard_exporter — 대시보드 데이터 내보내기 완료 → /home/runner/work/cli/cli/blog-automation/../docs/data
-2026-12-14 09:35:29,057 [INFO] dashboard_exporter —   포스트: 92개 / 실행 이력: 120개 / 블로그: 3개
-2026-12-14 09:35:29,058 [INFO] main — 대시보드 데이터 업데이트 완료
-2026-12-14 09:35:29,059 [WARNING] main — ============================================================
-2026-12-14 09:35:29,059 [WARNING] main — ⚠️ 게시 0건 — 생성은 됐지만 1건 모두 검토 대기로 빠졌습니다
-2026-12-14 09:35:29,068 [WARNING] main —    보류 사유: 사유 미기록 185건 · 팩트체크 미수정 24건 · 근거 없는 경험 주장 3건
-2026-12-14 09:35:29,068 [WARNING] main —    품질 게이트가 의도대로 막은 것입니다 — 대시보드 검토 대기에서 확인하세요
-2026-12-14 09:35:29,068 [WARNING] main — ============================================================
-2026-12-14 09:52:58,997 [WARNING] dotenv.main — python-dotenv could not parse statement starting at line 34
-2026-12-14 09:52:59,905 [INFO] main — ============================================================
-2026-12-14 09:52:59,905 [INFO] main — [HOGU 여행,스포츠,연예] 블로그 자동화 시작: 2026-12-14 09:52:59
-2026-12-14 09:52:59,905 [INFO] main — ============================================================
-2026-12-14 09:52:59,917 [INFO] keyword_collector — 타 블로그 최근 키워드 14개 중복 방지 코퍼스 합류
-2026-12-14 09:52:59,917 [INFO] keyword_collector — 포스팅 이력 코퍼스: 219개 항목 로드 (blog_id=blog2 중복 방지 기준)
-2026-12-14 09:52:59,931 [INFO] keyword_collector — 행사가 지난 시즌 예약 키워드 35개 제외: ['2026 추석 연휴 볼만한 영화 추천 방법', '10월 신작 드라마 OTT 비교 정리', '2026 가을 드라마 편성표 추천']...
-2026-12-14 09:53:05,642 [INFO] keyword_collector — Naver 실시간 뉴스 헤드라인 수집: 60개
-2026-12-14 09:53:11,000 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-14 09:53:11,009 [INFO] keyword_collector — Naver 뉴스 → 블로그 키워드 변환: 4개
-2026-12-14 09:53:11,009 [INFO] keyword_collector — 네이버 실시간 뉴스 키워드: 4개
-2026-12-14 09:53:11,832 [INFO] gsc_fetcher — GSC 데이터 수집 완료: 0개 쿼리 / 0개 카테고리
-2026-12-14 09:53:11,833 [INFO] gsc_fetcher — GSC 고성과 카테고리 순위: []
-2026-12-14 09:53:11,833 [INFO] keyword_collector — 시간대 기반 주제 우선순위 적용: evening → drama
-2026-12-14 09:53:11,851 [INFO] keyword_collector — 최근 사용 제외 1개: ['연말 대형마트 아울렛 할인 정보 총정리']
-2026-12-14 09:53:11,851 [INFO] keyword_collector — 유사 주제 제외 14개: ['호텔 AI 컨시어지 서비스 특징과 활용법', '골프 커뮤니티 앱 추천 비교 2026', '제주도 여행 현지인처럼 즐기는 방법 솔직 후기', '부산 1박2일 혼자 여행 현실 비용 공개', '강원도 캠핑 처음 해봤을 때 몰랐던 것들']
-2026-12-14 09:53:11,852 [INFO] keyword_collector —   [naver_realtime] 1개: ['AI 스포츠 경기 분석 서비스 비교']
-2026-12-14 09:53:11,852 [INFO] keyword_collector —   [fallback] 1개: ['수영 초보가 1km 완주하기까지 걸린 시간과 방법']
-2026-12-14 09:53:11,852 [INFO] keyword_collector — 최종 선정 키워드 2개: ['AI 스포츠 경기 분석 서비스 비교', '수영 초보가 1km 완주하기까지 걸린 시간과 방법']
-2026-12-14 09:53:11,852 [INFO] main — 수집된 키워드 2개: ['AI 스포츠 경기 분석 서비스 비교', '수영 초보가 1km 완주하기까지 걸린 시간과 방법']
-2026-12-14 09:53:11,856 [INFO] main — 자동 시리즈 대기 중 (마지막 시리즈 6일 전, 1일 후 활성화)
-2026-12-14 09:53:11,856 [INFO] main — 단독 포스트 대상 키워드 1개: ['AI 스포츠 경기 분석 서비스 비교']
-2026-12-14 09:53:11,865 [INFO] main — 
-[1/1] 키워드: 'AI 스포츠 경기 분석 서비스 비교'
-2026-12-14 09:53:11,865 [INFO] content_generator — 포스트 생성 중: 'AI 스포츠 경기 분석 서비스 비교'
-2026-12-14 09:53:19,706 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-14 09:53:19,707 [INFO] research_collector — 검색 의도: AI 기반 스포츠 경기 분석 서비스들의 기능, 가격, 성능을 비교하여 자신에게 맞는 서비스를 선택하려는 의도
-2026-12-14 09:53:31,531 [INFO] research_collector — 자료 조사: 8개 수집 (신뢰 도메인 0개) — 'AI 스포츠 경기 분석 서비스 비교'
-2026-12-14 09:53:43,133 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-14 09:53:43,134 [INFO] evidence_builder — 자료팩 생성: 사실 3개 — 'AI 스포츠 경기 분석 서비스 비교'
-2026-12-14 09:53:55,461 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-14 09:53:55,462 [INFO] source_validator — 출처 검증: 3/3개 통과, 등급 분포 {'D': 3}
-2026-12-14 09:53:55,463 [INFO] evidence_builder — 자료팩: 중요 사실 2개 제외 (A/B 등급 출처 없음)
-2026-12-14 09:53:55,463 [INFO] content_generator —   AI 제공자: CLAUDE (시도 1/3)
-2026-12-14 09:53:55,467 [WARNING] config — anthropic SDK가 'temperature' 인자를 받지 않아 제외하고 재시도합니다
-2026-12-14 09:53:55,813 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-14 09:54:51,143 [INFO] content_generator —   📌 핵심 요약 박스 삽입
-2026-12-14 09:54:51,143 [WARNING] content_generator — 컨텐츠 너무 짧음(2358자, 최소 2500자) — 재시도 1/3
-2026-12-14 09:54:54,144 [INFO] content_generator —   AI 제공자: CLAUDE (시도 2/3)
-2026-12-14 09:54:54,144 [WARNING] config — anthropic SDK가 'temperature' 인자를 받지 않아 제외하고 재시도합니다
-2026-12-14 09:54:54,711 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-14 09:56:00,192 [INFO] content_generator —   📌 핵심 요약 박스 삽입
-2026-12-14 09:56:00,642 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-14 09:56:15,319 [INFO] content_generator — 팩트체크: 이슈 3건 발견, 3건 자동 수정 적용
-2026-12-14 09:56:15,319 [INFO] content_generator — 이미지 계획 2건 사용: ['sports data analytics screen', 'statistics probability chart sports']
-2026-12-14 09:56:15,985 [INFO] image_fetcher — 이미지 수집 성공: 'sports data analytics screen' → 제목='engineer / sports engineering / office /' (관련성=0.25)
-2026-12-14 09:56:16,473 [WARNING] image_fetcher — 이미지 없음: 'statistics probability chart sports'
-2026-12-14 09:56:16,781 [INFO] image_mirror — 🖼️ 이미지 자체 호스팅 1장 (docs/images)
-2026-12-14 09:56:16,781 [INFO] content_generator — 이미지 1장 수집 완료 (최소 1 / 최대 3)
-2026-12-14 09:56:16,785 [INFO] content_generator — 이미지 1개 본문 삽입 완료
-2026-12-14 09:56:16,786 [INFO] content_generator — 포스트 생성 완료: 'AI 스포츠 경기 분석 서비스, 뭐가 다른지 비교 정리' (2659자, 이미지 1개)
-2026-12-14 09:56:17,170 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-14 09:56:33,421 [INFO] adsense_validator — AdSense 검증 ✅ [UPLOAD] 점수: 84/100 — 'AI 스포츠 경기 분석 서비스, 뭐가 다른지 비교 정리'
-2026-12-14 09:56:33,421 [INFO] adsense_validator —   ⚠️ 구조 및 가독성: H2 4개로 기준 충족하나 일부 단락이 줄바꿈 없이 길게 이어져 가독성 저하 우려
-2026-12-14 09:56:33,421 [INFO] adsense_validator —   ⚠️ 이미지 정책: Pixabay 라이선스 이미지 1개 포함되어 저작권 위반은 없으나 정책상 warn 처리
-2026-12-14 09:56:33,421 [INFO] adsense_validator —   ⚠️ AI 생성 의심도: 핵심 요약 박스 중복 및 첫째·둘째·셋째식 리스트 나열 패턴이 다소 정형화된 AI 문체 느낌을 줌
-2026-12-14 09:56:33,424 [INFO] internal_linker — 내부 링크 후보 5개 발견
-2026-12-14 09:56:33,427 [INFO] internal_linker —   [1/5] '커뮤니티' -> https://hogugolfntraval.blogspot.com/2026/12/2026.html
-2026-12-14 09:56:33,429 [INFO] internal_linker — 내부 링크 1개 삽입 완료
-2026-12-14 09:56:33,429 [INFO] main —   제목: AI 스포츠 경기 분석 서비스, 뭐가 다른지 비교 정리
-2026-12-14 09:56:33,429 [INFO] main —   이미지: 1개 삽입
-2026-12-14 09:56:33,429 [INFO] main —   글자 수: 2659자
-2026-12-14 09:56:33,904 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-14 09:56:50,517 [INFO] adsense_validator — AdSense 검증 ✅ [UPLOAD] 점수: 95/100 — 'AI 스포츠 경기 분석 서비스, 뭐가 다른지 비교 정리'
-2026-12-14 09:56:50,517 [INFO] adsense_validator —   ⚠️ 이미지 정책: 이미지 1개에 Pixabay 출처 명시되어 저작권 문제는 없으나 정책상 기본 warn 처리
-2026-12-14 09:56:50,517 [INFO] main —   ✅ AdSense 검증 통과 (점수: 95/100) — 업로드
-2026-12-14 09:56:50,855 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-14 09:57:07,663 [INFO] final_editor —   ✏️ 제목 최종 교정: 'AI 스포츠 경기 분석 서비스, 뭐가 다른지 비교 정리' → 'AI 스포츠 경기 분석 서비스 비교, 선택 기준 정리'
-2026-12-14 09:57:07,663 [INFO] final_editor —   ✏️ 메타 설명 교정 (93자)
-2026-12-14 09:57:07,664 [INFO] final_editor —   ✅ 3차 최종 편집 완료 — 제목·메타·슬러그를 글자 수 기준에 맞게 정리하고, 긴 문단을 모바일 친화적으로 분리했으며 FAQ·주의사항·작성자 메모·내부 링크를 추가해 발행 완성도를 높였습니다.
-2026-12-14 09:57:07,809 [INFO] related_posts — 내려간 글 1편을 관련 포스트 후보에서 제외
-2026-12-14 09:57:07,811 [INFO] related_posts — 관련 포스트 3개 섹션 생성
-2026-12-14 09:57:07,811 [INFO] blogger_uploader — 업로드 대상 블로그: HOGU 여행,스포츠,연예 (blog_id=8903166932049624994)
-2026-12-14 09:57:08,802 [INFO] blogger_uploader — 업로드 성공: https://hogugolfntraval.blogspot.com/2026/12/ai.html
-2026-12-14 09:57:08,812 [INFO] main —   ✅ 업로드 성공: https://hogugolfntraval.blogspot.com/2026/12/ai.html
-2026-12-14 09:57:08,815 [INFO] main —   📱 소셜 콘텐츠 스위치 꺼짐 — 생성 건너뜀
-2026-12-14 09:57:08,820 [WARNING] dotenv.main — python-dotenv could not parse statement starting at line 34
-2026-12-14 09:57:08,820 [INFO] comment_manager — 
-🌱 씨앗 댓글 작성: 'AI 스포츠 경기 분석 서비스 비교, 선택 기준 정리'
-2026-12-14 09:57:09,188 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-14 09:57:12,164 [INFO] comment_manager —   생성된 댓글: 추가로 팁 하나 드리자면, 서비스별로 '백테스트 기간'이 얼마나 되는지도 꼭 확인해보세요. 최근 3개월 데이터만으로 돌린 결과와 몇 시즌 치 데...
-2026-12-14 10:00:12,425 [WARNING] comment_manager —   ⚠️ 댓글 게시 실패 [404]: <!DOCTYPE html>
-<html lang=en>
-  <meta charset=utf-8>
-  <meta name=viewport content="initial-scale=1, minimum-scale=1, width=device-width">
-  <title>Error 404 (Not Found)!!1</title>
-  <style>
-    *{ma — 큐잉
 2026-12-14 10:00:12,427 [INFO] comment_manager —   📥 댓글 큐잉: pending_comments.json (1개)
 2026-12-14 10:00:12,427 [INFO] main — 
 ============================================================
@@ -684,3 +498,112 @@
 2026-12-15 09:43:25,059 [INFO] dashboard_exporter —   포스트: 99개 / 실행 이력: 120개 / 블로그: 3개
 2026-12-15 09:43:25,059 [INFO] main — 대시보드 데이터 업데이트 완료
 2026-12-15 09:43:25,060 [INFO] main — 발행 요약: 게시 1건 / 검토 대기 2건 / 실패 0건
+2026-12-15 15:56:56,007 [WARNING] dotenv.main — python-dotenv could not parse statement starting at line 34
+2026-12-15 15:56:57,213 [INFO] main — ============================================================
+2026-12-15 15:56:57,213 [INFO] main — [HOGU What?] 블로그 자동화 시작: 2026-12-15 15:56:57
+2026-12-15 15:56:57,213 [INFO] main — ============================================================
+2026-12-15 15:56:57,232 [INFO] keyword_collector — 타 블로그 최근 키워드 16개 중복 방지 코퍼스 합류
+2026-12-15 15:56:57,232 [INFO] keyword_collector — 포스팅 이력 코퍼스: 203개 항목 로드 (blog_id=blog1 중복 방지 기준)
+2026-12-15 15:56:57,247 [INFO] keyword_collector — 행사가 지난 시즌 예약 키워드 35개 제외: ['2026 추석 연휴 볼만한 영화 추천 방법', '10월 신작 드라마 OTT 비교 정리', '2026 가을 드라마 편성표 추천']...
+2026-12-15 15:56:57,247 [INFO] keyword_collector — 시즌 예약 키워드 1개 로드 (blog=blog1): ['2026 연말 개봉 영화 추천 직접 본 후기']
+2026-12-15 15:57:00,439 [INFO] keyword_collector — Naver 실시간 뉴스 헤드라인 수집: 40개
+2026-12-15 15:57:06,085 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-15 15:57:06,151 [INFO] keyword_collector — Naver 뉴스 → 블로그 키워드 변환: 4개
+2026-12-15 15:57:06,151 [INFO] keyword_collector — 네이버 실시간 뉴스 키워드: 4개
+2026-12-15 15:57:06,551 [INFO] keyword_collector — 고CPC 키워드 1개 주입 (blog_id=blog1): ['드라마 OST 저작권 유튜브 사용 가능 여부 직접 확인']
+2026-12-15 15:57:06,968 [INFO] gsc_fetcher — GSC 데이터 수집 완료: 0개 쿼리 / 0개 카테고리
+2026-12-15 15:57:06,969 [INFO] gsc_fetcher — GSC 고성과 카테고리 순위: []
+2026-12-15 15:57:06,969 [INFO] keyword_collector — 시간대 기반 주제 우선순위 적용: morning → travel
+2026-12-15 15:57:06,977 [INFO] keyword_collector — 유사 주제 제외 2개: ['겨울방학 설 연휴 동남아 해외여행 저렴하게 가는 법 2026', '전국 100대 명품숲 국내 힐링 여행지 추천']
+2026-12-15 15:57:06,978 [INFO] keyword_collector —   [naver_realtime] 2개: ['메타 뮤즈 챗GPT 제미나이 AI 비서 비교 2026', '필리핀 어학연수 비용 및 준비 방법 총정리']
+2026-12-15 15:57:06,979 [INFO] keyword_collector — 최종 선정 키워드 2개: ['메타 뮤즈 챗GPT 제미나이 AI 비서 비교 2026', '필리핀 어학연수 비용 및 준비 방법 총정리']
+2026-12-15 15:57:06,979 [INFO] main — 수집된 키워드 2개: ['메타 뮤즈 챗GPT 제미나이 AI 비서 비교 2026', '필리핀 어학연수 비용 및 준비 방법 총정리']
+2026-12-15 15:57:06,984 [INFO] main — 자동 시리즈 대기 중 (마지막 시리즈 4일 전, 3일 후 활성화)
+2026-12-15 15:57:06,984 [INFO] main — 단독 포스트 대상 키워드 1개: ['메타 뮤즈 챗GPT 제미나이 AI 비서 비교 2026']
+2026-12-15 15:57:06,996 [INFO] main — 
+[1/1] 키워드: '메타 뮤즈 챗GPT 제미나이 AI 비서 비교 2026'
+2026-12-15 15:57:06,996 [INFO] content_generator — 포스트 생성 중: '메타 뮤즈 챗GPT 제미나이 AI 비서 비교 2026'
+2026-12-15 15:57:14,562 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-15 15:57:14,565 [INFO] research_collector — 검색 의도: 2026년 기준 메타 뮤즈, 챗GPT, 제미나이 등 주요 AI 비서들의 기능과 성능을 비교하려는 검색 의도
+2026-12-15 15:57:24,766 [INFO] research_collector — 자료 조사: 8개 수집 (신뢰 도메인 1개) — '메타 뮤즈 챗GPT 제미나이 AI 비서 비교 2026'
+2026-12-15 15:57:42,478 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-15 15:57:42,479 [INFO] evidence_builder — 자료팩 생성: 사실 8개 — '메타 뮤즈 챗GPT 제미나이 AI 비서 비교 2026'
+2026-12-15 15:58:04,452 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-15 15:58:04,455 [INFO] source_validator — 출처 검증: 8/8개 통과, 등급 분포 {'D': 1, 'C': 5, 'B': 2}
+2026-12-15 15:58:04,457 [INFO] evidence_builder — 자료팩: 중요 사실 6개 제외 (A/B 등급 출처 없음)
+2026-12-15 15:58:04,457 [INFO] content_generator —   AI 제공자: CLAUDE (시도 1/3)
+2026-12-15 15:58:04,462 [WARNING] config — anthropic SDK가 'temperature' 인자를 받지 않아 제외하고 재시도합니다
+2026-12-15 15:58:04,962 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-15 16:00:27,306 [INFO] content_generator —   📌 핵심 요약 박스 삽입
+2026-12-15 16:00:28,055 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-15 16:00:41,439 [INFO] content_generator — 팩트체크: 이슈 3건 발견, 3건 자동 수정 적용
+2026-12-15 16:00:41,439 [INFO] content_generator — 이미지 계획 2건 사용: ['traveler using phone AI assistant', 'flight booking map comparison']
+2026-12-15 16:00:42,166 [WARNING] image_fetcher — 이미지 없음: 'traveler using phone AI assistant'
+2026-12-15 16:00:42,715 [INFO] image_fetcher — 이미지 수집 성공: 'flight booking map comparison' → 제목='airplane / airline / travel / trip / fli' (관련성=0.25)
+2026-12-15 16:00:43,012 [INFO] image_mirror — 🖼️ 이미지 자체 호스팅 1장 (docs/images)
+2026-12-15 16:00:43,012 [INFO] content_generator — 이미지 1장 수집 완료 (최소 1 / 최대 3)
+2026-12-15 16:00:43,018 [INFO] content_generator — 이미지 1개 본문 삽입 완료
+2026-12-15 16:00:43,020 [INFO] content_generator — 포스트 생성 완료: '여행용 AI 비서 비교, 메타뮤즈·챗GPT·제미나이' (2928자, 이미지 1개)
+2026-12-15 16:00:43,475 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-15 16:01:04,893 [WARNING] config — 응답이 max_tokens로 잘림 — 이어쓰기 요청
+2026-12-15 16:01:05,463 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-15 16:01:05,799 [INFO] adsense_validator — AdSense 검증 ✅ [UPLOAD] 점수: 84/100 — '여행용 AI 비서 비교, 메타뮤즈·챗GPT·제미나이'
+2026-12-15 16:01:05,799 [INFO] adsense_validator —   ⚠️ 구조 및 가독성: H2 8개로 구조는 양호하나 도입부와 메타뮤즈 섹션 등 500자 이상 단락이 다수 존재
+2026-12-15 16:01:05,800 [INFO] adsense_validator —   ⚠️ 이미지 정책: Pixabay 출처 이미지 1장만 사용, 전체 분량 대비 이미지 수가 적음
+2026-12-15 16:01:05,800 [INFO] adsense_validator —   ⚠️ AI 생성 의심도: 이모지 소제목(📌💡💬)과 '~라는 평이 있습니다/후기가 많습니다' 식의 반복적 보고체 패턴이 다수 관찰됨
+2026-12-15 16:01:05,803 [INFO] internal_linker — 내부 링크 후보 5개 발견
+2026-12-15 16:01:05,805 [INFO] internal_linker —   [1/5] '서비스' -> https://hogugolfntraval.blogspot.com/2026/11/ai-2026.html
+2026-12-15 16:01:05,807 [INFO] internal_linker —   [2/5] '서비스' -> https://hogugolfntraval.blogspot.com/2026/12/ai.html
+2026-12-15 16:01:05,812 [INFO] internal_linker — 내부 링크 2개 삽입 완료
+2026-12-15 16:01:05,812 [INFO] main —   제목: 여행용 AI 비서 비교, 메타뮤즈·챗GPT·제미나이
+2026-12-15 16:01:05,812 [INFO] main —   이미지: 1개 삽입
+2026-12-15 16:01:05,812 [INFO] main —   글자 수: 2928자
+2026-12-15 16:01:06,218 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-15 16:01:25,525 [INFO] adsense_validator — AdSense 검증 ✅ [UPLOAD] 점수: 84/100 — '여행용 AI 비서 비교, 메타뮤즈·챗GPT·제미나이'
+2026-12-15 16:01:25,525 [INFO] adsense_validator —   ⚠️ 구조 및 가독성: H2 8개로 구조는 양호하나 도입부와 일부 섹션이 줄바꿈 없이 긴 단락으로 이어져 가독성 저하
+2026-12-15 16:01:25,525 [INFO] adsense_validator —   ⚠️ 이미지 정책: Pixabay 라이선스 이미지 1개 포함되어 저작권 문제는 없으나 수량이 적고 alt 텍스트 확인 불가
+2026-12-15 16:01:25,525 [INFO] adsense_validator —   ⚠️ AI 생성 의심도: '그런데 ~보다 더 ~있습니다' 식의 반복적 전환 패턴과 정형화된 요약 박스(핵심 요약/포인트)가 AI 특유의 구조를 드러냄
+2026-12-15 16:01:25,525 [INFO] main —   ✅ AdSense 검증 통과 (점수: 84/100) — 업로드
+2026-12-15 16:01:25,911 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-15 16:02:29,746 [WARNING] config — 응답이 max_tokens로 잘림 — 이어쓰기 요청
+2026-12-15 16:02:30,122 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-15 16:03:11,212 [INFO] final_editor —   ✏️ 제목 최종 교정: '여행용 AI 비서 비교, 메타뮤즈·챗GPT·제미나이' → '메타 뮤즈·챗GPT·제미나이 여행 AI 비서 비교 2026'
+2026-12-15 16:03:11,212 [INFO] final_editor —   ✏️ 메타 설명 교정 (93자)
+2026-12-15 16:03:11,212 [INFO] final_editor —   ✅ 3차 최종 편집 완료 — 
+2026-12-15 16:03:11,334 [INFO] related_posts — 내려간 글 1편을 관련 포스트 후보에서 제외
+2026-12-15 16:03:11,336 [INFO] related_posts — 관련 포스트 3개 섹션 생성
+2026-12-15 16:03:11,337 [INFO] blogger_uploader — 업로드 대상 블로그: HOGU What? (blog_id=4782599180249292575)
+2026-12-15 16:03:11,983 [INFO] blogger_uploader — 업로드 성공: https://www.hoguwhat.com/2026/12/gpt-ai-2026.html
+2026-12-15 16:03:11,997 [INFO] main —   ✅ 업로드 성공: https://www.hoguwhat.com/2026/12/gpt-ai-2026.html
+2026-12-15 16:03:12,000 [INFO] main —   📱 소셜 콘텐츠 스위치 꺼짐 — 생성 건너뜀
+2026-12-15 16:03:12,007 [WARNING] dotenv.main — python-dotenv could not parse statement starting at line 34
+2026-12-15 16:03:12,008 [INFO] comment_manager — 
+🌱 씨앗 댓글 작성: '메타 뮤즈·챗GPT·제미나이 여행 AI 비서 비교 2026'
+2026-12-15 16:03:12,314 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-15 16:03:15,902 [INFO] comment_manager —   생성된 댓글: 실제로 써보니 세 AI 다 "최신 항공권 가격"이나 "실시간 환율"은 정확도가 떨어지는 편이라, 가격 관련 정보는 AI 답변만 믿지 말고 스카이...
+2026-12-15 16:06:16,010 [WARNING] comment_manager —   ⚠️ 댓글 게시 실패 [404]: <!DOCTYPE html>
+<html lang=en>
+  <meta charset=utf-8>
+  <meta name=viewport content="initial-scale=1, minimum-scale=1, width=device-width">
+  <title>Error 404 (Not Found)!!1</title>
+  <style>
+    *{ma — 큐잉
+2026-12-15 16:06:16,011 [INFO] comment_manager —   📥 댓글 큐잉: pending_comments.json (1개)
+2026-12-15 16:06:16,012 [INFO] main — 
+============================================================
+2026-12-15 16:06:16,012 [INFO] main — [HOGU What?] 완료: 성공 1개 / 실패 0개
+2026-12-15 16:06:16,012 [INFO] main — ============================================================
+2026-12-15 16:06:16,034 [INFO] dashboard_exporter — 실행 이력 저장 완료 (총 198개)
+2026-12-15 16:06:16,044 [INFO] dashboard_exporter — 분석 필드 유지: 94/100개 (등급·조회수·수익)
+2026-12-15 16:06:16,061 [INFO] dashboard_exporter —   시리즈: 50개 내보내기 완료
+2026-12-15 16:06:16,075 [INFO] dashboard_exporter —   SNS 데이터: 50개 내보내기 완료
+2026-12-15 16:06:16,474 [INFO] gsc_fetcher — GSC 데이터 수집 완료: 0개 쿼리 / 0개 카테고리
+2026-12-15 16:06:16,932 [INFO] gsc_fetcher — GSC 데이터 수집 완료: 0개 쿼리 / 0개 카테고리
+2026-12-15 16:06:16,934 [INFO] gsc_fetcher — GSC 대시보드 데이터 저장: /home/runner/work/cli/cli/blog-automation/../docs/data/gsc.json
+2026-12-15 16:06:16,936 [INFO] dashboard_exporter —   학습 이력: 13주 내보내기 완료
+2026-12-15 16:06:16,940 [INFO] dashboard_exporter —   수리 이력: 50건 내보내기 완료
+2026-12-15 16:06:16,957 [INFO] post_manager —   포스트 레지스트리: 전체 300개 (게시 235 / 실패 0 / 대기 49)
+2026-12-15 16:06:16,957 [INFO] dashboard_exporter — 대시보드 데이터 내보내기 완료 → /home/runner/work/cli/cli/blog-automation/../docs/data
+2026-12-15 16:06:16,957 [INFO] dashboard_exporter —   포스트: 100개 / 실행 이력: 120개 / 블로그: 3개
+2026-12-15 16:06:16,958 [INFO] main — 대시보드 데이터 업데이트 완료
+2026-12-15 16:06:16,958 [INFO] main — 발행 요약: 게시 1건 / 검토 대기 0건 / 실패 0건

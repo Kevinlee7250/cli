@@ -1,115 +1,3 @@
-2026-12-17 02:14:13,614 [INFO] adsense_validator —   ⚠️ 구조 및 가독성: H2 8개로 구조는 충분하나 일부 단락이 500자 이상으로 길고 줄바꿈이 부족해 가독성이 떨어짐
-2026-12-17 02:14:13,614 [INFO] adsense_validator —   ⚠️ E-E-A-T 신뢰도: 한경 보도 등 출처 인용은 있으나 '일부 언론 보도에 따르면을 보면' 등 비문과 모호한 출처 표현으로 신뢰도 저하
-2026-12-17 02:14:13,614 [INFO] adsense_validator —   ⚠️ 이미지 정책: Pixabay 출처 표기된 이미지 1장만 포함되어 있고 alt 텍스트 명시 여부 불확실, 이미지 수 자체가 적음
-2026-12-17 02:14:13,614 [INFO] adsense_validator —   ❌ AI 생성 의심도: 동일 문장이 두 차례 중복 삽입되고 '일부 언론 보도에 따르면을 보면' 같은 비문이 있어 AI 생성 후 미편집 흔적이 뚜렷함
-2026-12-17 02:14:13,615 [WARNING] adsense_validator —   🔴 [AI 생성 의심도] 동일 문장이 두 차례 중복 삽입되고 '일부 언론 보도에 따르면을 보면' 같은 비문이 있어 AI 생성 후 미편집 흔적이 뚜렷함
-2026-12-17 02:14:13,615 [WARNING] adsense_validator —   🔴 본문 중 '관세전쟁과 지정학적 리스크로 환율이 급등한 뒤 좀처럼 안정세를 찾지 못했는데'가 중복 삽입된 비문 존재
-2026-12-17 02:14:13,615 [WARNING] adsense_validator —   🔴 '최근 동향에 따르면 이런 고환율 기조가 최근까지도 고환율 기조가 이어지면서' 등 중복/문법 오류 문장 존재
-2026-12-17 02:14:13,615 [WARNING] adsense_validator —   🔴 '일부 언론 보도에 따르면을 보면' 등 조사 오류로 전문성·신뢰도 저하
-2026-12-17 02:14:13,615 [WARNING] main —   ⚠️ AdSense 기준 미달 (점수: 67/100, 권장: review) — 자동 수정 시도
-2026-12-17 02:14:13,615 [WARNING] main —      🔴 [AI 생성 의심도] 동일 문장이 두 차례 중복 삽입되고 '일부 언론 보도에 따르면을 보면' 같은 비문이 있어 AI 생성 후 미편집 흔적이 뚜렷함
-2026-12-17 02:14:13,615 [WARNING] main —      🔴 본문 중 '관세전쟁과 지정학적 리스크로 환율이 급등한 뒤 좀처럼 안정세를 찾지 못했는데'가 중복 삽입된 비문 존재
-2026-12-17 02:14:13,615 [WARNING] main —      🔴 '최근 동향에 따르면 이런 고환율 기조가 최근까지도 고환율 기조가 이어지면서' 등 중복/문법 오류 문장 존재
-2026-12-17 02:14:13,615 [WARNING] main —      🔴 '일부 언론 보도에 따르면을 보면' 등 조사 오류로 전문성·신뢰도 저하
-2026-12-17 02:14:13,615 [WARNING] main —      🟡 [원본성 및 품질] 글자 수는 충족하나 기존 환테크 정보(달러예금·트래블카드·KRX금시장)의 재조합 성격이 강하고 중복 문장 오류로 완성도가 떨어짐
-2026-12-17 02:14:13,615 [WARNING] main —      🟡 [구조 및 가독성] H2 8개로 구조는 충분하나 일부 단락이 500자 이상으로 길고 줄바꿈이 부족해 가독성이 떨어짐
-2026-12-17 02:14:13,615 [WARNING] main —      🟡 [E-E-A-T 신뢰도] 한경 보도 등 출처 인용은 있으나 '일부 언론 보도에 따르면을 보면' 등 비문과 모호한 출처 표현으로 신뢰도 저하
-2026-12-17 02:14:13,615 [INFO] adsense_validator — AdSense 자동 수정 시작 — 점수: 67/100, fail: 1개, warn: 4개
-2026-12-17 02:14:13,623 [WARNING] dotenv.main — python-dotenv could not parse statement starting at line 34
-2026-12-17 02:14:13,627 [INFO] adsense_validator —   🖼️ 출처 표기 동기화 1건
-2026-12-17 02:14:14,004 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-17 02:16:23,118 [INFO] adsense_validator — 자동 수정 완료 — 글자 수: 3477자 → 4667자 (+1190자)
-2026-12-17 02:16:23,118 [INFO] main —   🔧 자동 수정 완료 — 재검증 시작
-2026-12-17 02:16:23,749 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-17 02:16:41,397 [INFO] adsense_validator — AdSense 검증 ✅ [UPLOAD] 점수: 90/100 — '환율 1350원대 강달러 시대, 환테크 방법 5가지 비교 정리'
-2026-12-17 02:16:41,397 [INFO] adsense_validator —   ⚠️ 이미지 정책: 이미지 설명은 있으나 alt 텍스트·출처 정보 불명확, 정책 위반은 없음
-2026-12-17 02:16:41,397 [INFO] adsense_validator —   ⚠️ AI 생성 의심도: '다음 섹션에서 다뤄보겠습니다' 식 전형적 전환 문구 반복으로 AI 패턴 일부 감지
-2026-12-17 02:16:41,397 [INFO] main —   ✅ 자동 수정 후 AdSense 통과 (점수: 67 → 90/100)
-2026-12-17 02:16:41,397 [INFO] main —   ✅ AdSense 검증 통과 (점수: 90/100) — 업로드
-2026-12-17 02:16:41,758 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-17 02:17:57,547 [WARNING] config — 응답이 max_tokens로 잘림 — 이어쓰기 요청
-2026-12-17 02:17:57,949 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-17 02:18:55,535 [WARNING] config — 응답이 max_tokens로 잘림 — 이어쓰기 요청
-2026-12-17 02:18:55,877 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-17 02:19:03,360 [INFO] final_editor —   ✏️ 메타 설명 교정 (138자)
-2026-12-17 02:19:03,360 [INFO] final_editor —   ✅ 3차 최종 편집 완료 — 긴 문단을 2~4문장 단위로 분리하고, '자주 헷갈리는 부분'과 FAQ 6개, 자료 정리 메모·주의사항·작성자 메모를 추가해 발행 형식을 완성했습니다. 제목·메타 설명·슬러그를 길이 기준에 맞게 정리하고 이미지 4개의 위치와 구체적 alt 텍스트를 제안했습니다.
-2026-12-17 02:19:03,483 [INFO] related_posts — 내려간 글 1편을 관련 포스트 후보에서 제외
-2026-12-17 02:19:03,485 [INFO] related_posts — 관련 포스트 3개 섹션 생성
-2026-12-17 02:19:03,485 [INFO] blogger_uploader — 업로드 대상 블로그: 금융NEWS (blog_id=3612975334194190709)
-2026-12-17 02:19:04,349 [INFO] blogger_uploader — 업로드 성공: https://hoguasset.blogspot.com/2026/12/1350-5.html
-2026-12-17 02:19:04,360 [INFO] main —   ✅ 업로드 성공: https://hoguasset.blogspot.com/2026/12/1350-5.html
-2026-12-17 02:19:04,363 [INFO] main —   📱 소셜 콘텐츠 스위치 꺼짐 — 생성 건너뜀
-2026-12-17 02:19:04,370 [WARNING] dotenv.main — python-dotenv could not parse statement starting at line 34
-2026-12-17 02:19:04,370 [INFO] comment_manager — 
-🌱 씨앗 댓글 작성: '환율 1350원대 강달러 시대, 환테크 방법 5가지 비교 정리'
-2026-12-17 02:19:04,805 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-17 02:19:07,045 [INFO] comment_manager —   생성된 댓글: 하나 팁 드리자면, 달러예금은 매수 시점을 한 번에 몰아서 하기보다 분할매수(적립식)로 나눠서 넣으면 환율 변동성에 따른 리스크를 줄일 수 있어...
-2026-12-17 02:22:07,171 [WARNING] comment_manager —   ⚠️ 댓글 게시 실패 [404]: <!DOCTYPE html>
-<html lang=en>
-  <meta charset=utf-8>
-  <meta name=viewport content="initial-scale=1, minimum-scale=1, width=device-width">
-  <title>Error 404 (Not Found)!!1</title>
-  <style>
-    *{ma — 큐잉
-2026-12-17 02:22:07,171 [INFO] comment_manager —   📥 댓글 큐잉: pending_comments.json (1개)
-2026-12-17 02:22:07,172 [INFO] main — 
-============================================================
-2026-12-17 02:22:07,172 [INFO] main — [금융NEWS] 완료: 성공 1개 / 실패 0개
-2026-12-17 02:22:07,172 [INFO] main — ============================================================
-2026-12-17 02:22:07,191 [INFO] dashboard_exporter — 실행 이력 저장 완료 (총 158개)
-2026-12-17 02:22:07,199 [INFO] dashboard_exporter — 분석 필드 유지: 94/109개 (등급·조회수·수익)
-2026-12-17 02:22:07,213 [INFO] dashboard_exporter —   시리즈: 50개 내보내기 완료
-2026-12-17 02:22:07,225 [INFO] dashboard_exporter —   SNS 데이터: 50개 내보내기 완료
-2026-12-17 02:22:07,608 [INFO] gsc_fetcher — GSC 데이터 수집 완료: 0개 쿼리 / 0개 카테고리
-2026-12-17 02:22:07,934 [INFO] gsc_fetcher — GSC 데이터 수집 완료: 0개 쿼리 / 0개 카테고리
-2026-12-17 02:22:07,935 [INFO] gsc_fetcher — GSC 대시보드 데이터 저장: /home/runner/work/cli/cli/blog-automation/../docs/data/gsc.json
-2026-12-17 02:22:07,937 [INFO] dashboard_exporter —   학습 이력: 13주 내보내기 완료
-2026-12-17 02:22:07,940 [INFO] dashboard_exporter —   수리 이력: 50건 내보내기 완료
-2026-12-17 02:22:07,955 [INFO] post_manager —   포스트 레지스트리: 전체 300개 (게시 230 / 실패 0 / 대기 55)
-2026-12-17 02:22:07,955 [INFO] dashboard_exporter — 대시보드 데이터 내보내기 완료 → /home/runner/work/cli/cli/blog-automation/../docs/data
-2026-12-17 02:22:07,955 [INFO] dashboard_exporter —   포스트: 109개 / 실행 이력: 120개 / 블로그: 3개
-2026-12-17 02:22:07,956 [INFO] main — 대시보드 데이터 업데이트 완료
-2026-12-17 02:22:07,957 [INFO] main — 발행 요약: 게시 1건 / 검토 대기 0건 / 실패 0건
-2026-12-17 03:10:03,623 [INFO] main — 다중 블로그 모드: 3개 블로그 순차 실행
-2026-12-17 03:10:03,624 [INFO] main —   - [blog1] HOGU What?
-2026-12-17 03:10:03,624 [INFO] main —   - [blog2] HOGU 여행,스포츠,연예
-2026-12-17 03:10:03,624 [INFO] main —   - [blog3] 금융NEWS
-2026-12-17 03:10:03,627 [INFO] main — 오늘 처리할 발행 예약 편이 없습니다
-2026-12-17 22:50:12,899 [WARNING] dotenv.main — python-dotenv could not parse statement starting at line 34
-2026-12-17 22:50:14,275 [INFO] main — ============================================================
-2026-12-17 22:50:14,275 [INFO] main — [HOGU What?] 블로그 자동화 시작: 2026-12-17 22:50:14
-2026-12-17 22:50:14,275 [INFO] main — ============================================================
-2026-12-17 22:50:14,294 [INFO] keyword_collector — 타 블로그 최근 키워드 11개 중복 방지 코퍼스 합류
-2026-12-17 22:50:14,294 [INFO] keyword_collector — 포스팅 이력 코퍼스: 199개 항목 로드 (blog_id=blog1 중복 방지 기준)
-2026-12-17 22:50:14,319 [INFO] keyword_collector — 행사가 지난 시즌 예약 키워드 35개 제외: ['2026 추석 연휴 볼만한 영화 추천 방법', '10월 신작 드라마 OTT 비교 정리', '2026 가을 드라마 편성표 추천']...
-2026-12-17 22:50:14,319 [INFO] keyword_collector — 시즌 예약 키워드 1개 로드 (blog=blog1): ['2026 연말 개봉 영화 추천 직접 본 후기']
-2026-12-17 22:50:18,431 [INFO] keyword_collector — Naver 실시간 뉴스 헤드라인 수집: 40개
-2026-12-17 22:50:27,090 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-17 22:50:27,172 [INFO] keyword_collector — Naver 뉴스 → 블로그 키워드 변환: 4개
-2026-12-17 22:50:27,172 [INFO] keyword_collector — 네이버 실시간 뉴스 키워드: 4개
-2026-12-17 22:50:27,519 [INFO] keyword_collector — 고CPC 키워드 1개 주입 (blog_id=blog1): ['드라마 OST 저작권 유튜브 사용 가능 여부 직접 확인']
-2026-12-17 22:50:28,056 [INFO] gsc_fetcher — GSC 데이터 수집 완료: 0개 쿼리 / 0개 카테고리
-2026-12-17 22:50:28,057 [INFO] gsc_fetcher — GSC 고성과 카테고리 순위: []
-2026-12-17 22:50:28,058 [INFO] keyword_collector — 시간대 기반 주제 우선순위 적용: morning → travel
-2026-12-17 22:50:28,068 [INFO] keyword_collector — 유사 주제 제외 5개: ['겨울방학 설 연휴 해외여행 특가 항공권 저렴하게 예약하는 방법', '12월 OTT 신작 추천 리스트 총정리', 'AI 비서 챗GPT 제미나이 메타 뮤즈 비교 분석', '유류할증료 인하 시점 다낭 세부 나트랑 여행 저렴하게 가는 법', '제주도 숨겨진 명소 현지인만 아는 곳 솔직 후기']
-2026-12-17 22:50:28,070 [INFO] keyword_collector —   [fallback] 2개: ['서울 근교 당일치기 숨은 명소 계절별 추천', '경주 빠지면 후회하는 야경 명소 직접 다녀온 후기']
-2026-12-17 22:50:28,070 [INFO] keyword_collector — 최종 선정 키워드 2개: ['서울 근교 당일치기 숨은 명소 계절별 추천', '경주 빠지면 후회하는 야경 명소 직접 다녀온 후기']
-2026-12-17 22:50:28,070 [INFO] main — 수집된 키워드 2개: ['서울 근교 당일치기 숨은 명소 계절별 추천', '경주 빠지면 후회하는 야경 명소 직접 다녀온 후기']
-2026-12-17 22:50:28,076 [INFO] main — 자동 시리즈 대기 중 (마지막 시리즈 6일 전, 1일 후 활성화)
-2026-12-17 22:50:28,076 [INFO] main — 단독 포스트 대상 키워드 1개: ['서울 근교 당일치기 숨은 명소 계절별 추천']
-2026-12-17 22:50:28,089 [INFO] main — 
-[1/1] 키워드: '서울 근교 당일치기 숨은 명소 계절별 추천'
-2026-12-17 22:50:28,089 [INFO] content_generator — 포스트 생성 중: '서울 근교 당일치기 숨은 명소 계절별 추천'
-2026-12-17 22:50:33,725 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-17 22:50:33,726 [INFO] research_collector — 검색 의도: 서울에서 가까운 당일치기 가능한 숨은 명소를 계절별로 추천받고 싶어하는 의도
-2026-12-17 22:50:47,178 [INFO] research_collector — 자료 조사: 8개 수집 (신뢰 도메인 3개) — '서울 근교 당일치기 숨은 명소 계절별 추천'
-2026-12-17 22:51:03,656 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-17 22:51:03,657 [INFO] evidence_builder — 자료팩 생성: 사실 7개 — '서울 근교 당일치기 숨은 명소 계절별 추천'
-2026-12-17 22:51:14,113 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-17 22:51:14,114 [INFO] source_validator — 출처 검증: 7/7개 통과, 등급 분포 {'D': 4, 'A': 3}
-2026-12-17 22:51:14,116 [INFO] evidence_builder — 자료팩: 중요 사실 2개 제외 (A/B 등급 출처 없음)
-2026-12-17 22:51:14,116 [INFO] content_generator —   AI 제공자: CLAUDE (시도 1/3)
-2026-12-17 22:51:14,122 [WARNING] config — anthropic SDK가 'temperature' 인자를 받지 않아 제외하고 재시도합니다
 2026-12-17 22:51:14,731 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
 2026-12-17 22:52:22,516 [INFO] content_generator —   📌 핵심 요약 박스 삽입
 2026-12-17 22:52:23,124 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
@@ -610,3 +498,205 @@
 2026-12-18 02:03:36,603 [INFO] main —   - [blog2] HOGU 여행,스포츠,연예
 2026-12-18 02:03:36,603 [INFO] main —   - [blog3] 금융NEWS
 2026-12-18 02:03:36,607 [INFO] main — 오늘 처리할 발행 예약 편이 없습니다
+2026-12-18 22:50:43,478 [WARNING] dotenv.main — python-dotenv could not parse statement starting at line 34
+2026-12-18 22:50:44,572 [INFO] main — ============================================================
+2026-12-18 22:50:44,572 [INFO] main — [HOGU What?] 블로그 자동화 시작: 2026-12-18 22:50:44
+2026-12-18 22:50:44,572 [INFO] main — ============================================================
+2026-12-18 22:50:44,589 [INFO] keyword_collector — 타 블로그 최근 키워드 14개 중복 방지 코퍼스 합류
+2026-12-18 22:50:44,589 [INFO] keyword_collector — 포스팅 이력 코퍼스: 202개 항목 로드 (blog_id=blog1 중복 방지 기준)
+2026-12-18 22:50:44,608 [INFO] keyword_collector — 행사가 지난 시즌 예약 키워드 35개 제외: ['2026 추석 연휴 볼만한 영화 추천 방법', '10월 신작 드라마 OTT 비교 정리', '2026 가을 드라마 편성표 추천']...
+2026-12-18 22:50:44,608 [INFO] keyword_collector — 시즌 예약 키워드 1개 로드 (blog=blog1): ['2026 연말 개봉 영화 추천 직접 본 후기']
+2026-12-18 22:50:48,700 [INFO] keyword_collector — Naver 실시간 뉴스 헤드라인 수집: 40개
+2026-12-18 22:50:54,850 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-18 22:50:54,861 [INFO] keyword_collector — Naver 뉴스 → 블로그 키워드 변환: 4개
+2026-12-18 22:50:54,861 [INFO] keyword_collector — 네이버 실시간 뉴스 키워드: 4개
+2026-12-18 22:50:55,376 [INFO] keyword_collector — 고CPC 키워드 1개 주입 (blog_id=blog1): ['드라마 OST 저작권 유튜브 사용 가능 여부 직접 확인']
+2026-12-18 22:50:56,086 [INFO] gsc_fetcher — GSC 데이터 수집 완료: 0개 쿼리 / 0개 카테고리
+2026-12-18 22:50:56,086 [INFO] gsc_fetcher — GSC 고성과 카테고리 순위: []
+2026-12-18 22:50:56,087 [INFO] keyword_collector — 시간대 기반 주제 우선순위 적용: morning → travel
+2026-12-18 22:50:56,094 [INFO] keyword_collector — 유사 주제 제외 4개: ['겨울 해외여행 항공권 유류할증료 저렴하게 예약하는 법', '12월 넷플릭스 OTT 신작 추천 뭐볼까', '메타 AI 비서 뮤즈 챗GPT 비교 분석', '제주도 숨겨진 명소 현지인만 아는 곳 솔직 후기']
+2026-12-18 22:50:56,096 [INFO] keyword_collector —   [naver_realtime] 1개: ['전국 숲세권 여행지 추천 TOP 100 비교']
+2026-12-18 22:50:56,096 [INFO] keyword_collector —   [fallback] 1개: ['전주 한옥마을 맛집 줄 안 서는 집 솔직 추천']
+2026-12-18 22:50:56,096 [INFO] keyword_collector — 최종 선정 키워드 2개: ['전국 숲세권 여행지 추천 TOP 100 비교', '전주 한옥마을 맛집 줄 안 서는 집 솔직 추천']
+2026-12-18 22:50:56,096 [INFO] main — 수집된 키워드 2개: ['전국 숲세권 여행지 추천 TOP 100 비교', '전주 한옥마을 맛집 줄 안 서는 집 솔직 추천']
+2026-12-18 22:50:56,101 [INFO] main — 자동 시리즈 조건 충족 (마지막 시리즈: 7일 전)
+2026-12-18 22:50:59,295 [INFO] keyword_collector — 드라마 뉴스 헤드라인 수집: 40개
+2026-12-18 22:50:59,953 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-18 22:50:59,954 [INFO] keyword_collector — 화제 드라마 감지: ['굿파트너2', '두번째 시그널', '천강']
+2026-12-18 22:50:59,954 [INFO] main — [자동 드라마 시리즈] '굿파트너2' 감지 — 리뷰 시리즈 기획 시작
+2026-12-18 22:51:03,804 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-18 22:51:03,805 [INFO] series_planner — 드라마 시리즈 기획 완료: '굿파트너2 드라마 리뷰 시리즈' 3편
+2026-12-18 22:51:03,805 [INFO] main — [자동 시리즈] '굿파트너2' 3편 기획 시작 (이후 단독 포스트 0개)
+2026-12-18 22:51:03,805 [INFO] main — ============================================================
+2026-12-18 22:51:03,805 [INFO] main — [HOGU What?] 시리즈 모드 시작: '굿파트너2' 3편
+2026-12-18 22:51:03,805 [INFO] main — ============================================================
+2026-12-18 22:51:03,808 [INFO] main — 시리즈 기획 완료: '굿파트너2 드라마 리뷰 시리즈'
+2026-12-18 22:51:03,809 [INFO] main —   편 1: 굿파트너2 첫인상 솔직 리뷰
+2026-12-18 22:51:03,809 [INFO] main —   편 2: 굿파트너2 등장인물 분석과 연기력
+2026-12-18 22:51:03,809 [INFO] main —   편 3: 굿파트너2 결말 총평 별점 리뷰
+2026-12-18 22:51:03,809 [INFO] main — 
+--- [1/3편] '굿파트너2 첫인상 리뷰' 생성 중 ---
+2026-12-18 22:51:03,809 [INFO] content_generator — 시리즈 포스트 생성: '굿파트너2 첫인상 리뷰' (1/3편)
+2026-12-18 22:51:09,307 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-18 22:51:09,308 [INFO] research_collector — 검색 의도: 드라마 '굿파트너' 시즌2(또는 후속작)의 첫 방영 회차에 대한 시청 후기 및 초반 평가 정보를 찾는 의도
+2026-12-18 22:51:18,516 [INFO] research_collector — 자료 조사: 8개 수집 (신뢰 도메인 2개) — '굿파트너2 첫인상 리뷰'
+2026-12-18 22:51:31,476 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-18 22:51:31,477 [INFO] evidence_builder — 자료팩 생성: 사실 6개 — '굿파트너2 첫인상 리뷰'
+2026-12-18 22:51:42,578 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-18 22:51:42,581 [INFO] source_validator — 출처 검증: 5/6개 통과, 등급 분포 {'B': 3, 'C': 2, 'X': 1}
+2026-12-18 22:51:42,583 [INFO] evidence_builder — 자료팩: 중요 사실 2개 제외 (A/B 등급 출처 없음)
+2026-12-18 22:51:42,583 [INFO] content_generator —   AI 제공자: CLAUDE (시도 1/3)
+2026-12-18 22:51:42,588 [WARNING] config — anthropic SDK가 'temperature' 인자를 받지 않아 제외하고 재시도합니다
+2026-12-18 22:51:42,982 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-18 22:52:49,621 [WARNING] content_generator — JSON 자동 복구 후 파싱 성공
+2026-12-18 22:52:49,621 [INFO] content_generator —   📌 핵심 요약 박스 삽입
+2026-12-18 22:52:49,622 [WARNING] content_generator — 컨텐츠 너무 짧음(2460자, 최소 2500자) — 재시도 1/3
+2026-12-18 22:52:52,622 [INFO] content_generator —   AI 제공자: CLAUDE (시도 2/3)
+2026-12-18 22:52:52,622 [WARNING] config — anthropic SDK가 'temperature' 인자를 받지 않아 제외하고 재시도합니다
+2026-12-18 22:52:53,133 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-18 22:53:20,009 [INFO] content_generator —   📌 핵심 요약 박스 삽입
+2026-12-18 22:53:20,010 [WARNING] content_generator — 컨텐츠 너무 짧음(348자, 최소 2500자) — 재시도 2/3
+2026-12-18 22:53:23,010 [INFO] content_generator —   AI 제공자: CLAUDE (시도 3/3)
+2026-12-18 22:53:23,010 [WARNING] config — anthropic SDK가 'temperature' 인자를 받지 않아 제외하고 재시도합니다
+2026-12-18 22:53:23,307 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-18 22:54:15,539 [INFO] content_generator —   📌 핵심 요약 박스 삽입
+2026-12-18 22:54:15,540 [WARNING] content_generator — 최소 분량 미달(2338자) — 재시도 소진, 해당 분량으로 진행
+2026-12-18 22:54:15,541 [WARNING] content_generator — 제목 정책 위반 — 재시도 소진, 표현 제거 후 진행: '[1편] 굿파트너2 첫인상, 장르와 분위기 솔직 리뷰' → '[1편] 굿파트너2 첫인상, 장르와 분위기 평가 정리'
+2026-12-18 22:54:15,926 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-18 22:54:25,953 [WARNING] content_generator — 팩트체크 치환이 중복 문구 생성 — 건너뜀: '이 글에서 언급한 8.9%는 최근 보도 기준 4화 수치이고'
+2026-12-18 22:54:25,953 [INFO] content_generator — 팩트체크: 이슈 2건 발견, 1건 자동 수정 적용
+2026-12-18 22:54:25,953 [INFO] content_generator — 이미지 계획 3건 사용: ['evening tv drama watching living room', 'lawyer office documents drama scene', 'tv ratings chart remote control']
+2026-12-18 22:54:26,273 [INFO] image_fetcher — 이미지 수집 성공: 'evening tv drama watching living room' → 제목='tv tower / building / evening / cityscap' (관련성=0.20)
+2026-12-18 22:54:26,494 [INFO] image_fetcher — 이미지 수집 성공: 'lawyer office documents drama scene' → 제목='businessman / lawyer / attorney / contra' (관련성=0.40)
+2026-12-18 22:54:26,968 [WARNING] image_fetcher — 이미지 없음: 'tv ratings chart remote control'
+2026-12-18 22:54:29,894 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-18 22:54:29,895 [INFO] image_fetcher — 이미지 관련성 검증: 1개 제거, 1개 유지
+2026-12-18 22:54:30,163 [INFO] image_mirror — 🖼️ 이미지 자체 호스팅 1장 (docs/images)
+2026-12-18 22:54:30,163 [INFO] content_generator — 이미지 1장 수집 완료 (최소 1 / 최대 3)
+2026-12-18 22:54:30,170 [INFO] content_generator — 시리즈 포스트 생성 완료: '[1편] 굿파트너2 첫인상, 장르와 분위기 평가 정리' (2338자, 이미지 1개)
+2026-12-18 22:54:30,170 [WARNING] main —   ⚠️ [편 1] 글자 수 미달 (2338자 < 2500자) — pending 저장
+2026-12-18 22:54:30,173 [INFO] main — 
+--- [2/3편] '굿파트너2 등장인물 분석' 생성 중 ---
+2026-12-18 22:54:30,173 [INFO] content_generator — 시리즈 포스트 생성: '굿파트너2 등장인물 분석' (2/3편)
+2026-12-18 22:54:35,671 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-18 22:54:35,672 [INFO] research_collector — 검색 의도: 굿파트너2 드라마의 등장인물 정보와 설정을 알고 싶어하는 검색
+2026-12-18 22:54:43,449 [INFO] research_collector — 자료 조사: 8개 수집 (신뢰 도메인 3개) — '굿파트너2 등장인물 분석'
+2026-12-18 22:54:59,164 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-18 22:54:59,165 [INFO] evidence_builder — 자료팩 생성: 사실 6개 — '굿파트너2 등장인물 분석'
+2026-12-18 22:55:25,808 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-18 22:55:25,810 [WARNING] source_validator — 주장-출처 대조 실패: Expecting ',' delimiter: line 3 column 56 (char 126)
+2026-12-18 22:55:25,810 [INFO] source_validator — 출처 검증: 6/6개 통과, 등급 분포 {'B': 3, 'C': 3}
+2026-12-18 22:55:27,319 [INFO] content_generator — [시리즈] 드라마/영화 참고 리뷰 데이터 수집 완료: '굿파트너2 등장인물 분석'
+2026-12-18 22:55:27,319 [INFO] evidence_builder — 자료팩: 중요 사실 3개 제외 (A/B 등급 출처 없음)
+2026-12-18 22:55:27,319 [INFO] content_generator —   AI 제공자: CLAUDE (시도 1/3)
+2026-12-18 22:55:27,319 [WARNING] config — anthropic SDK가 'temperature' 인자를 받지 않아 제외하고 재시도합니다
+2026-12-18 22:55:27,764 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-18 22:56:39,946 [INFO] content_generator —   📌 핵심 요약 박스 삽입
+2026-12-18 22:56:40,435 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-18 22:57:07,635 [WARNING] content_generator — 팩트체크 치환이 문장을 훼손 — 건너뜀: '이름 획수나 숫자를 조합해 두 인물의 관계를 분석하는 시청자들의 해석도 '
+2026-12-18 22:57:07,636 [INFO] content_generator — 팩트체크: 이슈 5건 발견, 4건 자동 수정 적용
+2026-12-18 22:57:07,636 [INFO] content_generator — 이미지 계획 3건 사용: ['divorce lawyer office documents desk', 'character relationship diagram whiteboard', 'judge courtroom bench robe']
+2026-12-18 22:57:08,079 [INFO] image_fetcher — 이미지 수집 성공: 'divorce lawyer office documents desk' → 제목='lady-justice / justice / law / legal / s' (관련성=0.40)
+2026-12-18 22:57:08,484 [INFO] image_fetcher — 이미지 수집 성공: 'character relationship diagram whiteboard' → 제목='toy / figurine / minifigure / miniature ' (관련성=0.25)
+2026-12-18 22:57:08,724 [WARNING] image_fetcher — 🚫 부적합 이미지 차단: 'gavel / justice / judge / courtroom / lawsuit / la' (검색어 'judge courtroom bench robe')
+2026-12-18 22:57:08,725 [INFO] image_fetcher — 이미지 수집 성공: 'judge courtroom bench robe' → 제목='gavel / mallet / sound-block / law / leg' (관련성=0.50)
+2026-12-18 22:57:14,235 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-18 22:57:14,236 [INFO] image_fetcher — 이미지 관련성 검증: 1개 제거, 2개 유지
+2026-12-18 22:57:14,825 [INFO] image_mirror — 🖼️ 이미지 자체 호스팅 2장 (docs/images)
+2026-12-18 22:57:14,825 [INFO] content_generator — 이미지 2장 수집 완료 (최소 1 / 최대 3)
+2026-12-18 22:57:14,833 [INFO] content_generator — 시리즈 포스트 생성 완료: '[2편] 굿파트너2 등장인물 분석과 배우 연기 평가 정리' (3261자, 이미지 2개)
+2026-12-18 22:57:14,833 [WARNING] main —   ⚠️ [편 2] 팩트체크 미수정 1건 (문장 훼손 치환 건너뜀) — pending 저장
+2026-12-18 22:57:14,836 [INFO] main — 
+--- [3/3편] '굿파트너2 결말 총평' 생성 중 ---
+2026-12-18 22:57:14,836 [INFO] content_generator — 시리즈 포스트 생성: '굿파트너2 결말 총평' (3/3편)
+2026-12-18 22:57:20,340 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-18 22:57:20,341 [INFO] research_collector — 검색 의도: 드라마 '굿파트너2'의 결말 내용과 전체적인 평가 정보를 찾는 의도
+2026-12-18 22:57:35,265 [INFO] research_collector — 자료 조사: 8개 수집 (신뢰 도메인 1개) — '굿파트너2 결말 총평'
+2026-12-18 22:57:51,213 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-18 22:57:51,214 [INFO] evidence_builder — 자료팩 생성: 사실 8개 — '굿파트너2 결말 총평'
+2026-12-18 22:58:00,660 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-18 22:58:00,661 [INFO] source_validator — 출처 검증: 5/8개 통과, 등급 분포 {'B': 1, 'C': 4, 'X': 3}
+2026-12-18 22:58:01,954 [INFO] content_generator — [시리즈] 드라마/영화 참고 리뷰 데이터 수집 완료: '굿파트너2 결말 총평'
+2026-12-18 22:58:01,954 [INFO] evidence_builder — 자료팩: 중요 사실 4개 제외 (A/B 등급 출처 없음)
+2026-12-18 22:58:01,954 [INFO] content_generator —   AI 제공자: CLAUDE (시도 1/3)
+2026-12-18 22:58:01,954 [WARNING] config — anthropic SDK가 'temperature' 인자를 받지 않아 제외하고 재시도합니다
+2026-12-18 22:58:02,949 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-18 22:59:13,133 [WARNING] content_generator — JSON 자동 복구 후 파싱 성공
+2026-12-18 22:59:13,133 [INFO] content_generator —   📌 핵심 요약 박스 삽입
+2026-12-18 22:59:13,134 [WARNING] content_generator — 컨텐츠 너무 짧음(2045자, 최소 2500자) — 재시도 1/3
+2026-12-18 22:59:16,134 [INFO] content_generator —   AI 제공자: CLAUDE (시도 2/3)
+2026-12-18 22:59:16,134 [WARNING] config — anthropic SDK가 'temperature' 인자를 받지 않아 제외하고 재시도합니다
+2026-12-18 22:59:16,919 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-18 23:00:30,899 [WARNING] content_generator — JSON 자동 복구 후 파싱 성공
+2026-12-18 23:00:30,899 [INFO] content_generator —   📌 핵심 요약 박스 삽입
+2026-12-18 23:00:30,900 [WARNING] content_generator — 컨텐츠 너무 짧음(2411자, 최소 2500자) — 재시도 2/3
+2026-12-18 23:00:33,900 [INFO] content_generator —   AI 제공자: CLAUDE (시도 3/3)
+2026-12-18 23:00:33,901 [WARNING] config — anthropic SDK가 'temperature' 인자를 받지 않아 제외하고 재시도합니다
+2026-12-18 23:00:34,753 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-18 23:02:01,032 [WARNING] content_generator — JSON 자동 복구 후 파싱 성공
+2026-12-18 23:02:01,032 [INFO] content_generator —   📌 핵심 요약 박스 삽입
+2026-12-18 23:02:01,624 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-18 23:02:19,896 [INFO] content_generator — 팩트체크: 이슈 3건 발견, 2건 자동 수정 적용
+2026-12-18 23:02:19,897 [INFO] content_generator — 이미지 계획 3건 사용: ['courtroom gavel divorce documents', 'lawyer reviewing divorce case file', 'headphones laptop drama ost listening']
+2026-12-18 23:02:20,194 [WARNING] image_fetcher — 🚫 부적합 이미지 차단: 'gavel / justice / judge / courtroom / lawsuit / la' (검색어 'courtroom gavel divorce documents')
+2026-12-18 23:02:20,194 [INFO] image_fetcher — 이미지 수집 성공: 'courtroom gavel divorce documents' → 제목='gavel / scale / justice / law / legal / ' (관련성=0.50)
+2026-12-18 23:02:20,442 [INFO] image_fetcher — 이미지 수집 성공: 'lawyer reviewing divorce case file' → 제목='hammer / scale / justice / law / statute' (관련성=0.40)
+2026-12-18 23:02:20,635 [INFO] image_fetcher — 이미지 수집 성공: 'headphones laptop drama ost listening' → 제목='headphones / laptop / dj / music / dj co' (관련성=0.40)
+2026-12-18 23:02:24,570 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-18 23:02:24,571 [INFO] image_fetcher — 이미지 관련성 검증: 1개 제거, 2개 유지
+2026-12-18 23:02:25,126 [INFO] image_mirror — 🖼️ 이미지 자체 호스팅 2장 (docs/images)
+2026-12-18 23:02:25,126 [INFO] content_generator — 이미지 2장 수집 완료 (최소 1 / 최대 3)
+2026-12-18 23:02:25,134 [INFO] content_generator — 시리즈 포스트 생성 완료: '[3편] 굿파트너2 결말 총평 별점과 OST, 비슷한 드라마' (2590자, 이미지 2개)
+2026-12-18 23:02:25,588 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-18 23:02:45,758 [INFO] adsense_validator — AdSense 검증 ✅ [UPLOAD] 점수: 84/100 — '[3편] 굿파트너2 결말 총평 별점과 OST, 비슷한 드라마'
+2026-12-18 23:02:45,758 [INFO] adsense_validator —   ⚠️ 구조 및 가독성: H2 4개로 구조는 적절하나 본문이 줄바꿈 없이 이어지는 긴 단락들로 가독성이 떨어짐
+2026-12-18 23:02:45,758 [INFO] adsense_validator —   ⚠️ E-E-A-T 신뢰도: '블로그 후기 종합', '여러 곳에서' 등 출처가 모호하게 인용되고 본문 내 구체적 날짜·기관 교차 인용이 부족함
+2026-12-18 23:02:45,758 [INFO] adsense_validator —   ⚠️ 이미지 정책: Pixabay 라이선스 이미지로 저작권 문제는 없으나 alt텍스트 형식이 불명확해 확인 필요
+2026-12-18 23:02:46,672 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-18 23:03:38,930 [INFO] final_editor —   ✏️ 제목 최종 교정: '[3편] 굿파트너2 결말 총평 별점과 OST, 비슷한 드라마' → '굿파트너2 결말 총평 정리 | 별점·OST·추천 드라마'
+2026-12-18 23:03:38,930 [INFO] final_editor —   ✏️ 메타 설명 교정 (124자)
+2026-12-18 23:03:38,930 [INFO] final_editor —   ✅ 3차 최종 편집 완료 — 제목과 메타 설명을 글자수 기준에 맞게 재작성하고, 요약 박스·표·FAQ·주의사항·작성자 메모 구조를 보완했으며 이미지 4개의 alt 텍스트를 구체화하고 참고자료를 정리했습니다.
+2026-12-18 23:03:39,070 [INFO] related_posts — 내려간 글 1편을 관련 포스트 후보에서 제외
+2026-12-18 23:03:39,073 [INFO] related_posts — 관련 포스트 3개 섹션 생성
+2026-12-18 23:03:39,073 [INFO] blogger_uploader — 업로드 대상 블로그: HOGU What? (blog_id=4782599180249292575)
+2026-12-18 23:03:39,507 [INFO] blogger_uploader — 업로드 성공: https://www.hoguwhat.com/2026/12/2-ost.html
+2026-12-18 23:03:39,508 [INFO] main —   ✅ 편 3 업로드 완료: https://www.hoguwhat.com/2026/12/2-ost.html
+2026-12-18 23:03:39,528 [INFO] dashboard_exporter —   검토 대기 저장: [1편] 굿파트너2 첫인상, 장르와 분위기 평가 정리 (7882자 HTML)
+2026-12-18 23:03:39,528 [INFO] dashboard_exporter —   검토 대기 저장: [2편] 굿파트너2 등장인물 분석과 배우 연기 평가 정리 (10772자 HTML)
+2026-12-18 23:03:39,559 [INFO] pending_store — 검토 대기 저장: 목록 46건 / 보관 203건 / 본문 46건
+2026-12-18 23:03:39,559 [INFO] dashboard_exporter — 검토 대기 포스트 저장 완료: 2개 추가 (총 249개)
+2026-12-18 23:03:39,583 [INFO] dashboard_exporter — 실행 이력 저장 완료 (총 165개)
+2026-12-18 23:03:39,592 [INFO] dashboard_exporter — 분석 필드 유지: 94/117개 (등급·조회수·수익)
+2026-12-18 23:03:39,607 [INFO] dashboard_exporter —   시리즈: 50개 내보내기 완료
+2026-12-18 23:03:39,620 [INFO] dashboard_exporter —   SNS 데이터: 50개 내보내기 완료
+2026-12-18 23:03:40,138 [INFO] gsc_fetcher — GSC 데이터 수집 완료: 0개 쿼리 / 0개 카테고리
+2026-12-18 23:03:40,650 [INFO] gsc_fetcher — GSC 데이터 수집 완료: 0개 쿼리 / 0개 카테고리
+2026-12-18 23:03:40,651 [INFO] gsc_fetcher — GSC 대시보드 데이터 저장: /home/runner/work/cli/cli/blog-automation/../docs/data/gsc.json
+2026-12-18 23:03:40,654 [INFO] dashboard_exporter —   학습 이력: 13주 내보내기 완료
+2026-12-18 23:03:40,657 [INFO] dashboard_exporter —   수리 이력: 50건 내보내기 완료
+2026-12-18 23:03:40,672 [INFO] post_manager —   포스트 레지스트리: 전체 300개 (게시 226 / 실패 0 / 대기 59)
+2026-12-18 23:03:40,672 [INFO] dashboard_exporter — 대시보드 데이터 내보내기 완료 → /home/runner/work/cli/cli/blog-automation/../docs/data
+2026-12-18 23:03:40,672 [INFO] dashboard_exporter —   포스트: 117개 / 실행 이력: 120개 / 블로그: 3개
+2026-12-18 23:03:40,673 [INFO] main — 대시보드 데이터 업데이트 완료
+2026-12-18 23:03:40,673 [INFO] main — 
+============================================================
+2026-12-18 23:03:40,673 [INFO] main — [HOGU What?] 시리즈 완료: 1/3편 성공
+2026-12-18 23:03:40,673 [INFO] main — ============================================================
+2026-12-18 23:03:40,674 [INFO] main — 단독 포스트 대상 키워드 0개: []
+2026-12-18 23:03:40,692 [INFO] post_manager — run_history 마이그레이션: 3개 포스트 추가
+2026-12-18 23:03:40,692 [INFO] main — 
+============================================================
+2026-12-18 23:03:40,692 [INFO] main — [HOGU What?] 완료: 성공 0개 / 실패 0개
+2026-12-18 23:03:40,692 [INFO] main — ============================================================
+2026-12-18 23:03:40,713 [INFO] dashboard_exporter — 실행 이력 저장 완료 (총 166개)
+2026-12-18 23:03:40,723 [INFO] dashboard_exporter — 분석 필드 유지: 94/117개 (등급·조회수·수익)
+2026-12-18 23:03:40,736 [INFO] dashboard_exporter —   시리즈: 50개 내보내기 완료
+2026-12-18 23:03:40,749 [INFO] dashboard_exporter —   SNS 데이터: 50개 내보내기 완료
+2026-12-18 23:03:40,750 [INFO] gsc_fetcher — GSC 대시보드 데이터 저장: /home/runner/work/cli/cli/blog-automation/../docs/data/gsc.json
+2026-12-18 23:03:40,752 [INFO] dashboard_exporter —   학습 이력: 13주 내보내기 완료
+2026-12-18 23:03:40,756 [INFO] dashboard_exporter —   수리 이력: 50건 내보내기 완료
+2026-12-18 23:03:40,770 [INFO] post_manager —   포스트 레지스트리: 전체 300개 (게시 226 / 실패 2 / 대기 59)
+2026-12-18 23:03:40,770 [INFO] dashboard_exporter — 대시보드 데이터 내보내기 완료 → /home/runner/work/cli/cli/blog-automation/../docs/data
+2026-12-18 23:03:40,770 [INFO] dashboard_exporter —   포스트: 117개 / 실행 이력: 120개 / 블로그: 3개
+2026-12-18 23:03:40,770 [INFO] main — 대시보드 데이터 업데이트 완료
+2026-12-18 23:03:40,771 [INFO] main — 발행 요약: 게시 1건 / 검토 대기 2건 / 실패 0건

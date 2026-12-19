@@ -1,110 +1,3 @@
-2026-12-18 01:27:44,624 [INFO] keyword_collector — 최종 선정 키워드 2개: ['2027 새해 다이어리 추천 비교 후기', 'ETF 투자 방법 2026 초보자 가이드']
-2026-12-18 01:27:44,624 [INFO] main — 수집된 키워드 2개: ['2027 새해 다이어리 추천 비교 후기', 'ETF 투자 방법 2026 초보자 가이드']
-2026-12-18 01:27:44,629 [INFO] main — 자동 시리즈 대기 중 (마지막 시리즈 2일 전, 5일 후 활성화)
-2026-12-18 01:27:44,629 [INFO] main — 단독 포스트 대상 키워드 1개: ['2027 새해 다이어리 추천 비교 후기']
-2026-12-18 01:27:44,640 [INFO] main — 
-[1/1] 키워드: '2027 새해 다이어리 추천 비교 후기'
-2026-12-18 01:27:44,640 [INFO] content_generator — 포스트 생성 중: '2027 새해 다이어리 추천 비교 후기'
-2026-12-18 01:27:50,583 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-18 01:27:50,584 [INFO] research_collector — 검색 의도: 2027년 새해를 맞아 다이어리 구매를 고려하는 사람이 제품별 특징과 장단점을 비교하고 실제 사용 후기를 참
-2026-12-18 01:28:03,519 [INFO] research_collector — 자료 조사: 8개 수집 (신뢰 도메인 2개) — '2027 새해 다이어리 추천 비교 후기'
-2026-12-18 01:28:15,129 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-18 01:28:15,130 [INFO] evidence_builder — 자료팩 생성: 사실 5개 — '2027 새해 다이어리 추천 비교 후기'
-2026-12-18 01:28:27,776 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-18 01:28:27,777 [INFO] source_validator — 출처 검증: 2/5개 통과, 등급 분포 {'X': 3, 'D': 2}
-2026-12-18 01:28:27,779 [INFO] evidence_builder — 자료팩: 중요 사실 2개 제외 (A/B 등급 출처 없음)
-2026-12-18 01:28:27,779 [INFO] content_generator —   AI 제공자: CLAUDE (시도 1/3)
-2026-12-18 01:28:27,783 [WARNING] config — anthropic SDK가 'temperature' 인자를 받지 않아 제외하고 재시도합니다
-2026-12-18 01:28:28,200 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-18 01:29:39,882 [INFO] content_generator —   📌 핵심 요약 박스 삽입
-2026-12-18 01:29:40,295 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-18 01:30:03,226 [INFO] content_generator — 팩트체크: 통과
-2026-12-18 01:30:03,226 [INFO] content_generator — 이미지 계획 2건 사용: ['new year planner budget notebook', 'budget planner notebook comparison']
-2026-12-18 01:30:03,470 [INFO] image_fetcher — 이미지 수집 성공: 'new year planner budget notebook' → 제목='laptop / keyboard / computer / notebook ' (관련성=0.80)
-2026-12-18 01:30:03,705 [INFO] image_fetcher — 이미지 수집 성공: 'budget planner notebook comparison' → 제목='laptop / computer / notebook / keyboard ' (관련성=0.75)
-2026-12-18 01:30:04,895 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-18 01:30:05,382 [INFO] image_mirror — 🖼️ 이미지 자체 호스팅 2장 (docs/images)
-2026-12-18 01:30:05,382 [INFO] content_generator — 이미지 2장 수집 완료 (최소 1 / 최대 3)
-2026-12-18 01:30:05,389 [INFO] content_generator — 이미지 2개 본문 삽입 완료
-2026-12-18 01:30:05,390 [INFO] content_generator — 포스트 생성 완료: '2027 새해 재테크 다이어리 추천 비교, 가계부형·플래너형 고르는 기준' (2798자, 이미지 2개)
-2026-12-18 01:30:05,748 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-18 01:30:23,095 [INFO] adsense_validator — AdSense 검증 ⚠️ [REVIEW] 점수: 79/100 — '2027 새해 재테크 다이어리 추천 비교, 가계부형·플래너형 고'
-2026-12-18 01:30:23,095 [INFO] adsense_validator —   ⚠️ 원본성 및 품질: 글자수(2798자)는 기준 충족하나 구체적 제품명·가격·날짜 데이터 없이 일반적 분류·조언 위주로 조사 깊이가 얕음
-2026-12-18 01:30:23,095 [INFO] adsense_validator —   ⚠️ E-E-A-T 신뢰도: 금융감독원 등 기관 언급은 있으나 구체적 시점·수치 인용이 부족하고 출처 4개가 본문에 명확히 연결되지 않음
-2026-12-18 01:30:23,096 [INFO] adsense_validator —   ⚠️ 이미지 정책: Pixabay 출처 이미지 2장 있으나 alt 텍스트 명시 없음(정책상 warn 처리)
-2026-12-18 01:30:23,096 [INFO] adsense_validator —   ⚠️ AI 생성 의심도: '다음 섹션에서는~살펴보겠습니다' 식 전환 문구와 핵심요약 박스 패턴이 전형적인 AI 작성 스타일을 보임
-2026-12-18 01:30:23,100 [INFO] internal_linker — 내부 링크 후보 5개 발견
-2026-12-18 01:30:23,108 [INFO] internal_linker —   [1/5] '체크리스트' -> https://hoguasset.blogspot.com/2026/11/2026_01731606301.html
-2026-12-18 01:30:23,109 [INFO] internal_linker — 내부 링크 1개 삽입 완료
-2026-12-18 01:30:23,109 [INFO] main —   제목: 2027 새해 재테크 다이어리 추천 비교, 가계부형·플래너형 고르는 기준
-2026-12-18 01:30:23,109 [INFO] main —   이미지: 2개 삽입
-2026-12-18 01:30:23,109 [INFO] main —   글자 수: 2798자
-2026-12-18 01:30:23,506 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-18 01:30:44,903 [WARNING] config — 응답이 max_tokens로 잘림 — 이어쓰기 요청
-2026-12-18 01:30:45,302 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-18 01:30:47,576 [INFO] adsense_validator — AdSense 검증 ✅ [UPLOAD] 점수: 90/100 — '2027 새해 재테크 다이어리 추천 비교, 가계부형·플래너형 고'
-2026-12-18 01:30:47,576 [INFO] adsense_validator —   ⚠️ 이미지 정책: Pixabay 출처 이미지에 설명형 alt 텍스트 존재하나 정책상 기본값으로 warn 처리
-2026-12-18 01:30:47,576 [INFO] adsense_validator —   ⚠️ AI 생성 의심도: '📌 핵심 요약', '💡 핵심 포인트' 박스 및 '다음 섹션에서는~확인해보겠습니다' 식 전형적 전환 문구 반복이 템플릿화된 AI 생성 패턴에 가까움
-2026-12-18 01:30:47,577 [INFO] main —   ✅ AdSense 검증 통과 (점수: 90/100) — 업로드
-2026-12-18 01:30:48,231 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-18 01:31:24,967 [INFO] final_editor —   ✏️ 제목 최종 교정: '2027 새해 재테크 다이어리 추천 비교, 가계부형·플래너형 고르는 기준' → '2027 새해 다이어리 추천 비교 후기, 가계부형·플래너형 선택 기준'
-2026-12-18 01:31:24,967 [INFO] final_editor —   ✏️ 메타 설명 교정 (143자)
-2026-12-18 01:31:24,967 [INFO] final_editor —   ✅ 3차 최종 편집 완료 — 제목·메타 설명·슬러그를 글자수 기준에 맞춰 정리하고, 이미지 4개의 위치와 구체적 alt 텍스트를 배치했습니다. 참고 자료와 내부 링크 제안을 추가해 발행 직전 상태로 다듬었습니다.
-2026-12-18 01:31:25,128 [INFO] related_posts — 내려간 글 1편을 관련 포스트 후보에서 제외
-2026-12-18 01:31:25,130 [INFO] related_posts — 관련 포스트 3개 섹션 생성
-2026-12-18 01:31:25,130 [INFO] blogger_uploader — 업로드 대상 블로그: 금융NEWS (blog_id=3612975334194190709)
-2026-12-18 01:31:26,372 [INFO] blogger_uploader — 업로드 성공: https://hoguasset.blogspot.com/2026/12/2027.html
-2026-12-18 01:31:26,383 [INFO] main —   ✅ 업로드 성공: https://hoguasset.blogspot.com/2026/12/2027.html
-2026-12-18 01:31:26,386 [INFO] main —   📱 소셜 콘텐츠 스위치 꺼짐 — 생성 건너뜀
-2026-12-18 01:31:26,392 [WARNING] dotenv.main — python-dotenv could not parse statement starting at line 34
-2026-12-18 01:31:26,393 [INFO] comment_manager — 
-🌱 씨앗 댓글 작성: '2027 새해 다이어리 추천 비교 후기, 가계부형·플래너형 선택 기준'
-2026-12-18 01:31:26,737 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-18 01:31:29,077 [INFO] comment_manager —   생성된 댓글: 하나 더 팁을 드리자면, 다이어리 구매 전에 '12월 중순 이후 재고 할인'을 노려보는 것도 방법이에요. 연초 수요가 몰리는 제품들은 보통 11...
-2026-12-18 01:34:29,286 [WARNING] comment_manager —   ⚠️ 댓글 게시 실패 [404]: <!DOCTYPE html>
-<html lang=en>
-  <meta charset=utf-8>
-  <meta name=viewport content="initial-scale=1, minimum-scale=1, width=device-width">
-  <title>Error 404 (Not Found)!!1</title>
-  <style>
-    *{ma — 큐잉
-2026-12-18 01:34:29,287 [INFO] comment_manager —   📥 댓글 큐잉: pending_comments.json (1개)
-2026-12-18 01:34:29,287 [INFO] main — 
-============================================================
-2026-12-18 01:34:29,287 [INFO] main — [금융NEWS] 완료: 성공 1개 / 실패 0개
-2026-12-18 01:34:29,287 [INFO] main — ============================================================
-2026-12-18 01:34:29,305 [INFO] dashboard_exporter — 실행 이력 저장 완료 (총 164개)
-2026-12-18 01:34:29,314 [INFO] dashboard_exporter — 분석 필드 유지: 94/114개 (등급·조회수·수익)
-2026-12-18 01:34:29,330 [INFO] dashboard_exporter —   시리즈: 50개 내보내기 완료
-2026-12-18 01:34:29,341 [INFO] dashboard_exporter —   SNS 데이터: 50개 내보내기 완료
-2026-12-18 01:34:29,887 [INFO] gsc_fetcher — GSC 데이터 수집 완료: 0개 쿼리 / 0개 카테고리
-2026-12-18 01:34:30,451 [INFO] gsc_fetcher — GSC 데이터 수집 완료: 0개 쿼리 / 0개 카테고리
-2026-12-18 01:34:30,453 [INFO] gsc_fetcher — GSC 대시보드 데이터 저장: /home/runner/work/cli/cli/blog-automation/../docs/data/gsc.json
-2026-12-18 01:34:30,455 [INFO] dashboard_exporter —   학습 이력: 13주 내보내기 완료
-2026-12-18 01:34:30,458 [INFO] dashboard_exporter —   수리 이력: 50건 내보내기 완료
-2026-12-18 01:34:30,472 [INFO] post_manager —   포스트 레지스트리: 전체 300개 (게시 226 / 실패 0 / 대기 59)
-2026-12-18 01:34:30,472 [INFO] dashboard_exporter — 대시보드 데이터 내보내기 완료 → /home/runner/work/cli/cli/blog-automation/../docs/data
-2026-12-18 01:34:30,472 [INFO] dashboard_exporter —   포스트: 114개 / 실행 이력: 120개 / 블로그: 3개
-2026-12-18 01:34:30,473 [INFO] main — 대시보드 데이터 업데이트 완료
-2026-12-18 01:34:30,473 [INFO] main — 발행 요약: 게시 1건 / 검토 대기 0건 / 실패 0건
-2026-12-18 02:03:36,603 [INFO] main — 다중 블로그 모드: 3개 블로그 순차 실행
-2026-12-18 02:03:36,603 [INFO] main —   - [blog1] HOGU What?
-2026-12-18 02:03:36,603 [INFO] main —   - [blog2] HOGU 여행,스포츠,연예
-2026-12-18 02:03:36,603 [INFO] main —   - [blog3] 금융NEWS
-2026-12-18 02:03:36,607 [INFO] main — 오늘 처리할 발행 예약 편이 없습니다
-2026-12-18 22:50:43,478 [WARNING] dotenv.main — python-dotenv could not parse statement starting at line 34
-2026-12-18 22:50:44,572 [INFO] main — ============================================================
-2026-12-18 22:50:44,572 [INFO] main — [HOGU What?] 블로그 자동화 시작: 2026-12-18 22:50:44
-2026-12-18 22:50:44,572 [INFO] main — ============================================================
-2026-12-18 22:50:44,589 [INFO] keyword_collector — 타 블로그 최근 키워드 14개 중복 방지 코퍼스 합류
-2026-12-18 22:50:44,589 [INFO] keyword_collector — 포스팅 이력 코퍼스: 202개 항목 로드 (blog_id=blog1 중복 방지 기준)
-2026-12-18 22:50:44,608 [INFO] keyword_collector — 행사가 지난 시즌 예약 키워드 35개 제외: ['2026 추석 연휴 볼만한 영화 추천 방법', '10월 신작 드라마 OTT 비교 정리', '2026 가을 드라마 편성표 추천']...
-2026-12-18 22:50:44,608 [INFO] keyword_collector — 시즌 예약 키워드 1개 로드 (blog=blog1): ['2026 연말 개봉 영화 추천 직접 본 후기']
-2026-12-18 22:50:48,700 [INFO] keyword_collector — Naver 실시간 뉴스 헤드라인 수집: 40개
-2026-12-18 22:50:54,850 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-18 22:50:54,861 [INFO] keyword_collector — Naver 뉴스 → 블로그 키워드 변환: 4개
-2026-12-18 22:50:54,861 [INFO] keyword_collector — 네이버 실시간 뉴스 키워드: 4개
-2026-12-18 22:50:55,376 [INFO] keyword_collector — 고CPC 키워드 1개 주입 (blog_id=blog1): ['드라마 OST 저작권 유튜브 사용 가능 여부 직접 확인']
 2026-12-18 22:50:56,086 [INFO] gsc_fetcher — GSC 데이터 수집 완료: 0개 쿼리 / 0개 카테고리
 2026-12-18 22:50:56,086 [INFO] gsc_fetcher — GSC 고성과 카테고리 순위: []
 2026-12-18 22:50:56,087 [INFO] keyword_collector — 시간대 기반 주제 우선순위 적용: morning → travel
@@ -605,3 +498,97 @@
 2026-12-19 01:09:52,348 [INFO] dashboard_exporter —   포스트: 120개 / 실행 이력: 120개 / 블로그: 3개
 2026-12-19 01:09:52,348 [INFO] main — 대시보드 데이터 업데이트 완료
 2026-12-19 01:09:52,349 [INFO] main — 발행 요약: 게시 1건 / 검토 대기 0건 / 실패 0건
+2026-12-19 01:10:47,218 [WARNING] dotenv.main — python-dotenv could not parse statement starting at line 34
+2026-12-19 01:10:48,376 [INFO] main — ============================================================
+2026-12-19 01:10:48,377 [INFO] main — [HOGU 여행,스포츠,연예] 블로그 자동화 시작: 2026-12-19 01:10:48
+2026-12-19 01:10:48,377 [INFO] main — ============================================================
+2026-12-19 01:10:48,395 [INFO] keyword_collector — 타 블로그 최근 키워드 18개 중복 방지 코퍼스 합류
+2026-12-19 01:10:48,395 [INFO] keyword_collector — 포스팅 이력 코퍼스: 218개 항목 로드 (blog_id=blog2 중복 방지 기준)
+2026-12-19 01:10:48,458 [INFO] keyword_collector — 행사가 지난 시즌 예약 키워드 36개 제외: ['2026 추석 연휴 볼만한 영화 추천 방법', '10월 신작 드라마 OTT 비교 정리', '2026 가을 드라마 편성표 추천']...
+2026-12-19 01:10:54,219 [INFO] keyword_collector — Naver 실시간 뉴스 헤드라인 수집: 60개
+2026-12-19 01:11:00,509 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-19 01:11:00,521 [INFO] keyword_collector — Naver 뉴스 → 블로그 키워드 변환: 4개
+2026-12-19 01:11:00,522 [INFO] keyword_collector — 네이버 실시간 뉴스 키워드: 4개
+2026-12-19 01:11:01,347 [INFO] gsc_fetcher — GSC 데이터 수집 완료: 0개 쿼리 / 0개 카테고리
+2026-12-19 01:11:01,348 [INFO] gsc_fetcher — GSC 고성과 카테고리 순위: []
+2026-12-19 01:11:01,349 [INFO] keyword_collector — 시간대 기반 주제 우선순위 적용: morning → travel
+2026-12-19 01:11:01,373 [INFO] keyword_collector — 유사 주제 제외 16개: ['겨울 골프장 라운딩 꿀팁과 단풍 명소 코스 추천', '연말 대형마트 세일 알뜰 쇼핑 리스트 2026', '호텔 AI 컨시어지 서비스 도입 현황과 활용법 정리', '제주도 여행 현지인처럼 즐기는 방법 솔직 후기', '부산 1박2일 혼자 여행 현실 비용 공개']
+2026-12-19 01:11:01,379 [WARNING] keyword_collector — 선정 키워드 부족 (0/2) — 유사도 기준 완화하여 재시도
+2026-12-19 01:11:01,402 [WARNING] keyword_collector — 선정 키워드 여전히 부족 (0/2) — 이전 사용 키워드 일부 허용
+2026-12-19 01:11:01,417 [WARNING] keyword_collector — 공개 글과 겹치지 않는 후보가 모자랍니다 (1/2) — 겹치는 주제는 발행하지 않습니다
+2026-12-19 01:11:01,419 [INFO] keyword_collector —   [fallback] 1개: ['서울 근교 드라이브 코스 직접 가본 솔직 평가']
+2026-12-19 01:11:01,419 [INFO] keyword_collector — 최종 선정 키워드 1개: ['서울 근교 드라이브 코스 직접 가본 솔직 평가']
+2026-12-19 01:11:01,419 [INFO] main — 수집된 키워드 1개: ['서울 근교 드라이브 코스 직접 가본 솔직 평가']
+2026-12-19 01:11:01,424 [INFO] main — 자동 시리즈 대기 중 (마지막 시리즈 3일 전, 4일 후 활성화)
+2026-12-19 01:11:01,424 [INFO] main — 단독 포스트 대상 키워드 1개: ['서울 근교 드라이브 코스 직접 가본 솔직 평가']
+2026-12-19 01:11:01,438 [INFO] main — 
+[1/1] 키워드: '서울 근교 드라이브 코스 직접 가본 솔직 평가'
+2026-12-19 01:11:01,438 [INFO] content_generator — 포스트 생성 중: '서울 근교 드라이브 코스 직접 가본 솔직 평가'
+2026-12-19 01:11:06,612 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-19 01:11:06,613 [INFO] research_collector — 검색 의도: 서울 근교에서 직접 다녀온 드라이브 코스에 대한 실제 경험 기반의 솔직한 후기와 추천 정보를 찾고자 함
+2026-12-19 01:11:21,922 [INFO] research_collector — 자료 조사: 8개 수집 (신뢰 도메인 6개) — '서울 근교 드라이브 코스 직접 가본 솔직 평가'
+2026-12-19 01:11:34,342 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-19 01:11:34,343 [INFO] evidence_builder — 자료팩 생성: 사실 5개 — '서울 근교 드라이브 코스 직접 가본 솔직 평가'
+2026-12-19 01:11:43,535 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-19 01:11:43,536 [INFO] source_validator — 출처 검증: 3/5개 통과, 등급 분포 {'B': 3, 'X': 2}
+2026-12-19 01:11:43,538 [INFO] content_generator —   AI 제공자: CLAUDE (시도 1/3)
+2026-12-19 01:11:43,543 [WARNING] config — anthropic SDK가 'temperature' 인자를 받지 않아 제외하고 재시도합니다
+2026-12-19 01:11:44,293 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-19 01:12:49,626 [INFO] content_generator —   📌 핵심 요약 박스 삽입
+2026-12-19 01:12:49,627 [WARNING] content_generator — 제목 정책 위반(['경험 주장: 솔직 후기']) — 재작성 요청 1/3
+2026-12-19 01:12:51,628 [INFO] content_generator —   AI 제공자: CLAUDE (시도 2/3)
+2026-12-19 01:12:51,628 [WARNING] config — anthropic SDK가 'temperature' 인자를 받지 않아 제외하고 재시도합니다
+2026-12-19 01:12:52,345 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-19 01:14:08,926 [INFO] content_generator —   📌 핵심 요약 박스 삽입
+2026-12-19 01:14:09,748 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-19 01:14:17,232 [INFO] content_generator — 팩트체크: 이슈 2건 발견, 1건 자동 수정 적용
+2026-12-19 01:14:17,233 [INFO] content_generator — 이미지 계획 3건 사용: ['forest road reservoir drive', 'arboretum entrance forest trail', 'rural road car driving sign']
+2026-12-19 01:14:17,428 [INFO] image_fetcher — 이미지 수집 성공: 'forest road reservoir drive' → 제목='road / winding road / forest / nature / ' (관련성=0.50)
+2026-12-19 01:14:17,770 [INFO] image_fetcher — 이미지 수집 성공: 'arboretum entrance forest trail' → 제목='boat / river / motorboat / boat trip / p' (관련성=0.25)
+2026-12-19 01:14:18,004 [INFO] image_fetcher — 이미지 수집 성공: 'rural road car driving sign' → 제목='suv / four-wheel-drive / vehicle / car /' (관련성=0.60)
+2026-12-19 01:14:20,208 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-19 01:14:20,209 [INFO] image_fetcher — 이미지 관련성 검증: 1개 제거, 2개 유지
+2026-12-19 01:14:20,663 [INFO] image_mirror — 🖼️ 이미지 자체 호스팅 2장 (docs/images)
+2026-12-19 01:14:20,663 [INFO] content_generator — 이미지 2장 수집 완료 (최소 1 / 최대 3)
+2026-12-19 01:14:20,674 [INFO] content_generator — 이미지 2개 본문 삽입 완료
+2026-12-19 01:14:20,675 [INFO] content_generator — 포스트 생성 완료: '서울 근교 드라이브 코스 후기 종합, 포천 국립수목원길 체크리스트' (3241자, 이미지 2개)
+2026-12-19 01:14:21,057 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-19 01:14:42,703 [WARNING] config — 응답이 max_tokens로 잘림 — 이어쓰기 요청
+2026-12-19 01:14:43,170 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-19 01:14:44,627 [INFO] adsense_validator — AdSense 검증 ✅ [UPLOAD] 점수: 84/100 — '서울 근교 드라이브 코스 후기 종합, 포천 국립수목원길 체크리스'
+2026-12-19 01:14:44,627 [INFO] adsense_validator —   ⚠️ 구조 및 가독성: H2 7개로 구조는 양호하나 일부 단락(아쉬운 점, 이동시간 섹션)이 500자 이상으로 다소 길다
+2026-12-19 01:14:44,627 [INFO] adsense_validator —   ⚠️ 이미지 정책: Pixabay 라이선스 이미지로 저작권 위반은 없으나 alt 텍스트 명시 없어 warn
+2026-12-19 01:14:44,627 [INFO] adsense_validator —   ⚠️ AI 생성 의심도: 📌/💡 두 개의 핵심요약 박스가 내용상 거의 중복되어 기계적 패턴으로 비칠 소지
+2026-12-19 01:14:44,631 [INFO] internal_linker — 내부 링크 후보 5개 발견
+2026-12-19 01:14:44,633 [INFO] internal_linker —   [1/5] '후기와' -> https://hogugolfntraval.blogspot.com/2026/11/blog-post_24.ht
+2026-12-19 01:14:44,638 [INFO] internal_linker — 내부 링크 1개 삽입 완료
+2026-12-19 01:14:44,638 [INFO] main —   제목: 서울 근교 드라이브 코스 후기 종합, 포천 국립수목원길 체크리스트
+2026-12-19 01:14:44,638 [INFO] main —   이미지: 2개 삽입
+2026-12-19 01:14:44,638 [INFO] main —   글자 수: 3241자
+2026-12-19 01:14:44,638 [WARNING] main —   ⚠️ 팩트체크 이슈 1건을 고치지 못했습니다 — pending 저장: '서울 근교 드라이브 코스 후기 종합, 포천 국립수목원길 체크리스트'
+2026-12-19 01:14:44,638 [WARNING] main —      제목은 직접 방문 체험을 주장하지만 본문은 '공개된 후기와 자료를 종합'했다고 밝혀 1인칭 체험 주장과 모순; 자료팩에 없는 구체적 기사명과 날짜로, 검증 불가능한 출처 명시
+2026-12-19 01:14:44,666 [INFO] dashboard_exporter —   검토 대기 저장: 서울 근교 드라이브 코스 후기 종합, 포천 국립수목원길 체크리스트 (10300자 HTML)
+2026-12-19 01:14:44,699 [INFO] pending_store — 검토 대기 저장: 목록 48건 / 보관 203건 / 본문 48건
+2026-12-19 01:14:44,699 [INFO] dashboard_exporter — 검토 대기 포스트 저장 완료: 1개 추가 (총 251개)
+2026-12-19 01:14:44,700 [INFO] main — 
+============================================================
+2026-12-19 01:14:44,700 [INFO] main — [HOGU 여행,스포츠,연예] 완료: 성공 1개 / 실패 0개
+2026-12-19 01:14:44,700 [INFO] main — ============================================================
+2026-12-19 01:14:44,723 [INFO] dashboard_exporter — 실행 이력 저장 완료 (총 170개)
+2026-12-19 01:14:44,734 [INFO] dashboard_exporter — 분석 필드 유지: 94/121개 (등급·조회수·수익)
+2026-12-19 01:14:44,751 [INFO] dashboard_exporter —   시리즈: 50개 내보내기 완료
+2026-12-19 01:14:44,765 [INFO] dashboard_exporter —   SNS 데이터: 50개 내보내기 완료
+2026-12-19 01:14:45,173 [INFO] gsc_fetcher — GSC 데이터 수집 완료: 0개 쿼리 / 0개 카테고리
+2026-12-19 01:14:45,556 [INFO] gsc_fetcher — GSC 데이터 수집 완료: 0개 쿼리 / 0개 카테고리
+2026-12-19 01:14:45,557 [INFO] gsc_fetcher — GSC 대시보드 데이터 저장: /home/runner/work/cli/cli/blog-automation/../docs/data/gsc.json
+2026-12-19 01:14:45,561 [INFO] dashboard_exporter —   학습 이력: 13주 내보내기 완료
+2026-12-19 01:14:45,564 [INFO] dashboard_exporter —   수리 이력: 50건 내보내기 완료
+2026-12-19 01:14:45,580 [INFO] post_manager —   포스트 레지스트리: 전체 300개 (게시 225 / 실패 0 / 대기 62)
+2026-12-19 01:14:45,581 [INFO] dashboard_exporter — 대시보드 데이터 내보내기 완료 → /home/runner/work/cli/cli/blog-automation/../docs/data
+2026-12-19 01:14:45,581 [INFO] dashboard_exporter —   포스트: 121개 / 실행 이력: 120개 / 블로그: 3개
+2026-12-19 01:14:45,581 [INFO] main — 대시보드 데이터 업데이트 완료
+2026-12-19 01:14:45,582 [WARNING] main — ============================================================
+2026-12-19 01:14:45,582 [WARNING] main — ⚠️ 게시 0건 — 생성은 됐지만 1건 모두 검토 대기로 빠졌습니다
+2026-12-19 01:14:45,596 [WARNING] main —    보류 사유: 사유 미기록 188건 · 팩트체크 미수정 39건 · 근거 없는 경험 주장 3건
+2026-12-19 01:14:45,596 [WARNING] main —    품질 게이트가 의도대로 막은 것입니다 — 대시보드 검토 대기에서 확인하세요
+2026-12-19 01:14:45,596 [WARNING] main — ============================================================

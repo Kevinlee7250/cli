@@ -1,5 +1,18 @@
 [
   {
+    "timestamp": "2026-12-19T23:03:49.322841",
+    "tracebacks_found": 0,
+    "critical_errors": 1,
+    "critical_samples": [
+      "2026-12-19 22:59:57,471 [ERROR] content_generator — Claude API 오류: Connection to api.anthropic.com failed: peer closed connection without sending complete message body (incomplete chunked read)"
+    ],
+    "skipped_already_analyzed": 0,
+    "repairs": [],
+    "auto_fixed": 0,
+    "manual_required": 0,
+    "dry_run": false
+  },
+  {
     "timestamp": "2026-12-19T01:15:46.249863",
     "tracebacks_found": 0,
     "critical_errors": 0,
@@ -324,27 +337,6 @@
     "critical_samples": [],
     "skipped_already_analyzed": 0,
     "repairs": [],
-    "auto_fixed": 0,
-    "manual_required": 0,
-    "dry_run": false
-  },
-  {
-    "timestamp": "2026-12-01T10:52:34.661222",
-    "tracebacks_found": 1,
-    "critical_errors": 0,
-    "critical_samples": [],
-    "skipped_already_analyzed": 0,
-    "repairs": [
-      {
-        "error": "urllib3.exceptions.HeaderParsingError: [MissingHeaderBodySeparatorDefect()], unparsed data: 'P3P : CP=\"ALL CURa ADMa DEVa TAIa OUR BUS IND PHY ONL UNI PUR FIN COM NAV INT DEM CNT STA POL HEA PRE LOC O",
-        "file": "unknown",
-        "line": null,
-        "timestamp": "2026-12-01T10:52:34.661161",
-        "dry_run": false,
-        "result": "skip",
-        "detail": "수정 가능한 소스 파일 없음 (라이브러리 또는 외부 오류)"
-      }
-    ],
     "auto_fixed": 0,
     "manual_required": 0,
     "dry_run": false

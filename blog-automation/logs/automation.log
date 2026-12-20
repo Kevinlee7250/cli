@@ -1,113 +1,3 @@
-2026-12-19 01:14:45,557 [INFO] gsc_fetcher — GSC 대시보드 데이터 저장: /home/runner/work/cli/cli/blog-automation/../docs/data/gsc.json
-2026-12-19 01:14:45,561 [INFO] dashboard_exporter —   학습 이력: 13주 내보내기 완료
-2026-12-19 01:14:45,564 [INFO] dashboard_exporter —   수리 이력: 50건 내보내기 완료
-2026-12-19 01:14:45,580 [INFO] post_manager —   포스트 레지스트리: 전체 300개 (게시 225 / 실패 0 / 대기 62)
-2026-12-19 01:14:45,581 [INFO] dashboard_exporter — 대시보드 데이터 내보내기 완료 → /home/runner/work/cli/cli/blog-automation/../docs/data
-2026-12-19 01:14:45,581 [INFO] dashboard_exporter —   포스트: 121개 / 실행 이력: 120개 / 블로그: 3개
-2026-12-19 01:14:45,581 [INFO] main — 대시보드 데이터 업데이트 완료
-2026-12-19 01:14:45,582 [WARNING] main — ============================================================
-2026-12-19 01:14:45,582 [WARNING] main — ⚠️ 게시 0건 — 생성은 됐지만 1건 모두 검토 대기로 빠졌습니다
-2026-12-19 01:14:45,596 [WARNING] main —    보류 사유: 사유 미기록 188건 · 팩트체크 미수정 39건 · 근거 없는 경험 주장 3건
-2026-12-19 01:14:45,596 [WARNING] main —    품질 게이트가 의도대로 막은 것입니다 — 대시보드 검토 대기에서 확인하세요
-2026-12-19 01:14:45,596 [WARNING] main — ============================================================
-2026-12-19 01:58:46,756 [INFO] main — 다중 블로그 모드: 3개 블로그 순차 실행
-2026-12-19 01:58:46,757 [INFO] main —   - [blog1] HOGU What?
-2026-12-19 01:58:46,757 [INFO] main —   - [blog2] HOGU 여행,스포츠,연예
-2026-12-19 01:58:46,757 [INFO] main —   - [blog3] 금융NEWS
-2026-12-19 01:58:46,760 [INFO] main — 오늘 처리할 발행 예약 편이 없습니다
-2026-12-19 22:52:03,811 [WARNING] dotenv.main — python-dotenv could not parse statement starting at line 34
-2026-12-19 22:52:05,047 [INFO] main — ============================================================
-2026-12-19 22:52:05,047 [INFO] main — [HOGU What?] 블로그 자동화 시작: 2026-12-19 22:52:05
-2026-12-19 22:52:05,048 [INFO] main — ============================================================
-2026-12-19 22:52:05,063 [INFO] keyword_collector — 타 블로그 최근 키워드 17개 중복 방지 코퍼스 합류
-2026-12-19 22:52:05,064 [INFO] keyword_collector — 포스팅 이력 코퍼스: 217개 항목 로드 (blog_id=blog1 중복 방지 기준)
-2026-12-19 22:52:05,068 [INFO] keyword_collector — 행사가 지난 시즌 예약 키워드 36개 제외: ['2026 추석 연휴 볼만한 영화 추천 방법', '10월 신작 드라마 OTT 비교 정리', '2026 가을 드라마 편성표 추천']...
-2026-12-19 22:52:09,468 [INFO] keyword_collector — Naver 실시간 뉴스 헤드라인 수집: 40개
-2026-12-19 22:52:17,245 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-19 22:52:17,256 [INFO] keyword_collector — Naver 뉴스 → 블로그 키워드 변환: 4개
-2026-12-19 22:52:17,256 [INFO] keyword_collector — 네이버 실시간 뉴스 키워드: 4개
-2026-12-19 22:52:17,657 [INFO] keyword_collector — 고CPC 키워드 1개 주입 (blog_id=blog1): ['드라마 OST 저작권 유튜브 사용 가능 여부 직접 확인']
-2026-12-19 22:52:18,077 [INFO] gsc_fetcher — GSC 데이터 수집 완료: 0개 쿼리 / 0개 카테고리
-2026-12-19 22:52:18,077 [INFO] gsc_fetcher — GSC 고성과 카테고리 순위: []
-2026-12-19 22:52:18,078 [INFO] keyword_collector — 시간대 기반 주제 우선순위 적용: morning → travel
-2026-12-19 22:52:18,087 [INFO] keyword_collector — 유사 주제 제외 5개: ['겨울방학 설 연휴 해외여행 저렴하게 예약하는 방법', '메타 AI 비서 뮤즈 활용법과 기존 서비스 비교', '12월 넷플릭스 OTT 신작 추천 총정리', '다낭 여행 유류할증료 인하 시점 저렴하게 가는 법', '제주도 숨겨진 명소 현지인만 아는 곳 솔직 후기']
-2026-12-19 22:52:18,131 [INFO] keyword_collector —   [fallback] 2개: ['속초 여행 겨울에 가면 좋은 이유와 숨은 맛집', '통영 하루 코스 알짜 명소와 숙소 실제 후기']
-2026-12-19 22:52:18,131 [INFO] keyword_collector — 최종 선정 키워드 2개: ['속초 여행 겨울에 가면 좋은 이유와 숨은 맛집', '통영 하루 코스 알짜 명소와 숙소 실제 후기']
-2026-12-19 22:52:18,132 [INFO] main — 수집된 키워드 2개: ['속초 여행 겨울에 가면 좋은 이유와 숨은 맛집', '통영 하루 코스 알짜 명소와 숙소 실제 후기']
-2026-12-19 22:52:18,136 [INFO] main — 자동 시리즈 대기 중 (마지막 시리즈 1일 전, 6일 후 활성화)
-2026-12-19 22:52:18,136 [INFO] main — 단독 포스트 대상 키워드 1개: ['속초 여행 겨울에 가면 좋은 이유와 숨은 맛집']
-2026-12-19 22:52:18,149 [INFO] main — 
-[1/1] 키워드: '속초 여행 겨울에 가면 좋은 이유와 숨은 맛집'
-2026-12-19 22:52:18,149 [INFO] content_generator — 포스트 생성 중: '속초 여행 겨울에 가면 좋은 이유와 숨은 맛집'
-2026-12-19 22:52:25,569 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-19 22:52:25,570 [INFO] research_collector — 검색 의도: 속초를 겨울철에 여행해야 하는 이유와 현지인만 아는 맛집 정보를 찾는 여행 콘텐츠 검색
-2026-12-19 22:52:37,552 [INFO] research_collector — 자료 조사: 8개 수집 (신뢰 도메인 4개) — '속초 여행 겨울에 가면 좋은 이유와 숨은 맛집'
-2026-12-19 22:52:59,278 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-19 22:52:59,279 [INFO] evidence_builder — 자료팩 생성: 사실 8개 — '속초 여행 겨울에 가면 좋은 이유와 숨은 맛집'
-2026-12-19 22:53:15,220 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-19 22:53:15,221 [INFO] source_validator — 출처 검증: 6/8개 통과, 등급 분포 {'A': 3, 'X': 2, 'C': 2, 'B': 1}
-2026-12-19 22:53:15,224 [INFO] evidence_builder — 자료팩: 중요 사실 2개 제외 (A/B 등급 출처 없음)
-2026-12-19 22:53:15,224 [INFO] content_generator —   AI 제공자: CLAUDE (시도 1/3)
-2026-12-19 22:53:15,228 [WARNING] config — anthropic SDK가 'temperature' 인자를 받지 않아 제외하고 재시도합니다
-2026-12-19 22:53:15,666 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-19 22:54:40,797 [INFO] content_generator —   📌 핵심 요약 박스 삽입
-2026-12-19 22:54:41,221 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-19 22:54:51,205 [WARNING] content_generator — 팩트체크 fix가 지시문 형태 — 적용 건너뜀: '평균풍속 등 세부 수치는 자료마다 다를 수 있어 별도 확인이 필요합니다'
-2026-12-19 22:54:51,206 [INFO] content_generator — 팩트체크: 이슈 3건 발견, 2건 자동 수정 적용
-2026-12-19 22:54:51,206 [INFO] content_generator — 이미지 계획 2건 사용: ['winter snow mountain sea korea', 'korean crab stew winter seafood']
-2026-12-19 22:54:51,408 [INFO] image_fetcher — 이미지 수집 성공: 'winter snow mountain sea korea' → 제목='seascape / winter / mountain / snow / oc' (관련성=0.80)
-2026-12-19 22:54:51,564 [INFO] image_fetcher — 이미지 수집 성공: 'korean crab stew winter seafood' → 제목='crab / ghost-crab / sand / beach / shore' (관련성=0.20)
-2026-12-19 22:54:53,530 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-19 22:54:53,531 [INFO] image_fetcher — 이미지 관련성 검증: 1개 제거, 1개 유지
-2026-12-19 22:54:53,598 [WARNING] image_mirror — 이미지 내려받기 실패: https://pixabay.com/get/g6fdbc1ecb8a4efb8b29348ec15c4d77ebf2b00e45efe7 — 429 Client Error: Too Many Requests for url: https://pixabay.com/get/g6fdbc1ecb8a4efb8b29348ec15c4d77ebf2b00e45efe7189c00ac574bdc4b54b3664f65cfe255d64c2c4d4b74b94208c3033fdb225a4e9f775e10cbf3ceb5a2c_1280.jpg
-2026-12-19 22:54:53,599 [INFO] image_fetcher — 만료되는 주소 대신 영구 주소 사용: https://pixabay.com/get/g36af8b7df8d90abe8ba1d6ea20449e7ac735d2d59d294
-2026-12-19 22:54:53,599 [INFO] content_generator — 이미지 1장 수집 완료 (최소 1 / 최대 3)
-2026-12-19 22:54:53,603 [INFO] content_generator — 이미지 1개 본문 삽입 완료
-2026-12-19 22:54:53,605 [INFO] content_generator — 포스트 생성 완료: '속초 겨울여행 이유와 숨은 맛집 정리' (3300자, 이미지 1개)
-2026-12-19 22:54:54,019 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-19 22:55:15,188 [INFO] adsense_validator — AdSense 검증 ✅ [UPLOAD] 점수: 84/100 — '속초 겨울여행 이유와 숨은 맛집 정리'
-2026-12-19 22:55:15,188 [INFO] adsense_validator —   ⚠️ 구조 및 가독성: H2 8개로 구조는 양호하나 날씨 설명 단락 등 500자 이상 긴 단락이 다수 존재
-2026-12-19 22:55:15,188 [INFO] adsense_validator —   ⚠️ 이미지 정책: Pixabay 출처 명시된 이미지는 있으나 alt 텍스트 여부 확인 불가로 보수적 평가
-2026-12-19 22:55:15,188 [INFO] adsense_validator —   ⚠️ AI 생성 의심도: '~후기가 많습니다/평이 많습니다' 식 반복 어미와 이모지 요약박스 등 전형적 AI 포맷 패턴 존재
-2026-12-19 22:55:15,192 [INFO] internal_linker — 내부 링크 후보 5개 발견
-2026-12-19 22:55:15,194 [INFO] internal_linker —   [1/5] '여행지' -> https://www.hoguwhat.com/2026/12/100.html
-2026-12-19 22:55:15,200 [INFO] internal_linker — 내부 링크 1개 삽입 완료
-2026-12-19 22:55:15,200 [INFO] main —   제목: 속초 겨울여행 이유와 숨은 맛집 정리
-2026-12-19 22:55:15,200 [INFO] main —   이미지: 1개 삽입
-2026-12-19 22:55:15,200 [INFO] main —   글자 수: 3300자
-2026-12-19 22:55:15,200 [WARNING] main —   ⚠️ 팩트체크 이슈 1건을 고치지 못했습니다 — pending 저장: '속초 겨울여행 이유와 숨은 맛집 정리'
-2026-12-19 22:55:15,200 [WARNING] main —      자료팩에 없는 구체적 발표 날짜로 검증 불가능한 정보; 자료팩에 없는 수치로 검증 불가능한 통계; 자료팩에는 강수량 합계가 1407로만 명시되어 있어 소수점 수치는 검증 불가능
-2026-12-19 22:55:15,225 [INFO] dashboard_exporter —   검토 대기 저장: 속초 겨울여행 이유와 숨은 맛집 정리 (14894자 HTML)
-2026-12-19 22:55:15,253 [INFO] pending_store — 검토 대기 저장: 목록 49건 / 보관 203건 / 본문 49건
-2026-12-19 22:55:15,253 [INFO] dashboard_exporter — 검토 대기 포스트 저장 완료: 1개 추가 (총 252개)
-2026-12-19 22:55:15,254 [INFO] main — 
-============================================================
-2026-12-19 22:55:15,254 [INFO] main — [HOGU What?] 완료: 성공 1개 / 실패 0개
-2026-12-19 22:55:15,254 [INFO] main — ============================================================
-2026-12-19 22:55:15,273 [INFO] dashboard_exporter — 실행 이력 저장 완료 (총 171개)
-2026-12-19 22:55:15,280 [INFO] dashboard_exporter — 분석 필드 유지: 94/122개 (등급·조회수·수익)
-2026-12-19 22:55:15,294 [INFO] dashboard_exporter —   시리즈: 50개 내보내기 완료
-2026-12-19 22:55:15,305 [INFO] dashboard_exporter —   SNS 데이터: 50개 내보내기 완료
-2026-12-19 22:55:15,956 [INFO] gsc_fetcher — GSC 데이터 수집 완료: 0개 쿼리 / 0개 카테고리
-2026-12-19 22:55:16,390 [INFO] gsc_fetcher — GSC 데이터 수집 완료: 0개 쿼리 / 0개 카테고리
-2026-12-19 22:55:16,392 [INFO] gsc_fetcher — GSC 대시보드 데이터 저장: /home/runner/work/cli/cli/blog-automation/../docs/data/gsc.json
-2026-12-19 22:55:16,394 [INFO] dashboard_exporter —   학습 이력: 13주 내보내기 완료
-2026-12-19 22:55:16,396 [INFO] dashboard_exporter —   수리 이력: 50건 내보내기 완료
-2026-12-19 22:55:16,408 [INFO] post_manager —   포스트 레지스트리: 전체 300개 (게시 224 / 실패 0 / 대기 63)
-2026-12-19 22:55:16,408 [INFO] dashboard_exporter — 대시보드 데이터 내보내기 완료 → /home/runner/work/cli/cli/blog-automation/../docs/data
-2026-12-19 22:55:16,408 [INFO] dashboard_exporter —   포스트: 122개 / 실행 이력: 120개 / 블로그: 3개
-2026-12-19 22:55:16,409 [INFO] main — 대시보드 데이터 업데이트 완료
-2026-12-19 22:55:16,410 [WARNING] main — ============================================================
-2026-12-19 22:55:16,410 [WARNING] main — ⚠️ 게시 0건 — 생성은 됐지만 1건 모두 검토 대기로 빠졌습니다
-2026-12-19 22:55:16,422 [WARNING] main —    보류 사유: 사유 미기록 188건 · 팩트체크 미수정 40건 · 근거 없는 경험 주장 3건
-2026-12-19 22:55:16,422 [WARNING] main —    품질 게이트가 의도대로 막은 것입니다 — 대시보드 검토 대기에서 확인하세요
-2026-12-19 22:55:16,422 [WARNING] main — ============================================================
-2026-12-19 22:55:59,904 [WARNING] dotenv.main — python-dotenv could not parse statement starting at line 34
-2026-12-19 22:56:00,938 [INFO] main — ============================================================
-2026-12-19 22:56:00,938 [INFO] main — [HOGU 여행,스포츠,연예] 블로그 자동화 시작: 2026-12-19 22:56:00
-2026-12-19 22:56:00,938 [INFO] main — ============================================================
-2026-12-19 22:56:00,951 [INFO] keyword_collector — 타 블로그 최근 키워드 12개 중복 방지 코퍼스 합류
-2026-12-19 22:56:00,951 [INFO] keyword_collector — 포스팅 이력 코퍼스: 208개 항목 로드 (blog_id=blog2 중복 방지 기준)
 2026-12-19 22:56:00,966 [INFO] keyword_collector — 행사가 지난 시즌 예약 키워드 36개 제외: ['2026 추석 연휴 볼만한 영화 추천 방법', '10월 신작 드라마 OTT 비교 정리', '2026 가을 드라마 편성표 추천']...
 2026-12-19 22:56:06,787 [INFO] keyword_collector — Naver 실시간 뉴스 헤드라인 수집: 60개
 2026-12-19 22:56:11,687 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
@@ -608,3 +498,44 @@
 2026-12-20 22:43:34,952 [WARNING] main —    보류 사유: 사유 미기록 190건 · 팩트체크 미수정 42건 · 근거 없는 경험 주장 3건
 2026-12-20 22:43:34,952 [WARNING] main —    품질 게이트가 의도대로 막은 것입니다 — 대시보드 검토 대기에서 확인하세요
 2026-12-20 22:43:34,952 [WARNING] main — ============================================================
+2026-12-20 22:44:24,556 [WARNING] dotenv.main — python-dotenv could not parse statement starting at line 34
+2026-12-20 22:44:25,893 [INFO] main — ============================================================
+2026-12-20 22:44:25,893 [INFO] main — [HOGU 여행,스포츠,연예] 블로그 자동화 시작: 2026-12-20 22:44:25
+2026-12-20 22:44:25,893 [INFO] main — ============================================================
+2026-12-20 22:44:25,909 [INFO] keyword_collector — 타 블로그 최근 키워드 16개 중복 방지 코퍼스 합류
+2026-12-20 22:44:25,909 [INFO] keyword_collector — 포스팅 이력 코퍼스: 209개 항목 로드 (blog_id=blog2 중복 방지 기준)
+2026-12-20 22:44:25,942 [INFO] keyword_collector — 행사가 지난 시즌 예약 키워드 36개 제외: ['2026 추석 연휴 볼만한 영화 추천 방법', '10월 신작 드라마 OTT 비교 정리', '2026 가을 드라마 편성표 추천']...
+2026-12-20 22:44:32,201 [INFO] keyword_collector — Naver 실시간 뉴스 헤드라인 수집: 60개
+2026-12-20 22:44:40,042 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-20 22:44:40,052 [INFO] keyword_collector — Naver 뉴스 → 블로그 키워드 변환: 4개
+2026-12-20 22:44:40,052 [INFO] keyword_collector — 네이버 실시간 뉴스 키워드: 4개
+2026-12-20 22:44:40,830 [INFO] gsc_fetcher — GSC 데이터 수집 완료: 0개 쿼리 / 0개 카테고리
+2026-12-20 22:44:40,831 [INFO] gsc_fetcher — GSC 고성과 카테고리 순위: []
+2026-12-20 22:44:40,832 [INFO] keyword_collector — 시간대 기반 주제 우선순위 적용: morning → travel
+2026-12-20 22:44:40,848 [INFO] keyword_collector — 최근 사용 제외 1개: ['골프 커뮤니티 앱 추천 및 비교 2026']
+2026-12-20 22:44:40,848 [INFO] keyword_collector — 유사 주제 제외 14개: ['호텔 AI 컨시어지 서비스 트렌드와 활용법', '연말 대형마트 특가 장보기 리스트 비교', '제주도 여행 현지인처럼 즐기는 방법 솔직 후기', '부산 1박2일 혼자 여행 현실 비용 공개', '강원도 캠핑 처음 해봤을 때 몰랐던 것들']
+2026-12-20 22:44:40,852 [WARNING] keyword_collector — 선정 키워드 부족 (0/2) — 유사도 기준 완화하여 재시도
+2026-12-20 22:44:40,869 [WARNING] keyword_collector — 선정 키워드 여전히 부족 (0/2) — 이전 사용 키워드 일부 허용
+2026-12-20 22:44:40,880 [WARNING] keyword_collector — 공개 글과 겹치지 않는 후보가 모자랍니다 (0/2) — 겹치는 주제는 발행하지 않습니다
+2026-12-20 22:44:40,881 [INFO] keyword_collector — 최종 선정 키워드 0개: []
+2026-12-20 22:44:40,881 [INFO] main — 수집된 키워드 0개: []
+2026-12-20 22:44:40,886 [INFO] main — 자동 시리즈 대기 중 (마지막 시리즈 5일 전, 2일 후 활성화)
+2026-12-20 22:44:40,886 [INFO] main — 단독 포스트 대상 키워드 0개: []
+2026-12-20 22:44:40,898 [INFO] main — 
+============================================================
+2026-12-20 22:44:40,898 [INFO] main — [HOGU 여행,스포츠,연예] 완료: 성공 0개 / 실패 0개
+2026-12-20 22:44:40,898 [INFO] main — ============================================================
+2026-12-20 22:44:40,917 [INFO] dashboard_exporter — 실행 이력 저장 완료 (총 178개)
+2026-12-20 22:44:40,927 [INFO] dashboard_exporter — 분석 필드 유지: 94/126개 (등급·조회수·수익)
+2026-12-20 22:44:40,942 [INFO] dashboard_exporter —   시리즈: 50개 내보내기 완료
+2026-12-20 22:44:40,954 [INFO] dashboard_exporter —   SNS 데이터: 50개 내보내기 완료
+2026-12-20 22:44:41,326 [INFO] gsc_fetcher — GSC 데이터 수집 완료: 0개 쿼리 / 0개 카테고리
+2026-12-20 22:44:41,633 [INFO] gsc_fetcher — GSC 데이터 수집 완료: 0개 쿼리 / 0개 카테고리
+2026-12-20 22:44:41,634 [INFO] gsc_fetcher — GSC 대시보드 데이터 저장: /home/runner/work/cli/cli/blog-automation/../docs/data/gsc.json
+2026-12-20 22:44:41,637 [INFO] dashboard_exporter —   학습 이력: 14주 내보내기 완료
+2026-12-20 22:44:41,639 [INFO] dashboard_exporter —   수리 이력: 50건 내보내기 완료
+2026-12-20 22:44:41,654 [INFO] post_manager —   포스트 레지스트리: 전체 300개 (게시 221 / 실패 0 / 대기 67)
+2026-12-20 22:44:41,654 [INFO] dashboard_exporter — 대시보드 데이터 내보내기 완료 → /home/runner/work/cli/cli/blog-automation/../docs/data
+2026-12-20 22:44:41,654 [INFO] dashboard_exporter —   포스트: 126개 / 실행 이력: 120개 / 블로그: 3개
+2026-12-20 22:44:41,655 [INFO] main — 대시보드 데이터 업데이트 완료
+2026-12-20 22:44:41,656 [INFO] main — 발행 시도 없음 — 처리할 키워드가 없었습니다

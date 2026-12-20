@@ -172,3 +172,18 @@
 2026-12-14 04:50:06,608 [INFO] weekly_learning — ============================================================
 2026-12-14 04:50:06,608 [INFO] weekly_learning — 주간 점검 완료 | 건강점수: 52 | 이슈: 2건 | 자동적용: 0건
 2026-12-14 04:50:06,608 [INFO] weekly_learning — ============================================================
+2026-12-20 18:09:14,854 [INFO] weekly_learning — ============================================================
+2026-12-20 18:09:14,854 [INFO] weekly_learning — 주간 시스템 점검 시작
+2026-12-20 18:09:14,854 [INFO] weekly_learning — ============================================================
+2026-12-20 18:09:14,863 [INFO] weekly_learning — 분석 대상: 지난 7일 39회 실행
+2026-12-20 18:09:14,863 [INFO] weekly_learning — 집계: 포스트 36개 생성 / 12개 게시 / 오류율 2.8% / 검토대기율 66.7%
+2026-12-20 18:09:14,863 [WARNING] weekly_learning —   ⚠️  검토 대기 전환율 66.7% — 분량/AdSense 점수 미달 글이 다수
+2026-12-20 18:09:14,863 [WARNING] weekly_learning —   ⚠️  검토 대기율 상승 추세: 45.5% → 66.7%
+2026-12-20 18:09:14,863 [INFO] weekly_learning — Claude AI 분석 중…
+2026-12-20 18:09:35,769 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-20 18:09:35,779 [ERROR] weekly_learning — AI 분석 실패: Unterminated string starting at: line 26 column 21 (char 1689)
+2026-12-20 18:09:35,781 [INFO] weekly_learning — 학습 이력 저장 완료 (총 14주)
+2026-12-20 18:09:35,784 [INFO] weekly_learning — 대시보드 내보내기 완료 → /home/runner/work/cli/cli/blog-automation/../docs/data/learning.json
+2026-12-20 18:09:35,784 [INFO] weekly_learning — ============================================================
+2026-12-20 18:09:35,784 [INFO] weekly_learning — 주간 점검 완료 | 건강점수: N/A | 이슈: 2건 | 자동적용: 0건
+2026-12-20 18:09:35,784 [INFO] weekly_learning — ============================================================

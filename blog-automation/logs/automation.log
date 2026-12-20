@@ -1,99 +1,3 @@
-2026-12-19 01:09:51,350 [INFO] dashboard_exporter — 실행 이력 저장 완료 (총 169개)
-2026-12-19 01:09:51,360 [INFO] dashboard_exporter — 분석 필드 유지: 94/120개 (등급·조회수·수익)
-2026-12-19 01:09:51,378 [INFO] dashboard_exporter —   시리즈: 50개 내보내기 완료
-2026-12-19 01:09:51,392 [INFO] dashboard_exporter —   SNS 데이터: 50개 내보내기 완료
-2026-12-19 01:09:51,876 [INFO] gsc_fetcher — GSC 데이터 수집 완료: 0개 쿼리 / 0개 카테고리
-2026-12-19 01:09:52,323 [INFO] gsc_fetcher — GSC 데이터 수집 완료: 0개 쿼리 / 0개 카테고리
-2026-12-19 01:09:52,325 [INFO] gsc_fetcher — GSC 대시보드 데이터 저장: /home/runner/work/cli/cli/blog-automation/../docs/data/gsc.json
-2026-12-19 01:09:52,327 [INFO] dashboard_exporter —   학습 이력: 13주 내보내기 완료
-2026-12-19 01:09:52,330 [INFO] dashboard_exporter —   수리 이력: 50건 내보내기 완료
-2026-12-19 01:09:52,347 [INFO] post_manager —   포스트 레지스트리: 전체 300개 (게시 226 / 실패 0 / 대기 61)
-2026-12-19 01:09:52,347 [INFO] dashboard_exporter — 대시보드 데이터 내보내기 완료 → /home/runner/work/cli/cli/blog-automation/../docs/data
-2026-12-19 01:09:52,348 [INFO] dashboard_exporter —   포스트: 120개 / 실행 이력: 120개 / 블로그: 3개
-2026-12-19 01:09:52,348 [INFO] main — 대시보드 데이터 업데이트 완료
-2026-12-19 01:09:52,349 [INFO] main — 발행 요약: 게시 1건 / 검토 대기 0건 / 실패 0건
-2026-12-19 01:10:47,218 [WARNING] dotenv.main — python-dotenv could not parse statement starting at line 34
-2026-12-19 01:10:48,376 [INFO] main — ============================================================
-2026-12-19 01:10:48,377 [INFO] main — [HOGU 여행,스포츠,연예] 블로그 자동화 시작: 2026-12-19 01:10:48
-2026-12-19 01:10:48,377 [INFO] main — ============================================================
-2026-12-19 01:10:48,395 [INFO] keyword_collector — 타 블로그 최근 키워드 18개 중복 방지 코퍼스 합류
-2026-12-19 01:10:48,395 [INFO] keyword_collector — 포스팅 이력 코퍼스: 218개 항목 로드 (blog_id=blog2 중복 방지 기준)
-2026-12-19 01:10:48,458 [INFO] keyword_collector — 행사가 지난 시즌 예약 키워드 36개 제외: ['2026 추석 연휴 볼만한 영화 추천 방법', '10월 신작 드라마 OTT 비교 정리', '2026 가을 드라마 편성표 추천']...
-2026-12-19 01:10:54,219 [INFO] keyword_collector — Naver 실시간 뉴스 헤드라인 수집: 60개
-2026-12-19 01:11:00,509 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-19 01:11:00,521 [INFO] keyword_collector — Naver 뉴스 → 블로그 키워드 변환: 4개
-2026-12-19 01:11:00,522 [INFO] keyword_collector — 네이버 실시간 뉴스 키워드: 4개
-2026-12-19 01:11:01,347 [INFO] gsc_fetcher — GSC 데이터 수집 완료: 0개 쿼리 / 0개 카테고리
-2026-12-19 01:11:01,348 [INFO] gsc_fetcher — GSC 고성과 카테고리 순위: []
-2026-12-19 01:11:01,349 [INFO] keyword_collector — 시간대 기반 주제 우선순위 적용: morning → travel
-2026-12-19 01:11:01,373 [INFO] keyword_collector — 유사 주제 제외 16개: ['겨울 골프장 라운딩 꿀팁과 단풍 명소 코스 추천', '연말 대형마트 세일 알뜰 쇼핑 리스트 2026', '호텔 AI 컨시어지 서비스 도입 현황과 활용법 정리', '제주도 여행 현지인처럼 즐기는 방법 솔직 후기', '부산 1박2일 혼자 여행 현실 비용 공개']
-2026-12-19 01:11:01,379 [WARNING] keyword_collector — 선정 키워드 부족 (0/2) — 유사도 기준 완화하여 재시도
-2026-12-19 01:11:01,402 [WARNING] keyword_collector — 선정 키워드 여전히 부족 (0/2) — 이전 사용 키워드 일부 허용
-2026-12-19 01:11:01,417 [WARNING] keyword_collector — 공개 글과 겹치지 않는 후보가 모자랍니다 (1/2) — 겹치는 주제는 발행하지 않습니다
-2026-12-19 01:11:01,419 [INFO] keyword_collector —   [fallback] 1개: ['서울 근교 드라이브 코스 직접 가본 솔직 평가']
-2026-12-19 01:11:01,419 [INFO] keyword_collector — 최종 선정 키워드 1개: ['서울 근교 드라이브 코스 직접 가본 솔직 평가']
-2026-12-19 01:11:01,419 [INFO] main — 수집된 키워드 1개: ['서울 근교 드라이브 코스 직접 가본 솔직 평가']
-2026-12-19 01:11:01,424 [INFO] main — 자동 시리즈 대기 중 (마지막 시리즈 3일 전, 4일 후 활성화)
-2026-12-19 01:11:01,424 [INFO] main — 단독 포스트 대상 키워드 1개: ['서울 근교 드라이브 코스 직접 가본 솔직 평가']
-2026-12-19 01:11:01,438 [INFO] main — 
-[1/1] 키워드: '서울 근교 드라이브 코스 직접 가본 솔직 평가'
-2026-12-19 01:11:01,438 [INFO] content_generator — 포스트 생성 중: '서울 근교 드라이브 코스 직접 가본 솔직 평가'
-2026-12-19 01:11:06,612 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-19 01:11:06,613 [INFO] research_collector — 검색 의도: 서울 근교에서 직접 다녀온 드라이브 코스에 대한 실제 경험 기반의 솔직한 후기와 추천 정보를 찾고자 함
-2026-12-19 01:11:21,922 [INFO] research_collector — 자료 조사: 8개 수집 (신뢰 도메인 6개) — '서울 근교 드라이브 코스 직접 가본 솔직 평가'
-2026-12-19 01:11:34,342 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-19 01:11:34,343 [INFO] evidence_builder — 자료팩 생성: 사실 5개 — '서울 근교 드라이브 코스 직접 가본 솔직 평가'
-2026-12-19 01:11:43,535 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-19 01:11:43,536 [INFO] source_validator — 출처 검증: 3/5개 통과, 등급 분포 {'B': 3, 'X': 2}
-2026-12-19 01:11:43,538 [INFO] content_generator —   AI 제공자: CLAUDE (시도 1/3)
-2026-12-19 01:11:43,543 [WARNING] config — anthropic SDK가 'temperature' 인자를 받지 않아 제외하고 재시도합니다
-2026-12-19 01:11:44,293 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-19 01:12:49,626 [INFO] content_generator —   📌 핵심 요약 박스 삽입
-2026-12-19 01:12:49,627 [WARNING] content_generator — 제목 정책 위반(['경험 주장: 솔직 후기']) — 재작성 요청 1/3
-2026-12-19 01:12:51,628 [INFO] content_generator —   AI 제공자: CLAUDE (시도 2/3)
-2026-12-19 01:12:51,628 [WARNING] config — anthropic SDK가 'temperature' 인자를 받지 않아 제외하고 재시도합니다
-2026-12-19 01:12:52,345 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-19 01:14:08,926 [INFO] content_generator —   📌 핵심 요약 박스 삽입
-2026-12-19 01:14:09,748 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-19 01:14:17,232 [INFO] content_generator — 팩트체크: 이슈 2건 발견, 1건 자동 수정 적용
-2026-12-19 01:14:17,233 [INFO] content_generator — 이미지 계획 3건 사용: ['forest road reservoir drive', 'arboretum entrance forest trail', 'rural road car driving sign']
-2026-12-19 01:14:17,428 [INFO] image_fetcher — 이미지 수집 성공: 'forest road reservoir drive' → 제목='road / winding road / forest / nature / ' (관련성=0.50)
-2026-12-19 01:14:17,770 [INFO] image_fetcher — 이미지 수집 성공: 'arboretum entrance forest trail' → 제목='boat / river / motorboat / boat trip / p' (관련성=0.25)
-2026-12-19 01:14:18,004 [INFO] image_fetcher — 이미지 수집 성공: 'rural road car driving sign' → 제목='suv / four-wheel-drive / vehicle / car /' (관련성=0.60)
-2026-12-19 01:14:20,208 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-19 01:14:20,209 [INFO] image_fetcher — 이미지 관련성 검증: 1개 제거, 2개 유지
-2026-12-19 01:14:20,663 [INFO] image_mirror — 🖼️ 이미지 자체 호스팅 2장 (docs/images)
-2026-12-19 01:14:20,663 [INFO] content_generator — 이미지 2장 수집 완료 (최소 1 / 최대 3)
-2026-12-19 01:14:20,674 [INFO] content_generator — 이미지 2개 본문 삽입 완료
-2026-12-19 01:14:20,675 [INFO] content_generator — 포스트 생성 완료: '서울 근교 드라이브 코스 후기 종합, 포천 국립수목원길 체크리스트' (3241자, 이미지 2개)
-2026-12-19 01:14:21,057 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-19 01:14:42,703 [WARNING] config — 응답이 max_tokens로 잘림 — 이어쓰기 요청
-2026-12-19 01:14:43,170 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-19 01:14:44,627 [INFO] adsense_validator — AdSense 검증 ✅ [UPLOAD] 점수: 84/100 — '서울 근교 드라이브 코스 후기 종합, 포천 국립수목원길 체크리스'
-2026-12-19 01:14:44,627 [INFO] adsense_validator —   ⚠️ 구조 및 가독성: H2 7개로 구조는 양호하나 일부 단락(아쉬운 점, 이동시간 섹션)이 500자 이상으로 다소 길다
-2026-12-19 01:14:44,627 [INFO] adsense_validator —   ⚠️ 이미지 정책: Pixabay 라이선스 이미지로 저작권 위반은 없으나 alt 텍스트 명시 없어 warn
-2026-12-19 01:14:44,627 [INFO] adsense_validator —   ⚠️ AI 생성 의심도: 📌/💡 두 개의 핵심요약 박스가 내용상 거의 중복되어 기계적 패턴으로 비칠 소지
-2026-12-19 01:14:44,631 [INFO] internal_linker — 내부 링크 후보 5개 발견
-2026-12-19 01:14:44,633 [INFO] internal_linker —   [1/5] '후기와' -> https://hogugolfntraval.blogspot.com/2026/11/blog-post_24.ht
-2026-12-19 01:14:44,638 [INFO] internal_linker — 내부 링크 1개 삽입 완료
-2026-12-19 01:14:44,638 [INFO] main —   제목: 서울 근교 드라이브 코스 후기 종합, 포천 국립수목원길 체크리스트
-2026-12-19 01:14:44,638 [INFO] main —   이미지: 2개 삽입
-2026-12-19 01:14:44,638 [INFO] main —   글자 수: 3241자
-2026-12-19 01:14:44,638 [WARNING] main —   ⚠️ 팩트체크 이슈 1건을 고치지 못했습니다 — pending 저장: '서울 근교 드라이브 코스 후기 종합, 포천 국립수목원길 체크리스트'
-2026-12-19 01:14:44,638 [WARNING] main —      제목은 직접 방문 체험을 주장하지만 본문은 '공개된 후기와 자료를 종합'했다고 밝혀 1인칭 체험 주장과 모순; 자료팩에 없는 구체적 기사명과 날짜로, 검증 불가능한 출처 명시
-2026-12-19 01:14:44,666 [INFO] dashboard_exporter —   검토 대기 저장: 서울 근교 드라이브 코스 후기 종합, 포천 국립수목원길 체크리스트 (10300자 HTML)
-2026-12-19 01:14:44,699 [INFO] pending_store — 검토 대기 저장: 목록 48건 / 보관 203건 / 본문 48건
-2026-12-19 01:14:44,699 [INFO] dashboard_exporter — 검토 대기 포스트 저장 완료: 1개 추가 (총 251개)
-2026-12-19 01:14:44,700 [INFO] main — 
-============================================================
-2026-12-19 01:14:44,700 [INFO] main — [HOGU 여행,스포츠,연예] 완료: 성공 1개 / 실패 0개
-2026-12-19 01:14:44,700 [INFO] main — ============================================================
-2026-12-19 01:14:44,723 [INFO] dashboard_exporter — 실행 이력 저장 완료 (총 170개)
-2026-12-19 01:14:44,734 [INFO] dashboard_exporter — 분석 필드 유지: 94/121개 (등급·조회수·수익)
-2026-12-19 01:14:44,751 [INFO] dashboard_exporter —   시리즈: 50개 내보내기 완료
-2026-12-19 01:14:44,765 [INFO] dashboard_exporter —   SNS 데이터: 50개 내보내기 완료
-2026-12-19 01:14:45,173 [INFO] gsc_fetcher — GSC 데이터 수집 완료: 0개 쿼리 / 0개 카테고리
-2026-12-19 01:14:45,556 [INFO] gsc_fetcher — GSC 데이터 수집 완료: 0개 쿼리 / 0개 카테고리
 2026-12-19 01:14:45,557 [INFO] gsc_fetcher — GSC 대시보드 데이터 저장: /home/runner/work/cli/cli/blog-automation/../docs/data/gsc.json
 2026-12-19 01:14:45,561 [INFO] dashboard_exporter —   학습 이력: 13주 내보내기 완료
 2026-12-19 01:14:45,564 [INFO] dashboard_exporter —   수리 이력: 50건 내보내기 완료
@@ -594,3 +498,113 @@
 2026-12-20 01:47:13,358 [INFO] main —   - [blog2] HOGU 여행,스포츠,연예
 2026-12-20 01:47:13,358 [INFO] main —   - [blog3] 금융NEWS
 2026-12-20 01:47:13,364 [INFO] main — 오늘 처리할 발행 예약 편이 없습니다
+2026-12-20 22:38:53,555 [WARNING] dotenv.main — python-dotenv could not parse statement starting at line 34
+2026-12-20 22:38:55,020 [INFO] main — ============================================================
+2026-12-20 22:38:55,020 [INFO] main — [HOGU What?] 블로그 자동화 시작: 2026-12-20 22:38:55
+2026-12-20 22:38:55,020 [INFO] main — ============================================================
+2026-12-20 22:38:55,039 [INFO] keyword_collector — 타 블로그 최근 키워드 17개 중복 방지 코퍼스 합류
+2026-12-20 22:38:55,040 [INFO] keyword_collector — 포스팅 이력 코퍼스: 220개 항목 로드 (blog_id=blog1 중복 방지 기준)
+2026-12-20 22:38:55,052 [INFO] keyword_collector — 행사가 지난 시즌 예약 키워드 36개 제외: ['2026 추석 연휴 볼만한 영화 추천 방법', '10월 신작 드라마 OTT 비교 정리', '2026 가을 드라마 편성표 추천']...
+2026-12-20 22:38:59,660 [INFO] keyword_collector — Naver 실시간 뉴스 헤드라인 수집: 40개
+2026-12-20 22:39:03,443 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-20 22:39:03,458 [INFO] keyword_collector — Naver 뉴스 → 블로그 키워드 변환: 4개
+2026-12-20 22:39:03,459 [INFO] keyword_collector — 네이버 실시간 뉴스 키워드: 4개
+2026-12-20 22:39:03,919 [INFO] keyword_collector — 고CPC 키워드 1개 주입 (blog_id=blog1): ['해외여행 실비보험 필요한지 직접 비교해봤더니']
+2026-12-20 22:39:04,354 [INFO] gsc_fetcher — GSC 데이터 수집 완료: 0개 쿼리 / 0개 카테고리
+2026-12-20 22:39:04,355 [INFO] gsc_fetcher — GSC 고성과 카테고리 순위: []
+2026-12-20 22:39:04,356 [INFO] keyword_collector — 시간대 기반 주제 우선순위 적용: morning → travel
+2026-12-20 22:39:04,367 [INFO] keyword_collector — 유사 주제 제외 5개: ['겨울방학 스키 온천 여행지 추천 2026', '설 연휴 해외여행 얼리버드 항공권 예약 꿀팁', '다낭 여행 유류할증료 인하 시점 저렴하게 가는 법', '12월 넷플릭스 OTT 볼만한 콘텐츠 추천', '제주도 숨겨진 명소 현지인만 아는 곳 솔직 후기']
+2026-12-20 22:39:04,369 [INFO] keyword_collector —   [high_cpc] 1개: ['해외여행 실비보험 필요한지 직접 비교해봤더니']
+2026-12-20 22:39:04,369 [INFO] keyword_collector —   [fallback] 1개: ['인천 차이나타운 맛집과 볼거리 직접 다녀온 솔직 평가']
+2026-12-20 22:39:04,369 [INFO] keyword_collector — 최종 선정 키워드 2개: ['해외여행 실비보험 필요한지 직접 비교해봤더니', '인천 차이나타운 맛집과 볼거리 직접 다녀온 솔직 평가']
+2026-12-20 22:39:04,369 [INFO] main — 수집된 키워드 2개: ['해외여행 실비보험 필요한지 직접 비교해봤더니', '인천 차이나타운 맛집과 볼거리 직접 다녀온 솔직 평가']
+2026-12-20 22:39:04,375 [INFO] main — 자동 시리즈 대기 중 (마지막 시리즈 1일 전, 6일 후 활성화)
+2026-12-20 22:39:04,375 [INFO] main — 단독 포스트 대상 키워드 1개: ['해외여행 실비보험 필요한지 직접 비교해봤더니']
+2026-12-20 22:39:04,391 [INFO] main — 
+[1/1] 키워드: '해외여행 실비보험 필요한지 직접 비교해봤더니'
+2026-12-20 22:39:04,391 [INFO] content_generator — 포스트 생성 중: '해외여행 실비보험 필요한지 직접 비교해봤더니'
+2026-12-20 22:39:14,024 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-20 22:39:14,025 [INFO] research_collector — 검색 의도: 해외여행 시 기존 실비보험만으로 충분한지, 별도의 해외여행자보험이 필요한지 비교 판단하려는 의도
+2026-12-20 22:39:34,854 [INFO] research_collector — 자료 조사: 8개 수집 (신뢰 도메인 3개) — '해외여행 실비보험 필요한지 직접 비교해봤더니'
+2026-12-20 22:39:46,998 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-20 22:39:47,000 [INFO] evidence_builder — 자료팩 생성: 사실 6개 — '해외여행 실비보험 필요한지 직접 비교해봤더니'
+2026-12-20 22:39:59,588 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-20 22:39:59,589 [INFO] source_validator — 출처 검증: 5/6개 통과, 등급 분포 {'D': 1, 'C': 3, 'X': 1, 'B': 1}
+2026-12-20 22:39:59,591 [INFO] evidence_builder — 자료팩: 중요 사실 2개 제외 (A/B 등급 출처 없음)
+2026-12-20 22:39:59,591 [INFO] content_generator —   AI 제공자: CLAUDE (시도 1/3)
+2026-12-20 22:39:59,596 [WARNING] config — anthropic SDK가 'temperature' 인자를 받지 않아 제외하고 재시도합니다
+2026-12-20 22:40:00,527 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-20 22:41:05,214 [INFO] content_generator —   📌 핵심 요약 박스 삽입
+2026-12-20 22:41:06,082 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-20 22:41:11,565 [INFO] content_generator — 팩트체크: 이슈 3건 발견, 3건 자동 수정 적용
+2026-12-20 22:41:11,565 [INFO] content_generator — 이미지 계획 2건 사용: ['traveler checking insurance document airport', 'insurance comparison documents desk']
+2026-12-20 22:41:11,918 [INFO] image_fetcher — 이미지 수집 성공: 'traveler checking insurance document airport' → 제목='boarding-pass / passport / airport / tra' (관련성=0.60)
+2026-12-20 22:41:12,235 [INFO] image_fetcher — 이미지 수집 성공: 'insurance comparison documents desk' → 제목='calculator / finance / accounting / tax ' (관련성=0.25)
+2026-12-20 22:41:13,616 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-20 22:41:13,961 [INFO] image_mirror — 🖼️ 이미지 자체 호스팅 2장 (docs/images)
+2026-12-20 22:41:13,961 [INFO] content_generator — 이미지 2장 수집 완료 (최소 1 / 최대 3)
+2026-12-20 22:41:13,970 [INFO] content_generator — 이미지 2개 본문 삽입 완료
+2026-12-20 22:41:13,973 [INFO] content_generator — 포스트 생성 완료: '해외여행 실손보험 필요한지 비교 정리' (2786자, 이미지 2개)
+2026-12-20 22:41:14,293 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-20 22:41:31,500 [INFO] adsense_validator — AdSense 검증 ✅ [UPLOAD] 점수: 84/100 — '해외여행 실손보험 필요한지 비교 정리'
+2026-12-20 22:41:31,501 [INFO] adsense_validator —   ⚠️ E-E-A-T 신뢰도: 출처 4개 포함되었으나 본문에 기관명·시점 없이 '공개된 자료/관련 보도'로만 모호하게 인용됨
+2026-12-20 22:41:31,501 [INFO] adsense_validator —   ⚠️ 이미지 정책: Pixabay 라이선스 이미지로 저작권 위반은 없으나 정책상 기본값 warn 적용
+2026-12-20 22:41:31,501 [INFO] adsense_validator —   ⚠️ AI 생성 의심도: '공개된 자료에 따르면', '정리하면' 등 반복적 정형 문구와 리스트화 패턴이 다수 확인됨
+2026-12-20 22:41:31,505 [INFO] internal_linker — 내부 링크 후보 5개 발견
+2026-12-20 22:41:31,512 [INFO] internal_linker —   [1/5] '항공권' -> https://www.hoguwhat.com/2026/12/2026_0348778457.html
+2026-12-20 22:41:31,515 [INFO] internal_linker —   [2/5] '항공권' -> https://www.hoguwhat.com/2026/12/blog-post_15.html
+2026-12-20 22:41:31,517 [INFO] internal_linker —   [3/5] '항공권' -> https://www.hoguwhat.com/2026/12/blog-post_09.html
+2026-12-20 22:41:31,517 [INFO] internal_linker — 내부 링크 3개 삽입 완료
+2026-12-20 22:41:31,517 [INFO] main —   제목: 해외여행 실손보험 필요한지 비교 정리
+2026-12-20 22:41:31,517 [INFO] main —   이미지: 2개 삽입
+2026-12-20 22:41:31,517 [INFO] main —   글자 수: 2786자
+2026-12-20 22:41:31,827 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-20 22:41:48,146 [INFO] adsense_validator — AdSense 검증 ⚠️ [REVIEW] 점수: 79/100 — '해외여행 실손보험 필요한지 비교 정리'
+2026-12-20 22:41:48,146 [INFO] adsense_validator —   ⚠️ 원본성 및 품질: 2786자로 분량은 충분하나, 구체적 보험사명·수치·날짜 없이 공개 자료를 재구성한 수준이라 독창적 깊이는 부족
+2026-12-20 22:41:48,146 [INFO] adsense_validator —   ⚠️ E-E-A-T 신뢰도: '공개된 자료', '관련 보도'처럼 출처가 모호해 기관명·시점이 본문에 명확히 드러나지 않음
+2026-12-20 22:41:48,146 [INFO] adsense_validator —   ⚠️ 이미지 정책: Pixabay 라이선스 이미지 사용되었으나 정책상 기본 warn 처리
+2026-12-20 22:41:48,146 [INFO] adsense_validator —   ⚠️ AI 생성 의심도: '관련 자료에 따르면', '정리하면' 등 전형적 AI 요약 문구와 반복적 격식체 패턴 존재
+2026-12-20 22:41:48,146 [WARNING] main —   ⚠️ AdSense 기준 미달 (점수: 79/100, 권장: review) — 자동 수정 시도
+2026-12-20 22:41:48,146 [WARNING] main —      🟡 [원본성 및 품질] 2786자로 분량은 충분하나, 구체적 보험사명·수치·날짜 없이 공개 자료를 재구성한 수준이라 독창적 깊이는 부족
+2026-12-20 22:41:48,146 [WARNING] main —      🟡 [E-E-A-T 신뢰도] '공개된 자료', '관련 보도'처럼 출처가 모호해 기관명·시점이 본문에 명확히 드러나지 않음
+2026-12-20 22:41:48,146 [WARNING] main —      🟡 [이미지 정책] Pixabay 라이선스 이미지 사용되었으나 정책상 기본 warn 처리
+2026-12-20 22:41:48,146 [INFO] adsense_validator — AdSense 자동 수정 시작 — 점수: 79/100, fail: 0개, warn: 4개
+2026-12-20 22:41:48,155 [WARNING] dotenv.main — python-dotenv could not parse statement starting at line 34
+2026-12-20 22:41:48,162 [INFO] adsense_validator —   🖼️ alt 재작성 → "해외여행 실손보험 필요한지 비교 정리 관련 이미지" (캡션 포함)
+2026-12-20 22:41:48,162 [INFO] adsense_validator —   🖼️ 출처 표기 동기화 2건
+2026-12-20 22:41:48,665 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-20 22:43:19,303 [INFO] adsense_validator — 자동 수정 완료 — 글자 수: 2786자 → 4038자 (+1252자)
+2026-12-20 22:43:19,303 [INFO] main —   🔧 자동 수정 완료 — 재검증 시작
+2026-12-20 22:43:19,722 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-20 22:43:34,075 [INFO] adsense_validator — AdSense 검증 ⚠️ [REVIEW] 점수: 79/100 — '해외여행 실손보험 필요한지 비교 정리'
+2026-12-20 22:43:34,075 [INFO] adsense_validator —   ⚠️ SEO 최적화: 키워드('실비보험 필요한지 직접 비교해봤더니')와 제목('실손보험 필요한지 비교 정리') 표현이 다소 불일치
+2026-12-20 22:43:34,075 [INFO] adsense_validator —   ⚠️ 구조 및 가독성: H2 7개로 구조는 양호하나 일부 단락(특히 보장 비교 설명부)이 500자 이상으로 길게 이어짐
+2026-12-20 22:43:34,075 [INFO] adsense_validator —   ⚠️ 이미지 정책: 이미지 캡션에 '예시 이미지, 실제와 무관' 명시는 있으나 출처·저작권 불명확하여 주의 필요
+2026-12-20 22:43:34,075 [INFO] adsense_validator —   ⚠️ AI 생성 의심도: '요약하자면', '그렇다고 ~의미는 아닙니다' 등 자동요약·격식체 패턴이 일부 반복됨
+2026-12-20 22:43:34,075 [WARNING] main —   ⚠️ 자동 수정 후에도 기준 미달 (점수: 79/100) — pending 저장
+2026-12-20 22:43:34,076 [WARNING] main —   ⚠️ AdSense 기준 미달 — pending 저장: '해외여행 실손보험 필요한지 비교 정리' (점수: 79/100, 권장: review)
+2026-12-20 22:43:34,104 [INFO] dashboard_exporter —   검토 대기 저장: 해외여행 실손보험 필요한지 비교 정리 (16204자 HTML)
+2026-12-20 22:43:34,143 [INFO] pending_store — 검토 대기 저장: 목록 53건 / 보관 203건 / 본문 53건
+2026-12-20 22:43:34,143 [INFO] dashboard_exporter — 검토 대기 포스트 저장 완료: 1개 추가 (총 256개)
+2026-12-20 22:43:34,144 [INFO] main — 
+============================================================
+2026-12-20 22:43:34,144 [INFO] main — [HOGU What?] 완료: 성공 1개 / 실패 0개
+2026-12-20 22:43:34,144 [INFO] main — ============================================================
+2026-12-20 22:43:34,170 [INFO] dashboard_exporter — 실행 이력 저장 완료 (총 177개)
+2026-12-20 22:43:34,180 [INFO] dashboard_exporter — 분석 필드 유지: 94/126개 (등급·조회수·수익)
+2026-12-20 22:43:34,197 [INFO] dashboard_exporter —   시리즈: 50개 내보내기 완료
+2026-12-20 22:43:34,211 [INFO] dashboard_exporter —   SNS 데이터: 50개 내보내기 완료
+2026-12-20 22:43:34,596 [INFO] gsc_fetcher — GSC 데이터 수집 완료: 0개 쿼리 / 0개 카테고리
+2026-12-20 22:43:34,914 [INFO] gsc_fetcher — GSC 데이터 수집 완료: 0개 쿼리 / 0개 카테고리
+2026-12-20 22:43:34,915 [INFO] gsc_fetcher — GSC 대시보드 데이터 저장: /home/runner/work/cli/cli/blog-automation/../docs/data/gsc.json
+2026-12-20 22:43:34,918 [INFO] dashboard_exporter —   학습 이력: 14주 내보내기 완료
+2026-12-20 22:43:34,922 [INFO] dashboard_exporter —   수리 이력: 50건 내보내기 완료
+2026-12-20 22:43:34,936 [INFO] post_manager —   포스트 레지스트리: 전체 300개 (게시 221 / 실패 0 / 대기 67)
+2026-12-20 22:43:34,937 [INFO] dashboard_exporter — 대시보드 데이터 내보내기 완료 → /home/runner/work/cli/cli/blog-automation/../docs/data
+2026-12-20 22:43:34,937 [INFO] dashboard_exporter —   포스트: 126개 / 실행 이력: 120개 / 블로그: 3개
+2026-12-20 22:43:34,937 [INFO] main — 대시보드 데이터 업데이트 완료
+2026-12-20 22:43:34,938 [WARNING] main — ============================================================
+2026-12-20 22:43:34,939 [WARNING] main — ⚠️ 게시 0건 — 생성은 됐지만 1건 모두 검토 대기로 빠졌습니다
+2026-12-20 22:43:34,952 [WARNING] main —    보류 사유: 사유 미기록 190건 · 팩트체크 미수정 42건 · 근거 없는 경험 주장 3건
+2026-12-20 22:43:34,952 [WARNING] main —    품질 게이트가 의도대로 막은 것입니다 — 대시보드 검토 대기에서 확인하세요
+2026-12-20 22:43:34,952 [WARNING] main — ============================================================

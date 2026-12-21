@@ -64,6 +64,9 @@ KNOWN_UNDISPLAYED = {
     "silent_failures.json": "운영 감시(ops-watch) 결과 — 문제가 있으면 Actions 오류 표시로 알림, 패널 없음",
     "link_policy.json": "운영 감시(ops-watch)의 제휴 링크 규칙 점검 보고서 — 아직 패널 없음",
     "cross_blog_dups.json": "운영 감시(ops-watch)의 블로그 간 중복 주제 보고서 — 아직 패널 없음",
+    # 2026-12-11 PR #132(AIOPS-245)로 ops-watch가 만들기 시작했는데 이 목록에 빠져,
+    # 파일이 latest에 처음 커밋된 뒤부터 이 테스트가 latest에서도 실패합니다.
+    "weekly_brief_watch.json": "운영 감시(ops-watch)의 주간 브리프 자동 복구 기록 — 실패 시 Actions 경고로 알림, 패널 없음",
 }
 
 

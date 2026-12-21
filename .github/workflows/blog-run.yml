@@ -211,11 +211,6 @@ jobs:
           BLOG_NAME="${{ secrets.BLOG_NAME }}"
           # 스케줄은 발행 계획의 편수를, 수동 실행은 입력값을 씁니다
           POSTS_PER_RUN="${{ (github.event_name == 'schedule' || inputs.trigger_source == 'external_schedule') && needs.rotation.outputs.blog1 || (inputs.posts_per_run || '1') }}"
-          # 사람이 고른 글 구조 (auto면 키워드로 자동 판정 — 인자 생략)
-          TYPE_ARG=""
-          if [ -n "${{ inputs.article_type }}" ] && [ "${{ inputs.article_type }}" != "auto" ]; then
-            TYPE_ARG="--article-type ${{ inputs.article_type }}"
-          fi
           POST_STATUS="${{ (inputs.mode == 'draft') && 'draft' || 'live' }}"
           BLOG_LANGUAGE=ko
           TREND_COUNTRY=KR
@@ -239,6 +234,13 @@ jobs:
           KEYWORD="${{ inputs.keyword }}"
           SERIES_COUNT="${{ inputs.series_count || '4' }}"
           BLOG_ARG="--blog blog1"
+          # 사람이 고른 글 구조 (auto면 키워드로 자동 판정 — 인자 생략)
+          # .env heredoc 안에 두면 쉘이 실행하지 않아 이 값이 늘 비었고,
+          # python-dotenv가 'line 34' 파싱 경고를 남겼습니다(PR #108과 같은 원인).
+          TYPE_ARG=""
+          if [ -n "${{ inputs.article_type }}" ] && [ "${{ inputs.article_type }}" != "auto" ]; then
+            TYPE_ARG="--article-type ${{ inputs.article_type }}"
+          fi
 
           if [ "$MODE" = "retry" ]; then
             echo "=== blog1 재시도 모드 ==="
@@ -500,11 +502,6 @@ jobs:
           BLOG_NAME="${{ secrets.BLOG_NAME }}"
           # 스케줄은 발행 계획의 편수를, 수동 실행은 입력값을 씁니다
           POSTS_PER_RUN="${{ (github.event_name == 'schedule' || inputs.trigger_source == 'external_schedule') && needs.rotation.outputs.blog2 || (inputs.posts_per_run || '1') }}"
-          # 사람이 고른 글 구조 (auto면 키워드로 자동 판정 — 인자 생략)
-          TYPE_ARG=""
-          if [ -n "${{ inputs.article_type }}" ] && [ "${{ inputs.article_type }}" != "auto" ]; then
-            TYPE_ARG="--article-type ${{ inputs.article_type }}"
-          fi
           POST_STATUS="${{ (inputs.mode == 'draft') && 'draft' || 'live' }}"
           BLOG_LANGUAGE=ko
           TREND_COUNTRY=KR
@@ -528,6 +525,13 @@ jobs:
           KEYWORD="${{ inputs.keyword }}"
           SERIES_COUNT="${{ inputs.series_count || '4' }}"
           BLOG_ARG="--blog blog2"
+          # 사람이 고른 글 구조 (auto면 키워드로 자동 판정 — 인자 생략)
+          # .env heredoc 안에 두면 쉘이 실행하지 않아 이 값이 늘 비었고,
+          # python-dotenv가 'line 34' 파싱 경고를 남겼습니다(PR #108과 같은 원인).
+          TYPE_ARG=""
+          if [ -n "${{ inputs.article_type }}" ] && [ "${{ inputs.article_type }}" != "auto" ]; then
+            TYPE_ARG="--article-type ${{ inputs.article_type }}"
+          fi
 
           if [ "$MODE" = "retry" ]; then
             echo "=== blog2 재시도 모드 ==="
@@ -774,11 +778,6 @@ jobs:
           BLOG_NAME="${{ secrets.BLOG_NAME }}"
           # 스케줄은 발행 계획의 편수를, 수동 실행은 입력값을 씁니다
           POSTS_PER_RUN="${{ (github.event_name == 'schedule' || inputs.trigger_source == 'external_schedule') && needs.rotation.outputs.blog3 || (inputs.posts_per_run || '1') }}"
-          # 사람이 고른 글 구조 (auto면 키워드로 자동 판정 — 인자 생략)
-          TYPE_ARG=""
-          if [ -n "${{ inputs.article_type }}" ] && [ "${{ inputs.article_type }}" != "auto" ]; then
-            TYPE_ARG="--article-type ${{ inputs.article_type }}"
-          fi
           POST_STATUS="${{ (inputs.mode == 'draft') && 'draft' || 'live' }}"
           BLOG_LANGUAGE=ko
           TREND_COUNTRY=KR
@@ -802,6 +801,13 @@ jobs:
           KEYWORD="${{ inputs.keyword }}"
           SERIES_COUNT="${{ inputs.series_count || '4' }}"
           BLOG_ARG="--blog blog3"
+          # 사람이 고른 글 구조 (auto면 키워드로 자동 판정 — 인자 생략)
+          # .env heredoc 안에 두면 쉘이 실행하지 않아 이 값이 늘 비었고,
+          # python-dotenv가 'line 34' 파싱 경고를 남겼습니다(PR #108과 같은 원인).
+          TYPE_ARG=""
+          if [ -n "${{ inputs.article_type }}" ] && [ "${{ inputs.article_type }}" != "auto" ]; then
+            TYPE_ARG="--article-type ${{ inputs.article_type }}"
+          fi
 
           if [ "$MODE" = "retry" ]; then
             echo "=== blog3 재시도 모드 ==="

@@ -181,7 +181,22 @@ def _verify_claims_with_claude(facts: list[dict], pages: dict[str, dict]) -> lis
         s, e = raw.find("{"), raw.rfind("}")
         if s == -1 or e <= s:
             return []
-        results = json.loads(raw[s:e + 1]).get("results", [])
+        blob = raw[s:e + 1]
+        try:
+            data = json.loads(blob)
+        except json.JSONDecodeError as exc:
+            # 2026-12-16·18·21: 응답 JSON의 쉼표 하나가 빠져 대조 전체가 버려졌고,
+            # 그 회차 사실 6개가 대조 없이 '통과'로 넘어갔습니다. 다른 응답 파싱과
+            # 같은 json_repair로 한 번 복구해 봅니다.
+            try:
+                from json_repair import repair_json
+                data = repair_json(blob, return_objects=True)
+                logger.warning(f"주장-출처 대조 JSON 복구 후 파싱 ({exc})")
+            except Exception:
+                raise exc
+        if isinstance(data, list):  # 복구 결과가 [객체, ...]로 올 때
+            data = next((d for d in data if isinstance(d, dict) and "results" in d), {})
+        results = data.get("results", []) if isinstance(data, dict) else []
         return [r for r in results if isinstance(r, dict) and "index" in r]
     except Exception as exc:
         logger.warning(f"주장-출처 대조 실패: {exc}")
@@ -239,8 +254,12 @@ def validate_pack(pack: dict) -> dict:
     graded = {}
     for f in facts:
         graded[f["grade"]] = graded.get(f["grade"], 0) + 1
+    # '통과'에 내용 대조를 못 한 사실(supported=None)이 섞여 있으면 따로 밝힙니다.
+    # 대조가 통째로 실패한 회차도 '6/6개 통과'로만 찍혀 정상처럼 보였습니다.
+    unchecked = sum(1 for f in facts if f["verified"] and f.get("supported") is None)
     logger.info(
-        f"출처 검증: {sum(1 for f in facts if f['verified'])}/{len(facts)}개 통과, "
+        f"출처 검증: {sum(1 for f in facts if f['verified'])}/{len(facts)}개 통과"
+        f"{f' (그중 내용 대조 못 함 {unchecked}개)' if unchecked else ''}, "
         f"등급 분포 {graded}"
     )
     return pack

@@ -24,6 +24,40 @@ from search_intent import detect_intent, intent_prompt_block
 from snippet_optimizer import ensure_summary_box, snippet_prompt_block
 
 logger = logging.getLogger(__name__)
+
+
+_WEEKDAYS_KO = "월화수목금토일"
+
+
+def _date_context_ko(now=None, days: int = 21) -> str:
+    """오늘 날짜(한국 시간)와 요일, 앞으로 며칠의 요일표, 다가오는 1월 1일 요일.
+
+    2026-12-21: blog2 '새해맞이 명소' 글이 2027년 1월 1일을 틀린 요일로 적어
+    팩트체크에 걸려 검토 대기로 빠졌습니다. 글쓰기 프롬프트에는 날짜만 있고
+    요일이 없어서 모델이 요일을 짐작했습니다. 실행기는 UTC라 한국 날짜와
+    하루 어긋나는 시간대도 있어 한국 시간으로 맞춥니다.
+    """
+    from datetime import datetime as _d, timedelta as _td
+    if now is None:
+        try:
+            from zoneinfo import ZoneInfo
+            now = _d.now(ZoneInfo("Asia/Seoul"))
+        except Exception:  # pragma: no cover
+            now = _d.utcnow() + _td(hours=9)
+
+    def _fmt(d) -> str:
+        return f"{d.month}/{d.day}({_WEEKDAYS_KO[d.weekday()]})"
+
+    upcoming = " ".join(_fmt(now + _td(days=i)) for i in range(1, days + 1))
+    ny = now.replace(year=now.year + 1, month=1, day=1)
+    return (
+        f"현재 날짜: {now.year}년 {now.month:02d}월 {now.day:02d}일 "
+        f"({_WEEKDAYS_KO[now.weekday()]}요일, 한국 시간). "
+        f"앞으로의 요일: {upcoming}. "
+        f"다가오는 새해 첫날: {ny.year}년 1월 1일({_WEEKDAYS_KO[ny.weekday()]}요일). "
+        "요일은 이 표로만 쓰고, 표에 없는 날짜의 요일은 쓰지 마세요."
+    )
+
 _client: anthropic.Anthropic | None = None
 _openai_client = None  # openai.OpenAI 인스턴스 (지연 초기화)
 
@@ -2600,7 +2634,7 @@ def generate_series_post(keyword: str, traffic: str = "N/A", series_context: dic
             blog_lang = (blog_config or {}).get("language", BLOG_LANGUAGE)
             if is_blog1:
                 _sys = (
-                    f"현재 날짜: {_now.strftime('%Y년 %m월 %d일')}. "
+                    f"{_date_context_ko()} "
                     "당신은 관심 주제를 깊이 조사하고 공부해서 솔직하게 정리해 올리는 블로거입니다. 하지 않은 경험을 한 것처럼 쓰지 않습니다. "
                     "구글 애드센스 정책을 완전히 준수하며, AI가 쓴 것처럼 보이지 않는 자연스러운 한국어 문체로 작성합니다. "
                     "독자에게 실질적인 도움이 되는 정보를 제공하는 것이 최우선입니다. "
@@ -2608,7 +2642,7 @@ def generate_series_post(keyword: str, traffic: str = "N/A", series_context: dic
                 )
             elif blog_lang == "ko":
                 _sys = (
-                    f"현재 날짜: {_now.strftime('%Y년 %m월 %d일')}. "
+                    f"{_date_context_ko()} "
                     "당신은 신뢰할 수 있는 정보를 조사·정리해 솔직하게 글을 쓰는 블로거입니다. 하지 않은 경험을 한 것처럼 쓰지 않습니다. "
                     "AI가 쓴 것처럼 보이지 않게, 사람 냄새 나는 자연스러운 한국어 블로그 글을 씁니다. "
                     "JSON만 응답하세요."
@@ -2807,9 +2841,6 @@ def _fact_check_content(post_data: dict, keyword: str, evidence_pack: dict | Non
             post_data["fact_check"] = {"checked": False, "reason": "too_short"}
             return
 
-        from datetime import datetime as _dt
-        today = _dt.now().strftime("%Y년 %m월 %d일")
-
         # 실제 경험 자료가 있으면 그 범위 내 경험담은 허용, 없으면 체험 주장도 검사 대상
         exp = _match_experience(keyword)
         post_data["experience_used"] = bool(exp)
@@ -2843,7 +2874,7 @@ def _fact_check_content(post_data: dict, keyword: str, evidence_pack: dict | Non
             max_tokens=4000,
             max_continues=1,
             system=(
-                f"현재 날짜: {today}. 당신은 블로그 글의 팩트체커입니다. "
+                f"{_date_context_ko()} 당신은 블로그 글의 팩트체커입니다. "
                 "본문에서 사실 오류 가능성이 높은 주장만 찾으세요: "
                 "①검증 불가능한 구체적 수치·통계(예: '국민 67%가'), ②잘못된 날짜/연도, "
                 "③존재하지 않는 제도·기관·상품명, ④과장된 단정(예: '무조건', '100%'), "
@@ -3055,7 +3086,7 @@ def generate_post(keyword: str, traffic: str = "N/A", blog_config: dict | None =
             blog_lang = (blog_config or {}).get("language", BLOG_LANGUAGE)
             if is_blog1:
                 _sys = (
-                    f"현재 날짜: {_now.strftime('%Y년 %m월 %d일')}. "
+                    f"{_date_context_ko()} "
                     "당신은 관심 주제를 깊이 조사하고 공부해서 솔직하게 정리해 올리는 블로거입니다. 하지 않은 경험을 한 것처럼 쓰지 않습니다. "
                     "구글 애드센스 정책을 완전히 준수하며, AI가 쓴 것처럼 보이지 않는 자연스러운 한국어 문체로 작성합니다. "
                     "독자에게 실질적인 도움이 되는 정보를 제공하는 것이 최우선입니다. "
@@ -3063,7 +3094,7 @@ def generate_post(keyword: str, traffic: str = "N/A", blog_config: dict | None =
                 )
             elif blog_lang == "ko":
                 _sys = (
-                    f"현재 날짜: {_now.strftime('%Y년 %m월 %d일')}. "
+                    f"{_date_context_ko()} "
                     "당신은 신뢰할 수 있는 정보를 조사·정리해 솔직하게 글을 쓰는 블로거입니다. 하지 않은 경험을 한 것처럼 쓰지 않습니다. "
                     "AI가 쓴 것처럼 보이지 않게, 사람 냄새 나는 자연스러운 한국어 블로그 글을 씁니다. "
                     "지식 학습 시점 이후의 사건은 '최근 동향에 따르면' 등으로 처리하세요. "

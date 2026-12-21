@@ -589,7 +589,12 @@ def run_once(
             time.sleep(2)
 
     logger.info("\n" + "=" * 60)
-    logger.info(f"{blog_label}완료: 성공 {success_count}개 / 실패 {fail_count}개")
+    # success_count에는 검토 대기(pending) 저장도 들어 있어 '성공 1개'가
+    # 실제로는 게시 0건인 회차가 많았습니다(blog2 12/16·12/18·12/21). 나눠 적습니다.
+    logger.info(
+        f"{blog_label}완료: 게시 {blogger_count}개 / 검토 대기 {max(0, success_count - blogger_count)}개 "
+        f"/ 실패 {fail_count}개"
+    )
     logger.info("=" * 60)
 
     # 대시보드 데이터 업데이트

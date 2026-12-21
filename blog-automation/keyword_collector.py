@@ -47,6 +47,26 @@ _REUSE_AFTER_DAYS = 30
 # 유사도 판단 단어 겹침 임계값 (0~1)
 _SIMILARITY_THRESHOLD = 0.55
 
+# 후보가 바닥났을 때 Claude로 새 키워드를 받아 보충할지 (2026-12-21, blog2 게시 0건).
+# 끄려면 KEYWORD_REFILL_ON_EXHAUST=0.
+_REFILL_ON_EXHAUST = os.getenv("KEYWORD_REFILL_ON_EXHAUST", "1").strip() not in ("0", "false", "False", "")
+
+
+def _is_experience_keyword(keyword: str) -> bool:
+    """키워드 자체가 '지어낸 경험 주장' 제목인지 (title_policy와 같은 기준).
+
+    2026-12-19·21: blog2가 '서울 근교 드라이브 코스 직접 가본 솔직 평가',
+    '한 해 마무리 여행지 솔직 비교' 같은 키워드를 골랐습니다. 제목 정책은 글을
+    다 쓴 뒤에야 걸러서, 재작성·검토 대기로 한 회차를 통째로 날렸습니다.
+    blog1도 같은 날 시즌 예약 키워드 '연말 결산 재테크 방법 직접 해봤다'를
+    후보로 올렸습니다. 고르는 단계에서 같은 규칙으로 미리 뺍니다.
+    """
+    try:
+        from title_policy import check_title
+    except Exception:  # pragma: no cover — 모듈이 없으면 걸러내지 않음
+        return False
+    return any(v.startswith("경험 주장") for v in check_title(keyword))
+
 # 폴백 키워드 — 2026년 기준, 포괄적 키워드 대신 뾰족한 닌치·경험 기반 주제 중심
 # E-E-A-T 전략: "직접 해본 사람 입장", "남들이 안 다루는 구체적 각도"
 _FALLBACK_KEYWORDS_KR = [
@@ -947,6 +967,7 @@ def _claude_ai_keywords(
     language: str = "ko",
     count: int = 10,
     topics: list[str] | None = None,
+    avoid: list[str] | None = None,
 ) -> list[str]:
     """Claude API로 현재 트렌드 기반 키워드를 생성합니다 (Google Trends 결과 부족 시 2순위).
     topics 목록이 있으면 해당 주제에 특화된 키워드를 생성합니다.
@@ -962,6 +983,12 @@ def _claude_ai_keywords(
         topic_hint = ""
         if topics:
             topic_hint = f"\n\n⚠️ 반드시 다음 주제 카테고리 내에서만 생성: {', '.join(topics)}"
+        # 이미 다룬 주제를 알려 주지 않으면 같은 주제를 다시 내놓아 유사도 필터에 전부 걸립니다.
+        if avoid:
+            recent = [a for a in avoid if a][-30:]
+            topic_hint += "\n\n이미 다룬 주제 (겹치지 않게, 다른 각도·다른 대상으로):\n" + "\n".join(
+                f"- {a}" for a in recent
+            )
 
         if language == "ko":
             date_str = now.strftime("%Y년 %m월 %d일")
@@ -1369,6 +1396,7 @@ def get_trending_keywords(
     result: list[str] = []
     rejected_similar: list[str] = []
     rejected_used: list[str] = []
+    rejected_experience: list[str] = []
 
     # 이번 회차 선정 키워드도 코퍼스에 누적 (선정된 것끼리도 중복 방지)
     session_corpus = list(post_corpus)
@@ -1382,6 +1410,11 @@ def get_trending_keywords(
         # 30일 이내 사용 키워드 제외
         if kw in active_used_set:
             rejected_used.append(kw)
+            continue
+
+        # 경험 주장형 키워드 제외 (제목 정책과 같은 기준을 선정 단계에서)
+        if _is_experience_keyword(kw):
+            rejected_experience.append(kw)
             continue
 
         # 포스팅 이력 + 이번 회차 선정 키워드와 유사도 비교
@@ -1400,6 +1433,8 @@ def get_trending_keywords(
         logger.info(f"최근 사용 제외 {len(rejected_used)}개: {rejected_used[:5]}")
     if rejected_similar:
         logger.info(f"유사 주제 제외 {len(rejected_similar)}개: {rejected_similar[:5]}")
+    if rejected_experience:
+        logger.info(f"경험 주장형 키워드 제외 {len(rejected_experience)}개: {rejected_experience[:5]}")
 
     # 그래도 부족하면 유사도 기준을 낮춰서 재시도 (유사도 검사는 완화된 임계값으로 재실행)
     # 아래 대체 경로에서도 공개 중인 글과 겹치는 후보는 기본 기준으로 계속 제외합니다.
@@ -1411,6 +1446,8 @@ def get_trending_keywords(
         for kw in candidates:
             kw = kw.strip()
             if not kw or kw in result_set or kw in active_used_set:
+                continue
+            if _is_experience_keyword(kw):
                 continue
             if _is_too_similar(kw, relaxed_corpus, threshold=0.6):  # 완화된 기준 0.6 (기본 0.55보다 높음)
                 continue
@@ -1429,12 +1466,45 @@ def get_trending_keywords(
             kw = kw.strip()
             if not kw or kw in result_set:
                 continue
+            if _is_experience_keyword(kw):
+                continue
             if _is_too_similar(kw, live_corpus + result):
                 continue
             result.append(kw)
             result_set.add(kw)
             if len(result) >= count:
                 break
+
+    # 후보 고갈 보충 (2026-12-21)
+    # blog2는 12/17~12/20 다섯 회차가 '최종 선정 키워드 0개'로 끝났습니다.
+    # 후보가 15개 남짓(실시간 4 + 고정 목록)뿐인데 전부 최근 글과 비슷하거나
+    # 이미 쓴 것이었습니다. Claude 키워드 생성(2순위)은 필터 *전* 후보가
+    # 적을 때만 돌아서, 필터 *후* 0개가 되는 경우엔 한 번도 불리지 않았습니다.
+    # 이미 다룬 주제를 알려 주고 새 키워드를 받아, 같은 필터를 모두 거칩니다.
+    if len(result) < count and _REFILL_ON_EXHAUST:
+        need = count - len(result)
+        fresh = _claude_ai_keywords(
+            language, max(6, need * 4), topics=topics,
+            avoid=post_corpus[-30:] + result,
+        )
+        refill_corpus = list(session_corpus) + [kw for kw in result if kw not in session_corpus]
+        added: list[str] = []
+        for kw in fresh:
+            kw = kw.strip()
+            if not kw or kw in result_set or kw in active_used_set:
+                continue
+            if _is_experience_keyword(kw):
+                continue
+            if _is_too_similar(kw, refill_corpus) or _is_too_similar(kw, live_corpus):
+                continue
+            keyword_sources.setdefault(kw, "claude_refill")
+            result.append(kw)
+            result_set.add(kw)
+            refill_corpus.append(kw)
+            added.append(kw)
+            if len(result) >= count:
+                break
+        logger.info(f"후보 고갈 보충: 새 키워드 {len(fresh)}개 중 {len(added)}개 선정 {added}")
 
     if len(result) < count:
         logger.warning(

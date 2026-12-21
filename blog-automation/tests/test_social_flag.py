@@ -62,7 +62,7 @@ def test_dashboard_labels_cover_shipped_flags():
         html = f.read()
     block = html[html.index("const FEATURE_LABELS = {"):]
     block = block[:block.index("\n}")]
-    labelled = set(re.findall(r"^\s*([a-z_]+):", block, re.M))
+    labelled = set(re.findall(r"^\s*['\"]?([a-z0-9_]+)['\"]?:", block, re.M))
     for name in feature_flags.load_flags():
         assert name in labelled, f"{name}에 화면 표시용 이름이 없습니다"
 

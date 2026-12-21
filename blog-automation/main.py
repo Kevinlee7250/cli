@@ -66,6 +66,7 @@ from content_generator import generate_post, generate_series_post
 from adsense_validator import validate_adsense
 from blogger_uploader import upload_post
 from experience_gate import hold_reason as experience_hold_reason
+import shop_cta
 from keyword_collector import (
     get_trending_keywords, filter_published_duplicates, _migrate_used_keywords,
 )
@@ -479,7 +480,9 @@ def run_once(
         # ─────────────────────────────────────────────────────────────────────────────
 
         # ── ③.7 경험 주장 게이트 — 마지막으로 글이 바뀐 뒤에 검사합니다 ──────────
-        _hold = experience_hold_reason(post_data, (blog_config or {}).get("id", ""))
+        # 호구와트몰 링크(AIOPS-457): 켜진 블로그만 삽입·확인, 빠지면 보류합니다
+        _hold = (shop_cta.apply(post_data, blog_config)
+                 or experience_hold_reason(post_data, (blog_config or {}).get("id", "")))
         if _hold:
             logger.warning(f"  ⛔ 품질 보류 — pending 저장: '{post_data.get('title', '')}' — {_hold}")
             post_data["status"] = "pending"
@@ -922,7 +925,9 @@ def run_series(
             logger.debug(f"  최종 편집 건너뜀 (무시): {_fe}")
 
         # 경험 주장 게이트 — 걸리면 업로드하지 않고 검토 대기로 보냅니다
-        _hold = experience_hold_reason(post_data, (blog_config or {}).get("id", ""))
+        # 호구와트몰 링크(AIOPS-457): 켜진 블로그만 삽입·확인, 빠지면 보류합니다
+        _hold = (shop_cta.apply(post_data, blog_config)
+                 or experience_hold_reason(post_data, (blog_config or {}).get("id", "")))
         if _hold:
             post_data["pending_reason"] = _hold
         result = "EXPERIENCE_HOLD" if _hold else upload_post(post_data, blog_config)

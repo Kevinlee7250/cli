@@ -13,7 +13,7 @@
       "slot": "morning",
       "cron_utc": "0 22 * * *",
       "cron_kst": "매일 07:00 KST",
-      "description": "블로그 포스트 자동 생성 (오전 슬롯)",
+      "description": "블로그 포스트 자동 생성 (오전 슬롯 · 08·09·10시 KST 재확인 포함, AIOPS-457)",
       "category": "content",
       "priority": 1,
       "enabled": true,
@@ -24,7 +24,7 @@
       "triggers_after": [
         "blog-sitemap.yml"
       ],
-      "cron_count": 1,
+      "cron_count": 4,
       "resumedAt": "2026-10-14",
       "resumedReason": "블로그당 하루 1편으로 발행 재개 (사용자 지시)"
     },

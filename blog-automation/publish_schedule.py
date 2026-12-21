@@ -152,17 +152,66 @@ def remaining_plan(plan: dict[str, int], registry_path: str = REGISTRY_PATH,
     }
 
 
+# ── 1시간 단위 미발행 재확인 (AIOPS-457) ─────────────────────────────────────
+# 07:00 예약이 GitHub에서 빠지거나 늦는 날이 잦아, 08·09·10시에 같은 워크플로를
+# 다시 부릅니다. 이미 발행한 편수는 위 가드가 빼므로 중복 게시는 없습니다.
+# 다만 품질 보류(pending)는 '발행'이 아니라서, 막지 않으면 매시간 새 글을
+# 만들며 API 비용을 씁니다. 그래서 오늘 자동으로 시도한 횟수(발행·보류·건너뜀
+# 모두)가 '계획 + 재시도 한도'에 닿으면 그 블로그는 더 시도하지 않습니다.
+
+def attempts_today(blog_id: str, registry_path: str = REGISTRY_PATH,
+                   now: datetime | None = None) -> int:
+    """오늘(KST) 이 블로그에 자동(source=auto)으로 만든 글 수 — 상태 무관."""
+    with open(registry_path, encoding="utf-8") as f:
+        registry = json.load(f)
+    if not isinstance(registry, list):
+        raise ValueError("발행 원장 형식이 list가 아닙니다")
+
+    today = (now or datetime.now(KST)).astimezone(KST).date()
+    count = 0
+    for post in registry:
+        if post.get("blogId") != blog_id or post.get("source") != "auto":
+            continue
+        stamp = post.get("createdAt") or post.get("publishedAt")
+        if not stamp:
+            continue
+        at = datetime.fromisoformat(stamp.replace("Z", "+00:00"))
+        if at.tzinfo is None:
+            at = at.replace(tzinfo=timezone.utc)
+        if at.astimezone(KST).date() == today:
+            count += 1
+    return count
+
+
+def cap_retries(remaining: dict[str, int], plan: dict[str, int], retry_cap: int,
+                registry_path: str = REGISTRY_PATH,
+                now: datetime | None = None) -> dict[str, int]:
+    """시도 횟수가 계획 + retry_cap 이상인 블로그는 0편으로 내립니다."""
+    out = {}
+    for b, n in remaining.items():
+        if n and attempts_today(b, registry_path, now) >= plan.get(b, 0) + retry_cap:
+            print(f"  {b}: 오늘 시도 한도 도달 — 재시도하지 않습니다 (계획 {plan.get(b, 0)} + 재시도 {retry_cap})")
+            n = 0
+        out[b] = n
+    return out
+
+
 def main() -> int:
     p = argparse.ArgumentParser(description="오늘의 블로그별 발행 계획을 출력합니다")
     p.add_argument("--github-output", action="store_true",
                    help="GITHUB_OUTPUT 형식으로 기록 (워크플로에서 사용)")
     p.add_argument("--subtract-published", action="store_true",
                    help="오늘(KST) 이미 자동 발행한 편수를 뺍니다 (자동 실행 중복 방지)")
+    p.add_argument("--retry-cap", type=int, default=None,
+                   help="오늘 자동 시도가 '계획 + N'편에 닿은 블로그는 건너뜁니다 (AIOPS-457)")
     args = p.parse_args()
 
     plan = plan_for_today()
     if args.subtract_published:
+        full = plan
         plan = remaining_plan(plan)
+        if args.retry_cap is not None:
+            plan = cap_retries(plan, full, args.retry_cap)
     total = sum(plan.values())
     for blog, n in plan.items():
         print(f"  {blog}: {n}편" + (" (오늘 쉼)" if n == 0 else ""))

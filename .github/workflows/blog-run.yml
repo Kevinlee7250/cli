@@ -17,8 +17,15 @@ on:
   # 하루 1회 실행이고 편수는 publish_schedule.json이 정하므로, 세 블로그
   # 모두 0편이면 작업은 전부 건너뜁니다. 멈출 때는 설정값만 0으로
   # 내리면 되고 이 블록은 그대로 둬도 됩니다.
+  # 2026-12-21 (AIOPS-457): 1시간 단위 미발행 재확인. GitHub 예약이 자주 빠지거나
+  # 늦어서 08·09·10시에 다시 부릅니다. 이미 발행한 편수는 빼고(AIOPS-175),
+  # 보류 포함 시도가 '계획 + 2'편에 닿으면 멈춥니다(--retry-cap 2).
+  # 외부 정시 트리거(trigger_source=external_schedule)도 같은 가드를 탑니다.
   schedule:
     - cron: '0 22 * * *'   # 오전 7시 KST (UTC 22:00 전날)
+    - cron: '0 23 * * *'   # 08시 KST 재확인
+    - cron: '0 0 * * *'    # 09시 KST 재확인
+    - cron: '0 1 * * *'    # 10시 KST 재확인
 
   # 수동 실행
   workflow_dispatch:
@@ -143,7 +150,7 @@ jobs:
         working-directory: blog-automation
         # 자동 실행은 오늘 이미 발행한 편수를 뺍니다 — 예약 cron과 외부 트리거가
         # 둘 다 불러도 하루 계획 편수를 넘지 않습니다 (AIOPS-175).
-        run: python publish_schedule.py --github-output ${{ (github.event_name == 'schedule' || inputs.trigger_source == 'external_schedule') && '--subtract-published' || '' }}
+        run: python publish_schedule.py --github-output ${{ (github.event_name == 'schedule' || inputs.trigger_source == 'external_schedule') && '--subtract-published --retry-cap 2' || '' }}
 
   # ────────────────────────────────────────────────────────────
   # Job 1: blog1 게시

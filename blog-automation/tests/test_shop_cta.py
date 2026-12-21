@@ -12,12 +12,18 @@ def _on(monkeypatch, blog_id):
     monkeypatch.setenv(f"FEATURE_SHOP_CTA_{blog_id.upper()}", "true")
 
 
-def test_flags_are_explicitly_off_in_repo():
-    """정의 안 된 스위치는 켜짐으로 읽히므로, 세 블로그 모두 false로 적혀 있어야 합니다."""
+def test_flags_are_explicitly_set_in_repo():
+    """정의 안 된 스위치는 켜짐으로 읽히므로, 세 블로그 값이 모두 true/false로 적혀 있어야 합니다.
+
+    2026-12-21 오너 승인: blog2·blog3만 켜고 blog1은 애드센스 재심사 전까지 끔.
+    """
     from feature_flags import load_flags
     flags = load_flags()
     for b in ("blog1", "blog2", "blog3"):
-        assert flags.get(f"shop_cta_{b}") is False
+        assert isinstance(flags.get(f"shop_cta_{b}"), bool), f"shop_cta_{b}가 명시돼 있지 않습니다"
+    assert flags["shop_cta_blog1"] is False
+    assert flags["shop_cta_blog2"] is True
+    assert flags["shop_cta_blog3"] is True
 
 
 def test_off_blog_is_untouched(monkeypatch):

@@ -1,92 +1,3 @@
-2026-12-20 22:45:27,986 [INFO] keyword_collector — 행사가 지난 시즌 예약 키워드 36개 제외: ['2026 추석 연휴 볼만한 영화 추천 방법', '10월 신작 드라마 OTT 비교 정리', '2026 가을 드라마 편성표 추천']...
-2026-12-20 22:45:32,678 [INFO] keyword_collector — Naver 실시간 뉴스 헤드라인 수집: 40개
-2026-12-20 22:45:39,542 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-20 22:45:39,552 [INFO] keyword_collector — Naver 뉴스 → 블로그 키워드 변환: 4개
-2026-12-20 22:45:39,552 [INFO] keyword_collector — 네이버 실시간 뉴스 키워드: 4개
-2026-12-20 22:45:39,836 [INFO] keyword_collector — 고CPC 키워드 1개 주입 (blog_id=blog3): ['주택담보대출 금리 최저 은행 2026 직접 발품 팔아 비교']
-2026-12-20 22:45:40,194 [INFO] gsc_fetcher — GSC 데이터 수집 완료: 0개 쿼리 / 0개 카테고리
-2026-12-20 22:45:40,195 [INFO] gsc_fetcher — GSC 고성과 카테고리 순위: []
-2026-12-20 22:45:40,202 [INFO] keyword_collector — 유사 주제 제외 1개: ['주택담보대출 금리 최저 은행 2026 직접 발품 팔아 비교']
-2026-12-20 22:45:40,203 [INFO] keyword_collector —   [naver_realtime] 2개: ['2026 산타랠리 코스피 전망과 투자 전략 세우는 법', 'ETF 트렌드 변화 2026 - 반도체 쏠림에서 해외·혼합형 분산투자로 갈아타기']
-2026-12-20 22:45:40,203 [INFO] keyword_collector — 최종 선정 키워드 2개: ['2026 산타랠리 코스피 전망과 투자 전략 세우는 법', 'ETF 트렌드 변화 2026 - 반도체 쏠림에서 해외·혼합형 분산투자로 갈아타기']
-2026-12-20 22:45:40,203 [INFO] main — 수집된 키워드 2개: ['2026 산타랠리 코스피 전망과 투자 전략 세우는 법', 'ETF 트렌드 변화 2026 - 반도체 쏠림에서 해외·혼합형 분산투자로 갈아타기']
-2026-12-20 22:45:40,207 [INFO] main — 자동 시리즈 대기 중 (마지막 시리즈 5일 전, 2일 후 활성화)
-2026-12-20 22:45:40,207 [INFO] main — 단독 포스트 대상 키워드 1개: ['2026 산타랠리 코스피 전망과 투자 전략 세우는 법']
-2026-12-20 22:45:40,218 [INFO] main — 
-[1/1] 키워드: '2026 산타랠리 코스피 전망과 투자 전략 세우는 법'
-2026-12-20 22:45:40,218 [INFO] content_generator — 포스트 생성 중: '2026 산타랠리 코스피 전망과 투자 전략 세우는 법'
-2026-12-20 22:45:46,144 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-20 22:45:46,145 [INFO] research_collector — 검색 의도: 2026년 산타랠리 시기 코스피 전망과 그에 따른 투자 전략을 알고 싶어하는 투자자 대상 정보 탐색
-2026-12-20 22:45:56,811 [INFO] research_collector — 자료 조사: 8개 수집 (신뢰 도메인 8개) — '2026 산타랠리 코스피 전망과 투자 전략 세우는 법'
-2026-12-20 22:46:16,460 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-20 22:46:16,461 [INFO] evidence_builder — 자료팩 생성: 사실 8개 — '2026 산타랠리 코스피 전망과 투자 전략 세우는 법'
-2026-12-20 22:46:44,421 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-20 22:46:44,422 [INFO] source_validator — 출처 검증: 8/8개 통과, 등급 분포 {'B': 7, 'A': 1}
-2026-12-20 22:46:44,424 [INFO] content_generator —   AI 제공자: CLAUDE (시도 1/3)
-2026-12-20 22:46:44,428 [WARNING] config — anthropic SDK가 'temperature' 인자를 받지 않아 제외하고 재시도합니다
-2026-12-20 22:46:44,978 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-20 22:48:00,512 [INFO] content_generator —   📌 핵심 요약 박스 삽입
-2026-12-20 22:48:01,039 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-20 22:48:24,424 [INFO] content_generator — 팩트체크: 이슈 3건 발견, 3건 자동 수정 적용
-2026-12-20 22:48:24,424 [INFO] content_generator — 이미지 계획 3건 사용: ['stock market board year end', 'data center server stock decline', 'steel factory rising chart']
-2026-12-20 22:48:24,701 [INFO] image_fetcher — 이미지 수집 성공: 'stock market board year end' → 제목='stock-market / trading / chart / candles' (관련성=0.40)
-2026-12-20 22:48:24,825 [INFO] image_fetcher — 이미지 수집 성공: 'data center server stock decline' → 제목='server / server-room / data-center / ser' (관련성=0.60)
-2026-12-20 22:48:25,007 [INFO] image_fetcher — 이미지 수집 성공: 'steel factory rising chart' → 제목='graffiti / abandoned / factory / warehou' (관련성=0.50)
-2026-12-20 22:48:25,418 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-20 22:48:25,419 [INFO] image_fetcher — 이미지 관련성 검증: 2개 제거, 1개 유지
-2026-12-20 22:48:25,613 [INFO] image_mirror — 🖼️ 이미지 자체 호스팅 1장 (docs/images)
-2026-12-20 22:48:25,613 [INFO] content_generator — 이미지 1장 수집 완료 (최소 1 / 최대 3)
-2026-12-20 22:48:25,619 [INFO] content_generator — 이미지 1개 본문 삽입 완료
-2026-12-20 22:48:25,620 [INFO] content_generator — 포스트 생성 완료: '2026 산타랠리 코스피 전망, 역대 데이터와 변수로 짚어보기' (3281자, 이미지 1개)
-2026-12-20 22:48:25,994 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-20 22:48:46,364 [INFO] adsense_validator — AdSense 검증 ✅ [UPLOAD] 점수: 95/100 — '2026 산타랠리 코스피 전망, 역대 데이터와 변수로 짚어보기'
-2026-12-20 22:48:46,364 [INFO] adsense_validator —   ⚠️ 이미지 정책: 이미지 1장만 존재하며 Pixabay 출처는 명시됐으나 alt 텍스트 여부가 본문에서 확인되지 않음
-2026-12-20 22:48:46,367 [INFO] internal_linker — 내부 링크 후보 5개 발견
-2026-12-20 22:48:46,369 [INFO] internal_linker —   [1/5] '투자자' -> https://hoguasset.blogspot.com/2026/12/24-7.html
-2026-12-20 22:48:46,371 [INFO] internal_linker —   [2/5] '2026년' -> https://www.hoguwhat.com/2026/12/2026_01862056410.html
-2026-12-20 22:48:46,372 [INFO] internal_linker — 내부 링크 2개 삽입 완료
-2026-12-20 22:48:46,372 [INFO] main —   제목: 2026 산타랠리 코스피 전망, 역대 데이터와 변수로 짚어보기
-2026-12-20 22:48:46,372 [INFO] main —   이미지: 1개 삽입
-2026-12-20 22:48:46,372 [INFO] main —   글자 수: 3281자
-2026-12-20 22:48:46,771 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-20 22:49:05,430 [INFO] adsense_validator — AdSense 검증 ✅ [UPLOAD] 점수: 84/100 — '2026 산타랠리 코스피 전망, 역대 데이터와 변수로 짚어보기'
-2026-12-20 22:49:05,430 [INFO] adsense_validator —   ⚠️ 구조 및 가독성: H2 6개로 구조는 양호하나 도입부 등 500자 이상 단락이 다수 존재
-2026-12-20 22:49:05,430 [INFO] adsense_validator —   ⚠️ 이미지 정책: 이미지 1개만 포함되고 alt텍스트 명시 여부 불명확, Pixabay 출처는 적법하나 수량 부족
-2026-12-20 22:49:05,430 [INFO] adsense_validator —   ⚠️ AI 생성 의심도: 📌핵심요약/💡핵심포인트 박스와 '이처럼' 등 자동요약식 정형 패턴이 관찰됨
-2026-12-20 22:49:05,430 [INFO] main —   ✅ AdSense 검증 통과 (점수: 84/100) — 업로드
-2026-12-20 22:49:05,815 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-20 22:49:44,294 [INFO] final_editor —   ✏️ 제목 최종 교정: '2026 산타랠리 코스피 전망, 역대 데이터와 변수로 짚어보기' → '2026 산타랠리 코스피 전망과 투자 전략 세우는 법 총정리'
-2026-12-20 22:49:44,294 [INFO] final_editor —   ✏️ 메타 설명 교정 (140자)
-2026-12-20 22:49:44,294 [INFO] final_editor —   ✅ 3차 최종 편집 완료 — 제목·메타·슬러그를 SEO 규격에 맞게 정비하고, 표·주의사항·FAQ·작성자 메모·이미지 alt 등 발행 필수 요소를 추가해 복사 후 바로 업로드 가능한 형태로 정리했습니다.
-2026-12-20 22:49:44,394 [INFO] related_posts — 내려간 글 1편을 관련 포스트 후보에서 제외
-2026-12-20 22:49:44,396 [INFO] related_posts — 관련 포스트 3개 섹션 생성
-2026-12-20 22:49:44,396 [INFO] blogger_uploader — ⚠️ 고위험(YMYL) 주제 업로드: '2026 산타랠리 코스피 전망과 투자 전략 세우는 법' — 면책·팩트체크 확인 권장
-2026-12-20 22:49:44,396 [INFO] blogger_uploader — 업로드 대상 블로그: 금융NEWS (blog_id=3612975334194190709)
-2026-12-20 22:49:45,343 [INFO] blogger_uploader — 업로드 성공: https://hoguasset.blogspot.com/2026/12/2026_0480803918.html
-2026-12-20 22:49:45,354 [INFO] main —   ✅ 업로드 성공: https://hoguasset.blogspot.com/2026/12/2026_0480803918.html
-2026-12-20 22:49:45,356 [INFO] main —   📱 소셜 콘텐츠 스위치 꺼짐 — 생성 건너뜀
-2026-12-20 22:49:45,361 [WARNING] dotenv.main — python-dotenv could not parse statement starting at line 34
-2026-12-20 22:49:45,362 [INFO] comment_manager — 
-🌱 씨앗 댓글 작성: '2026 산타랠리 코스피 전망과 투자 전략 세우는 법 총정리'
-2026-12-20 22:49:45,699 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-20 22:49:48,237 [INFO] comment_manager —   생성된 댓글: 개인적으로는 과거 확률 데이터보다 '12월 셋째 주 이후 외국인·기관 수급 흐름'을 체크하는 게 더 유용하더라고요. 특히 연말 배당락일 전후로 ...
-2026-12-20 22:52:48,434 [WARNING] comment_manager —   ⚠️ 댓글 게시 실패 [404]: <!DOCTYPE html>
-<html lang=en>
-  <meta charset=utf-8>
-  <meta name=viewport content="initial-scale=1, minimum-scale=1, width=device-width">
-  <title>Error 404 (Not Found)!!1</title>
-  <style>
-    *{ma — 큐잉
-2026-12-20 22:52:48,435 [INFO] comment_manager —   📥 댓글 큐잉: pending_comments.json (1개)
-2026-12-20 22:52:48,436 [INFO] main — 
-============================================================
-2026-12-20 22:52:48,436 [INFO] main — [금융NEWS] 완료: 성공 1개 / 실패 0개
-2026-12-20 22:52:48,436 [INFO] main — ============================================================
-2026-12-20 22:52:48,452 [INFO] dashboard_exporter — 실행 이력 저장 완료 (총 179개)
-2026-12-20 22:52:48,458 [INFO] dashboard_exporter — 분석 필드 유지: 94/127개 (등급·조회수·수익)
-2026-12-20 22:52:48,472 [INFO] dashboard_exporter —   시리즈: 50개 내보내기 완료
-2026-12-20 22:52:48,482 [INFO] dashboard_exporter —   SNS 데이터: 50개 내보내기 완료
-2026-12-20 22:52:48,842 [INFO] gsc_fetcher — GSC 데이터 수집 완료: 0개 쿼리 / 0개 카테고리
 2026-12-20 22:52:49,216 [INFO] gsc_fetcher — GSC 데이터 수집 완료: 0개 쿼리 / 0개 카테고리
 2026-12-20 22:52:49,217 [INFO] gsc_fetcher — GSC 대시보드 데이터 저장: /home/runner/work/cli/cli/blog-automation/../docs/data/gsc.json
 2026-12-20 22:52:49,219 [INFO] dashboard_exporter —   학습 이력: 14주 내보내기 완료
@@ -587,3 +498,115 @@
 2026-12-21 22:53:56,042 [WARNING] main —    보류 사유: 사유 미기록 190건 · 팩트체크 미수정 45건 · 근거 없는 경험 주장 3건
 2026-12-21 22:53:56,042 [WARNING] main —    품질 게이트가 의도대로 막은 것입니다 — 대시보드 검토 대기에서 확인하세요
 2026-12-21 22:53:56,042 [WARNING] main — ============================================================
+2026-12-22 03:02:55,247 [INFO] main — ============================================================
+2026-12-22 03:02:55,247 [INFO] main — [HOGU 여행,스포츠,연예] 블로그 자동화 시작: 2026-12-22 03:02:55
+2026-12-22 03:02:55,247 [INFO] main — ============================================================
+2026-12-22 03:02:55,262 [INFO] keyword_collector — 타 블로그 최근 키워드 10개 중복 방지 코퍼스 합류
+2026-12-22 03:02:55,262 [INFO] keyword_collector — 포스팅 이력 코퍼스: 197개 항목 로드 (blog_id=blog2 중복 방지 기준)
+2026-12-22 03:02:55,309 [INFO] keyword_collector — 행사가 지난 시즌 예약 키워드 36개 제외: ['2026 추석 연휴 볼만한 영화 추천 방법', '10월 신작 드라마 OTT 비교 정리', '2026 가을 드라마 편성표 추천']...
+2026-12-22 03:02:55,309 [INFO] keyword_collector — 시즌 예약 키워드 4개 로드 (blog=blog2): ['2026 연말 모임 장소 추천 후기', '연말 결산 재테크 저렴하게 하는 법', '2026 새해맞이 명소 직접 다녀온 후기']...
+2026-12-22 03:02:58,932 [INFO] keyword_collector — Naver 실시간 뉴스 헤드라인 수집: 60개
+2026-12-22 03:03:05,479 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-22 03:03:05,488 [INFO] keyword_collector — Naver 뉴스 → 블로그 키워드 변환: 4개
+2026-12-22 03:03:05,488 [INFO] keyword_collector — 네이버 실시간 뉴스 키워드: 4개
+2026-12-22 03:03:06,258 [INFO] gsc_fetcher — GSC 데이터 수집 완료: 0개 쿼리 / 0개 카테고리
+2026-12-22 03:03:06,259 [INFO] gsc_fetcher — GSC 고성과 카테고리 순위: []
+2026-12-22 03:03:06,259 [INFO] keyword_collector — 시간대 기반 주제 우선순위 적용: noon → sports
+2026-12-22 03:03:06,273 [INFO] keyword_collector — 유사 주제 제외 8개: ['삼성 2027년형 AI TV 스포츠 모드 기능 총정리', '손흥민 토트넘 2026 최신 경기 분석과 전망', 'KBO 야구 직관 처음 가는 사람을 위한 준비물', '골프 비기너 첫 필드 나가기 전 준비 체크리스트', '2026 연말 모임 장소 추천 후기']
+2026-12-22 03:03:06,273 [INFO] keyword_collector — 경험 주장형 키워드 제외 1개: ['2026 새해맞이 명소 직접 다녀온 후기']
+2026-12-22 03:03:06,292 [INFO] keyword_collector —   [naver_realtime] 2개: ['가을 골프 여행지 추천과 골프 앱 활용법', '연말 특가 쇼핑 리스트 정리 (이마트·롯데·이케아)']
+2026-12-22 03:03:06,292 [INFO] keyword_collector — 최종 선정 키워드 2개: ['가을 골프 여행지 추천과 골프 앱 활용법', '연말 특가 쇼핑 리스트 정리 (이마트·롯데·이케아)']
+2026-12-22 03:03:06,292 [INFO] main — 수집된 키워드 2개: ['가을 골프 여행지 추천과 골프 앱 활용법', '연말 특가 쇼핑 리스트 정리 (이마트·롯데·이케아)']
+2026-12-22 03:03:06,296 [INFO] main — 자동 시리즈 대기 중 (마지막 시리즈 6일 전, 1일 후 활성화)
+2026-12-22 03:03:06,296 [INFO] main — 단독 포스트 대상 키워드 1개: ['가을 골프 여행지 추천과 골프 앱 활용법']
+2026-12-22 03:03:06,309 [INFO] main — 
+[1/1] 키워드: '가을 골프 여행지 추천과 골프 앱 활용법'
+2026-12-22 03:03:06,309 [INFO] content_generator — 포스트 생성 중: '가을 골프 여행지 추천과 골프 앱 활용법'
+2026-12-22 03:03:12,178 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-22 03:03:12,179 [INFO] research_collector — 검색 의도: 가을철 골프 여행지 추천 정보와 함께 골프 관련 앱 활용 방법을 알고 싶어하는 검색 의도
+2026-12-22 03:03:30,612 [INFO] research_collector — 자료 조사: 8개 수집 (신뢰 도메인 2개) — '가을 골프 여행지 추천과 골프 앱 활용법'
+2026-12-22 03:03:43,330 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-22 03:03:43,331 [INFO] evidence_builder — 자료팩 생성: 사실 2개 — '가을 골프 여행지 추천과 골프 앱 활용법'
+2026-12-22 03:03:49,775 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-22 03:03:49,776 [INFO] source_validator — 출처 검증: 2/2개 통과, 등급 분포 {'D': 2}
+2026-12-22 03:03:49,777 [INFO] evidence_builder — 자료팩: 중요 사실 2개 제외 (A/B 등급 출처 없음)
+2026-12-22 03:03:49,778 [INFO] content_generator —   AI 제공자: CLAUDE (시도 1/3)
+2026-12-22 03:03:49,783 [WARNING] config — anthropic SDK가 'temperature' 인자를 받지 않아 제외하고 재시도합니다
+2026-12-22 03:03:50,826 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-22 03:05:10,806 [INFO] content_generator —   📌 핵심 요약 박스 삽입
+2026-12-22 03:05:10,807 [WARNING] content_generator — 컨텐츠 너무 짧음(2480자, 최소 2500자) — 재시도 1/3
+2026-12-22 03:05:13,807 [INFO] content_generator —   AI 제공자: CLAUDE (시도 2/3)
+2026-12-22 03:05:13,807 [WARNING] config — anthropic SDK가 'temperature' 인자를 받지 않아 제외하고 재시도합니다
+2026-12-22 03:05:14,667 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-22 03:06:23,847 [INFO] content_generator —   📌 핵심 요약 박스 삽입
+2026-12-22 03:06:24,464 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-22 03:06:34,448 [INFO] content_generator — 팩트체크: 이슈 4건 발견, 4건 자동 수정 적용
+2026-12-22 03:06:34,448 [INFO] content_generator — 이미지 계획 2건 사용: ['autumn golf course fairway', 'golfer using phone app course']
+2026-12-22 03:06:34,687 [INFO] image_fetcher — 이미지 수집 성공: 'autumn golf course fairway' → 제목='golf / golf-course / fairway / green / t' (관련성=1.00)
+2026-12-22 03:06:35,126 [INFO] image_fetcher — 이미지 수집 성공: 'golfer using phone app course' → 제목='golf / golfer / swing / silhouette / sun' (관련성=0.20)
+2026-12-22 03:06:36,902 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-22 03:06:36,903 [INFO] image_fetcher — 이미지 관련성 검증: 1개 제거, 1개 유지
+2026-12-22 03:06:37,183 [INFO] image_mirror — 🖼️ 이미지 자체 호스팅 1장 (docs/images)
+2026-12-22 03:06:37,183 [INFO] content_generator — 이미지 1장 수집 완료 (최소 1 / 최대 3)
+2026-12-22 03:06:37,187 [INFO] content_generator — 이미지 1개 본문 삽입 완료
+2026-12-22 03:06:37,189 [INFO] content_generator — 포스트 생성 완료: '가을 골프 여행지 추천 비교와 골프 앱 활용법 총정리' (2818자, 이미지 1개)
+2026-12-22 03:06:37,599 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-22 03:06:57,402 [INFO] adsense_validator — AdSense 검증 ✅ [UPLOAD] 점수: 84/100 — '가을 골프 여행지 추천 비교와 골프 앱 활용법 총정리'
+2026-12-22 03:06:57,402 [INFO] adsense_validator —   ⚠️ 구조 및 가독성: H2 4개로 구조 기준은 충족하나 본문 섹션 다수가 500자 이상의 긴 단락으로 구성되어 가독성 저하 우려
+2026-12-22 03:06:57,402 [INFO] adsense_validator —   ⚠️ 이미지 정책: 이미지 1개만 포함되어 있고 Pixabay 라이선스 출처는 명시됐으나 이미지 수가 적어 가독성 측면에서 보완 필요
+2026-12-22 03:06:57,402 [INFO] adsense_validator —   ⚠️ AI 생성 의심도: 📌💡 이모지 요약 박스와 정형화된 핵심요약 반복 패턴이 AI 생성 템플릿과 유사함
+2026-12-22 03:06:57,406 [INFO] internal_linker — 내부 링크 후보 5개 발견
+2026-12-22 03:06:57,408 [INFO] internal_linker —   [1/5] '카카오VX' -> https://hogugolfntraval.blogspot.com/2026/12/2026.html
+2026-12-22 03:06:57,410 [INFO] internal_linker — 내부 링크 1개 삽입 완료
+2026-12-22 03:06:57,410 [INFO] main —   제목: 가을 골프 여행지 추천 비교와 골프 앱 활용법 총정리
+2026-12-22 03:06:57,410 [INFO] main —   이미지: 1개 삽입
+2026-12-22 03:06:57,410 [INFO] main —   글자 수: 2818자
+2026-12-22 03:06:57,913 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-22 03:07:15,262 [INFO] adsense_validator — AdSense 검증 ✅ [UPLOAD] 점수: 84/100 — '가을 골프 여행지 추천 비교와 골프 앱 활용법 총정리'
+2026-12-22 03:07:15,262 [INFO] adsense_validator —   ⚠️ 구조 및 가독성: H2 4개는 충족하나 일부 단락이 500자 이상으로 길어 가독성 저하 우려
+2026-12-22 03:07:15,262 [INFO] adsense_validator —   ⚠️ E-E-A-T 신뢰도: 한국관광공사 등 출처 언급은 있으나 구체 날짜·링크 없이 '등 자료' 식으로 모호하게 인용됨
+2026-12-22 03:07:15,262 [INFO] adsense_validator —   ⚠️ 이미지 정책: Pixabay 라이선스 이미지 1장 사용은 적절하나 alt 텍스트 명시 없고 이미지 수가 적음
+2026-12-22 03:07:15,262 [INFO] main —   ✅ AdSense 검증 통과 (점수: 84/100) — 업로드
+2026-12-22 03:07:15,753 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-22 03:08:21,292 [WARNING] config — 응답이 max_tokens로 잘림 — 이어쓰기 요청
+2026-12-22 03:08:22,073 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-22 03:08:42,975 [INFO] final_editor —   ✏️ 제목 최종 교정: '가을 골프 여행지 추천 비교와 골프 앱 활용법 총정리' → '가을 골프 여행지 추천 비교와 골프 앱 활용법 완전정리'
+2026-12-22 03:08:42,975 [INFO] final_editor —   ✏️ 메타 설명 교정 (125자)
+2026-12-22 03:08:42,975 [INFO] final_editor —   ✅ 3차 최종 편집 완료 — 긴 문단을 2~4문장 단위로 쪼개고 요약 박스, 비교 표 2개, FAQ 5개, 자료 정리 메모, 주의사항, 작성자 메모를 추가했으며 제목·메타 설명·슬러그를 글자 수 기준에 맞게 정리했습니다.
+2026-12-22 03:08:42,975 [INFO] shop_cta —   🛍️ 호구와트몰 링크 삽입 (blog2)
+2026-12-22 03:08:43,075 [INFO] related_posts — 내려간 글 1편을 관련 포스트 후보에서 제외
+2026-12-22 03:08:43,077 [INFO] related_posts — 관련 포스트 3개 섹션 생성
+2026-12-22 03:08:43,078 [INFO] blogger_uploader — 업로드 대상 블로그: HOGU 여행,스포츠,연예 (blog_id=8903166932049624994)
+2026-12-22 03:08:43,668 [INFO] blogger_uploader — 업로드 성공: https://hogugolfntraval.blogspot.com/2026/12/blog-post_22.html
+2026-12-22 03:08:43,678 [INFO] main —   ✅ 업로드 성공: https://hogugolfntraval.blogspot.com/2026/12/blog-post_22.html
+2026-12-22 03:08:43,681 [INFO] main —   📱 소셜 콘텐츠 스위치 꺼짐 — 생성 건너뜀
+2026-12-22 03:08:43,686 [INFO] comment_manager — 
+🌱 씨앗 댓글 작성: '가을 골프 여행지 추천 비교와 골프 앱 활용법 완전정리'
+2026-12-22 03:08:44,169 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-22 03:08:47,031 [INFO] comment_manager —   생성된 댓글: 제주는 겨울 바람도 변수지만 11~1월이 항공권+그린피 묶음 특가가 많이 풀리는 시기라 가격 비교하면서 예약하시면 꽤 아낄 수 있어요. 그리고 ...
+2026-12-22 03:11:47,162 [WARNING] comment_manager —   ⚠️ 댓글 게시 실패 [404]: <!DOCTYPE html>
+<html lang=en>
+  <meta charset=utf-8>
+  <meta name=viewport content="initial-scale=1, minimum-scale=1, width=device-width">
+  <title>Error 404 (Not Found)!!1</title>
+  <style>
+    *{ma — 큐잉
+2026-12-22 03:11:47,163 [INFO] comment_manager —   📥 댓글 큐잉: pending_comments.json (1개)
+2026-12-22 03:11:47,163 [INFO] main — 
+============================================================
+2026-12-22 03:11:47,163 [INFO] main — [HOGU 여행,스포츠,연예] 완료: 게시 1개 / 검토 대기 0개 / 실패 0개
+2026-12-22 03:11:47,163 [INFO] main — ============================================================
+2026-12-22 03:11:47,183 [INFO] dashboard_exporter — 실행 이력 저장 완료 (총 185개)
+2026-12-22 03:11:47,194 [INFO] dashboard_exporter — 분석 필드 유지: 127/131개 (등급·조회수·수익)
+2026-12-22 03:11:47,207 [INFO] dashboard_exporter —   시리즈: 50개 내보내기 완료
+2026-12-22 03:11:47,219 [INFO] dashboard_exporter —   SNS 데이터: 50개 내보내기 완료
+2026-12-22 03:11:47,683 [INFO] gsc_fetcher — GSC 데이터 수집 완료: 0개 쿼리 / 0개 카테고리
+2026-12-22 03:11:47,943 [INFO] gsc_fetcher — GSC 데이터 수집 완료: 0개 쿼리 / 0개 카테고리
+2026-12-22 03:11:47,944 [INFO] gsc_fetcher — GSC 대시보드 데이터 저장: /home/runner/work/cli/cli/blog-automation/../docs/data/gsc.json
+2026-12-22 03:11:47,946 [INFO] dashboard_exporter —   학습 이력: 14주 내보내기 완료
+2026-12-22 03:11:47,949 [INFO] dashboard_exporter —   수리 이력: 50건 내보내기 완료
+2026-12-22 03:11:47,962 [INFO] post_manager —   포스트 레지스트리: 전체 300개 (게시 218 / 실패 0 / 대기 70)
+2026-12-22 03:11:47,962 [INFO] dashboard_exporter — 대시보드 데이터 내보내기 완료 → /home/runner/work/cli/cli/blog-automation/../docs/data
+2026-12-22 03:11:47,962 [INFO] dashboard_exporter —   포스트: 131개 / 실행 이력: 120개 / 블로그: 3개
+2026-12-22 03:11:47,963 [INFO] main — 대시보드 데이터 업데이트 완료
+2026-12-22 03:11:47,963 [INFO] main — 발행 요약: 게시 1건 / 검토 대기 0건 / 실패 0건

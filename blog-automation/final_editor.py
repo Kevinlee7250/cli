@@ -20,7 +20,7 @@ import logging
 import re
 
 from config import claude_generate, CLAUDE_MODEL
-from title_policy import check_title
+from title_policy import TITLE_MAX_CHARS, check_title, title_length
 
 logger = logging.getLogger(__name__)
 
@@ -112,7 +112,7 @@ def polish_post(post_data: dict) -> dict:
 ━━━━━━━━━━━━━━━━━━━━
 [최종 편집 목표]
 
-1. 제목·메타 설명·URL 슬러그가 정리되어 있다 (제목 30~45자, 메타 120~160자)
+1. 제목·메타 설명·URL 슬러그가 정리되어 있다 (제목 {TITLE_MAX_CHARS}자 이내, 메타 120~160자)
 2. 본문 구조가 자연스럽고 읽기 쉽다
 3. 모바일에서 문단이 길지 않다 (한 문단 2~4문장 이내)
 4. 기존 요소(요약 박스·표·FAQ·이미지) 확인 — 목차는 업로드 시 자동 삽입되므로 본문에 목차를 만들지 말 것
@@ -185,7 +185,7 @@ alt text는 구체적으로 — "이미지"처럼 쓰지 말 것.
 [출력 형식 — 반드시 JSON만 출력 (마크다운 코드 블록 없이)]
 
 {{
-  "seo_title": "최종 SEO 제목 (30~45자, 핵심어 포함, 과장 없음. 키워드에 '직접'·'후기'·'겪은'이 있어도 경험담처럼 쓰지 말 것)",
+  "seo_title": "최종 SEO 제목 (공백 포함 {TITLE_MAX_CHARS}자 이내, 핵심어를 앞에, 과장 없음. 현재 제목이 조건에 맞으면 그대로 둘 것. '[N편]' 접두어가 있으면 유지하고 글자 수에서 제외. 키워드에 '직접'·'후기'·'겪은'이 있어도 경험담처럼 쓰지 말 것)",
   "meta_description": "최종 메타 설명 (120~160자)",
   "url_slug": "recommended-url-slug-in-english",
   "category": "카테고리 1개 (건강관리/생활정보/AI활용/여행/재테크/맛집/블로그운영 중 선택)",
@@ -255,6 +255,10 @@ alt text는 구체적으로 — "이미지"처럼 쓰지 말 것.
         # 제목은 받지 않습니다 (2026-11-26: 키워드를 따라 "직접 겪은"으로 되돌아감).
         if new_title and any(v.startswith("경험 주장") for v in check_title(new_title)):
             logger.warning(f"  ⚠️ 경험 주장 제목이라 교체하지 않음: '{new_title}'")
+            new_title = ""
+        # 길이 기준을 넘으면서 기존 제목보다 긴 제목은 받지 않습니다.
+        if title and title_length(new_title) > max(TITLE_MAX_CHARS, title_length(title)):
+            logger.warning(f"  ⚠️ {TITLE_MAX_CHARS}자를 넘는 제목이라 교체하지 않음: '{new_title}'")
             new_title = ""
         if new_title and new_title != title:
             post_data["title"] = new_title

@@ -100,6 +100,21 @@ _TRAILING_JUNK = re.compile(r"[\s,.!?~·—\-–…]+$")
 _MULTI_SPACE = re.compile(r"\s{2,}")
 
 
+#: 글 제목 최대 글자 수(공백 포함). 최종 편집과 검색 최적화가 이 값을 씁니다.
+#: content_generator·series_planner 프롬프트의 "28자 이내"와 같아야 합니다
+#: (tests/test_title_length.py가 확인). 예전에는 단계마다 28자·30~45자·50자로
+#: 달라서 나중 단계가 앞 규칙을 덮어썼습니다.
+TITLE_MAX_CHARS = 28
+
+# 시리즈 회차 접두어 "[3편] " — 글자 수에서 뺍니다.
+_SERIES_PREFIX = re.compile(r"^\s*\[\s*\d+\s*편\s*\]\s*")
+
+
+def title_length(title: str) -> int:
+    """시리즈 접두어를 뺀 제목 글자 수 (공백 포함)."""
+    return len(_SERIES_PREFIX.sub("", title or "").strip())
+
+
 def check_title(title: str, *, allow_experience: bool = False) -> list[str]:
     """제목의 정책 위반 목록을 반환합니다 (없으면 빈 리스트).
 

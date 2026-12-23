@@ -28,6 +28,7 @@ import anthropic
 import requests
 from dotenv import load_dotenv
 from config import claude_text
+from title_policy import TITLE_MAX_CHARS
 
 load_dotenv()
 
@@ -286,7 +287,7 @@ def generate_improved_titles(
 - 검색어 '{low_ctr_query}'의 핵심 단어 포함 필수
 - 클릭 욕구를 자극하는 숫자, 구체성, 감정 어구 활용
   (예: "직장인이 실제 해봤어요", "3가지 핵심", "2026년 최신", "솔직 후기")
-- 50자 이내 (한국어 기준)
+- {TITLE_MAX_CHARS}자 이내 (한국어 기준, 공백 포함)
 - 현재 연도(2026) 포함 권장
 - 기존 제목과 다른 각도로 접근
 

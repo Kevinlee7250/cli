@@ -28,7 +28,7 @@ import anthropic
 import requests
 from dotenv import load_dotenv
 from config import claude_text
-from title_policy import TITLE_MAX_CHARS
+from title_policy import TITLE_MAX_CHARS, check_title, title_length
 
 load_dotenv()
 
@@ -268,6 +268,24 @@ def _anthropic_client() -> "anthropic.Anthropic | None":
     return anthropic.Anthropic(api_key=api_key)
 
 
+def _filter_titles(titles: list[str]) -> list[str]:
+    """발행 글에 적용해도 되는 제목만 남깁니다.
+
+    여기서 고른 제목은 사람 확인 없이 발행된 글에 바로 적용됩니다. 생성
+    단계와 같은 기준(클릭 유도·경험 주장·길이)을 통과한 것만 돌려줍니다.
+    """
+    kept = []
+    for title in titles:
+        problems = check_title(title)
+        if title_length(title) > TITLE_MAX_CHARS:
+            problems.append(f"{TITLE_MAX_CHARS}자 초과")
+        if problems:
+            logger.warning(f"  제목 후보 제외 ({', '.join(problems)}): '{title}'")
+        else:
+            kept.append(title)
+    return kept
+
+
 def generate_improved_titles(
     client: "anthropic.Anthropic",
     current_title: str,
@@ -275,7 +293,8 @@ def generate_improved_titles(
     impressions: int,
     position: float,
 ) -> list[str]:
-    """CTR 향상을 위한 개선 제목 3안 생성. 반환: [제목1, 제목2, 제목3]"""
+    """CTR 향상을 위한 개선 제목 생성. 제목 정책을 통과한 후보만 최대 3개 반환."""
+    year = datetime.now().year
     prompt = f"""당신은 블로그 SEO 전문가입니다.
 아래 포스트가 구글 검색 노출은 높지만 클릭률이 낮습니다.
 
@@ -285,10 +304,12 @@ def generate_improved_titles(
 
 다음 조건을 지킨 개선 제목 3개를 JSON 배열로 출력하세요:
 - 검색어 '{low_ctr_query}'의 핵심 단어 포함 필수
-- 클릭 욕구를 자극하는 숫자, 구체성, 감정 어구 활용
-  (예: "직장인이 실제 해봤어요", "3가지 핵심", "2026년 최신", "솔직 후기")
+- 숫자와 구체적인 정보로 궁금증 유발
+  (예: "3가지 핵심", "{year}년 기준", "비용 비교", "후기 종합")
+- 과장·낚시 표현 금지 (예: "충격", "대박", "이것만 알면")
+- 직접 겪은 것처럼 쓰지 말 것 (예: "해봤어요", "직접 써본", "솔직 후기" 금지)
 - {TITLE_MAX_CHARS}자 이내 (한국어 기준, 공백 포함)
-- 현재 연도(2026) 포함 권장
+- 현재 연도({year})는 글 내용에 맞을 때만 포함
 - 기존 제목과 다른 각도로 접근
 
 출력 형식 (JSON 배열만, 마크다운 없이):
@@ -304,7 +325,8 @@ def generate_improved_titles(
         match = re.search(r'\[.*?\]', raw, re.DOTALL)
         if match:
             titles = json.loads(match.group(0))
-            return [t.strip() for t in titles if isinstance(t, str) and t.strip()][:3]
+            return _filter_titles(
+                [t.strip() for t in titles if isinstance(t, str) and t.strip()])[:3]
     except Exception as e:
         logger.warning(f"제목 생성 오류: {e}")
     return []
@@ -431,7 +453,7 @@ def run_optimization(dry_run: bool = False, limit: int = MAX_PER_RUN) -> dict:
             position=query["position"],
         )
         if not new_titles:
-            logger.warning("  제목 생성 실패 — 건너뜀")
+            logger.warning("  쓸 수 있는 제목 후보 없음 — 기존 제목 유지")
             skipped += 1
             continue
 

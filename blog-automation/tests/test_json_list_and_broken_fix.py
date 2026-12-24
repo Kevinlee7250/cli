@@ -58,12 +58,18 @@ def _run_fact_check(monkeypatch, html, quote, fix):
     return post
 
 
-def test_replacement_that_breaks_a_sentence_is_skipped(monkeypatch):
+def test_replacement_that_breaks_a_sentence_goes_to_whole_sentence(monkeypatch):
+    """어절 중간 인용 + 완결 문장 fix — 구절 자리 치환은 '있었어요였습니다'를 만듭니다.
+
+    2026-12-04에는 건너뛰기만 했고, 그 주장이 남아 글이 검토 대기로 빠졌습니다
+    (12/21~23 blog1·2·3). 2026-12-24부터는 문장 하나를 통째로 바꿉니다.
+    """
     html = "<p>반응이 압도적이었습니다.</p>"
     post = _run_fact_check(monkeypatch, html, "반응이 압도적", "후기가 있었어요")
-    assert html in post["content"]
-    assert post["fact_check"]["broken_fixes"] == 1
-    assert post["fact_check"]["fixes_applied"] == 0
+    assert "있었어요였습니다" not in post["content"]
+    assert "<p>후기가 있었어요.</p>" in post["content"]
+    assert post["fact_check"]["broken_fixes"] == 0
+    assert post["fact_check"]["fixes_applied"] == 1
 
 
 def test_clean_replacement_is_still_applied(monkeypatch):

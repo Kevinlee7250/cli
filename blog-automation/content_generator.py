@@ -2825,6 +2825,79 @@ def _merge_evidence(post_data: dict, evidence_pack: dict | None) -> None:
     post_data["evidence"] = {"used": True, "facts": len(facts), "verified": len(verified)}
 
 
+_SENT_END = re.compile(r"[.!?…](?=\s|$|<)")
+
+
+def _sentence_span(html_text: str, pos: int, end: int) -> tuple[int, int] | None:
+    """pos~end 구절이 들어 있는 문장 하나의 [시작, 끝) 위치. 태그를 넘지 않습니다.
+
+    문장 경계는 마침표·물음표·느낌표·말줄임표(뒤에 공백·태그·끝)이고,
+    태그(<…>)를 만나면 거기서 멈춥니다. 구절이 태그를 걸치면 None.
+    """
+    if "<" in html_text[pos:end] or ">" in html_text[pos:end]:
+        return None
+    # 왼쪽: 직전 문장 끝 또는 태그 끝
+    left = pos
+    while left > 0:
+        ch = html_text[left - 1]
+        if ch == ">":
+            break
+        if ch in ".!?…" and (left >= len(html_text) or html_text[left] in " \t\n<"):
+            break
+        left -= 1
+    while left < pos and html_text[left].isspace():
+        left += 1
+    # 오른쪽: 다음 문장 끝(구두점 포함) 또는 태그 시작
+    # 구절이 이미 마침표로 끝나면 거기가 문장 끝입니다(다음 문장까지 먹지 않게).
+    if html_text[end - 1:end] in (".", "!", "?", "…"):
+        m = None
+        lt = end
+    else:
+        m = _SENT_END.search(html_text, end)
+        lt = html_text.find("<", end)
+    if lt == -1:
+        lt = len(html_text)
+    right = m.end() if m and m.end() <= lt else lt
+    while right > end and html_text[right - 1].isspace():
+        right -= 1
+    if right <= left:
+        return None
+    return left, right
+
+
+def _replace_whole_sentence(html_text: str, pos: int, end: int, fix: str) -> str | None:
+    """구절이 든 문장 전체를 fix 문장으로 바꾸거나, fix가 비면 그 문장을 지웁니다.
+
+    2026-12-21~23: 팩트체커가 '20자 이내'로 문장 일부만 인용하고 fix는 완결
+    문장으로 줘서, 어절이 깨지는 치환('있었어요였습니다')을 막는 가드가 매번
+    건너뛰었습니다. 그 주장이 본문에 남아 blog1·2·3 글이 검토 대기로 빠졌습니다
+    (12/21 골프장, 12/22 춘천 닭갈비, 12/23 CES·나스닥). 구절 대신 문장 단위로
+    바꾸면 어절이 깨지지 않습니다. 바꿀 문장이 없으면(지시문 등) 그 문장을
+    지웁니다 — 근거 없는 주장을 남기는 것보다 빼는 편이 안전합니다.
+    """
+    span = _sentence_span(html_text, pos, end)
+    if not span:
+        return None
+    s, e = span
+    fix = (fix or "").strip()
+    if fix:
+        if not re.search(r"(요|니다|죠|다|까)\s*[.!?…]*$", fix):
+            return None  # 완결 문장이 아니면 문장 통째 교체는 하지 않습니다
+        if not re.search(r"[.!?…]$", fix):
+            fix += "."
+        return html_text[:s] + fix + html_text[e:]
+    # 지우기: 그 문장이 태그 안 유일한 글이면 빈 요소가 남으므로 하지 않습니다
+    before = html_text[html_text.rfind(">", 0, s) + 1:s]
+    nxt = html_text.find("<", e)
+    after = html_text[e:nxt if nxt != -1 else len(html_text)]
+    if not before.strip() and not after.strip():
+        return None
+    left, right = html_text[:s], html_text[e:]
+    if left.endswith((" ", "\t")) and right.startswith((" ", "\t")):
+        right = right.lstrip(" \t")
+    return left + right
+
+
 def _fact_check_content(post_data: dict, keyword: str, evidence_pack: dict | None = None) -> None:
     """
     게시 전 팩트체크 — 본문의 수치·날짜·통계·기관명 주장 중 의심스러운 것을
@@ -2888,10 +2961,11 @@ def _fact_check_content(post_data: dict, keyword: str, evidence_pack: dict | Non
                 "content": (
                     f"주제: {keyword}\n본문:\n{plain}\n\n"
                     '다음 JSON 형식으로만 답하세요:\n'
-                    '{"issues": [{"quote": "본문에서 그대로 복사한 문제 구절(20자 이내)", '
-                    '"problem": "무엇이 문제인지", "fix": "안전하게 고친 표현"}], '
+                    '{"issues": [{"quote": "문제가 있는 문장 하나를 본문에서 그대로 복사(마침표까지, 120자 이내)", '
+                    '"problem": "무엇이 문제인지", "fix": "그 문장 전체를 대신할 완성된 문장, 고칠 수 없으면 빈 문자열"}], '
                     '"verdict": "pass 또는 warn"}\n'
-                    '⚠️ fix는 본문에 그대로 들어갈 완성된 대체 문구여야 합니다. '
+                    '⚠️ quote는 문장 중간에서 자르지 말고 문장 하나 전체를 복사하세요. '
+                    'fix는 본문에 그대로 들어갈 완성된 문장이어야 하며, 근거가 없어 고칠 수 없으면 ""(빈 문자열)로 두세요 — 그 문장을 지웁니다. '
                     '"~로 수정", "~등으로 완화", "~하세요" 같은 편집 지시문은 절대 금지.\n'
                     "문제가 없으면 issues를 빈 배열로, verdict를 pass로 하세요. 이슈는 최대 5개."
                 ),
@@ -2934,6 +3008,30 @@ def _fact_check_content(post_data: dict, keyword: str, evidence_pack: dict | Non
                 and re.match(r'[가-힣]', html_text[end:])
             )
 
+        def _replace_at(html_text: str, pos: int, end: int, quote: str, fix: str) -> str | None:
+            """구절 자리에서 치환하되, 어절이 깨지거나 중복 문구가 생기면 문장 단위로 다시 시도합니다."""
+            reason = ""
+            if not fix:
+                reason = "삭제 요청"
+            elif _breaks_ending(html_text, end, quote, fix):
+                reason = "문장을 훼손"
+            elif _makes_glitch(html_text, pos, end, fix):
+                reason = "중복 문구 생성"
+            else:
+                return html_text[:pos] + fix + html_text[end:]
+            whole = _replace_whole_sentence(html_text, pos, end, fix)
+            if whole is not None:
+                span = _sentence_span(html_text, pos, end)
+                if not fix or not span or not _makes_glitch(html_text, span[0], span[1], fix):
+                    logger.info(f"팩트체크 치환을 문장 단위로 적용 ({reason}): '{(fix or '(문장 삭제)')[:40]}'")
+                    return whole
+            if reason == "문장을 훼손":
+                logger.warning(f"팩트체크 치환이 문장을 훼손 — 건너뜀: '{fix[:40]}'")
+                broken_fixes.append(quote)
+            elif reason == "중복 문구 생성":
+                logger.warning(f"팩트체크 치환이 중복 문구 생성 — 건너뜀: '{fix[:40]}'")
+            return None
+
         def _safe_replace(html_text: str, quote: str, fix: str) -> str | None:
             """태그 내부(속성/스타일)가 아닌 텍스트 위치에서만 치환합니다.
             공백·태그 차이로 직접 매칭이 실패하면 공백 유연 정규식으로 재시도.
@@ -2953,27 +3051,13 @@ def _fact_check_content(post_data: dict, keyword: str, evidence_pack: dict | Non
                 if pos == -1:
                     break
                 if not _in_tag(pos):
-                    if _breaks_ending(html_text, pos + len(quote), quote, fix):
-                        logger.warning(f"팩트체크 치환이 문장을 훼손 — 건너뜀: '{fix[:40]}'")
-                        broken_fixes.append(quote)
-                        return None
-                    if _makes_glitch(html_text, pos, pos + len(quote), fix):
-                        logger.warning(f"팩트체크 치환이 중복 문구 생성 — 건너뜀: '{fix[:40]}'")
-                        return None
-                    return html_text[:pos] + fix + html_text[pos + len(quote):]
+                    return _replace_at(html_text, pos, pos + len(quote), quote, fix)
                 start = pos + 1
             # ② 공백 유연 정규식 (plain은 \s+ 정규화되어 있어 HTML과 어긋날 수 있음)
             pattern = re.escape(quote).replace(r"\ ", r"\s+")
             for m2 in re.finditer(pattern, html_text):
                 if not _in_tag(m2.start()):
-                    if _breaks_ending(html_text, m2.end(), quote, fix):
-                        logger.warning(f"팩트체크 치환이 문장을 훼손 — 건너뜀: '{fix[:40]}'")
-                        broken_fixes.append(quote)
-                        return None
-                    if _makes_glitch(html_text, m2.start(), m2.end(), fix):
-                        logger.warning(f"팩트체크 치환이 중복 문구 생성 — 건너뜀: '{fix[:40]}'")
-                        return None
-                    return html_text[:m2.start()] + fix + html_text[m2.end():]
+                    return _replace_at(html_text, m2.start(), m2.end(), quote, fix)
             return None
 
         def _is_edit_instruction(fix_text: str) -> bool:
@@ -2994,7 +3078,8 @@ def _fact_check_content(post_data: dict, keyword: str, evidence_pack: dict | Non
                 logger.warning(f"팩트체크 fix가 지시문 형태 — 적용 건너뜀: '{fix[:50]}'")
                 issue_records.append({"problem": issue.get("problem", ""), "fixed": False})
                 continue
-            if quote and fix:
+            # fix가 비어 있으면 '근거 없어 못 고침' — 그 문장을 지웁니다(문장 단위 폴백).
+            if quote and (fix or "fix" in issue):
                 replaced = _safe_replace(content_html, quote, fix)
                 if replaced is not None:
                     content_html = replaced

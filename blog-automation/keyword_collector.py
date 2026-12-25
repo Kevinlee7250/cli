@@ -824,21 +824,13 @@ def _headlines_to_keywords(headlines: list[str], count: int = 10) -> list[str]:
             f"헤드라인 목록:\n{headlines_text}\n\n"
             f'JSON 배열만 응답 (설명 없이): ["키워드1", ..., "키워드{count}"]'
         )
-        # claude-sonnet-5는 adaptive thinking이 기본이라 생각 토큰도 max_tokens에서 빠집니다.
-        # 1200이면 생각만 하다 본문 없이 끝나 0개가 돌아왔습니다(2026-12-25 blog2 '후보 고갈 보충: 0개').
-        # trending_collector._generate_ai_keywords와 같은 4000으로 맞춥니다.
         msg = client.messages.create(
             model=CLAUDE_MODEL,
-            max_tokens=4000,
+            max_tokens=1200,
             messages=[{"role": "user", "content": prompt}],
         )
         raw = claude_text(msg).strip()
         s, e = raw.find('['), raw.rfind(']')
-        if s == -1 or e <= s:
-            logger.warning(
-                f"Claude AI 키워드 응답에 목록이 없습니다 "
-                f"(stop={getattr(msg, 'stop_reason', '')}): {raw[:120]!r}"
-            )
         if s != -1 and e > s:
             kws = json.loads(raw[s:e + 1])
             if isinstance(kws, list):
@@ -1026,13 +1018,21 @@ def _claude_ai_keywords(
                 "4. Long-tail keywords, 4-10 words each\n\n"
                 f'JSON array only: ["keyword1", ..., "keyword{count}"]'
             )
+        # claude-sonnet-5는 adaptive thinking이 기본이라 생각 토큰도 max_tokens에서 빠집니다.
+        # 1200이면 생각만 하다 본문 없이 끝나 0개가 돌아왔습니다(2026-12-25 blog2 '후보 고갈 보충: 0개').
+        # trending_collector._generate_ai_keywords와 같은 4000으로 맞춥니다.
         msg = client.messages.create(
             model=CLAUDE_MODEL,
-            max_tokens=1200,
+            max_tokens=4000,
             messages=[{"role": "user", "content": prompt}],
         )
         raw = claude_text(msg).strip()
         s, e = raw.find('['), raw.rfind(']')
+        if s == -1 or e <= s:
+            logger.warning(
+                f"Claude AI 키워드 응답에 목록이 없습니다 "
+                f"(stop={getattr(msg, 'stop_reason', '')}): {raw[:120]!r}"
+            )
         if s != -1 and e > s:
             kws = json.loads(raw[s:e + 1])
             if isinstance(kws, list):

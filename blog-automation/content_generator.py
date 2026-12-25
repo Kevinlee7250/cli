@@ -701,7 +701,7 @@ def _build_blog1_prompt(keyword: str, traffic: str, blog_config: dict | None = N
     kw_lower = keyword.lower()
     if any(w in kw_lower for w in _FINANCE_KW):
         disclaimer = "이 글은 정보 공유 목적이며, 특정 상품의 매수·매도 추천이 아닙니다. 투자 판단과 책임은 본인에게 있습니다."
-    elif any(w in kw_lower for w in _HEALTH_KW):
+    elif _kw_hit(kw_lower, _HEALTH_KW):
         disclaimer = "이 글은 일반적인 정보 공유 목적이며, 진단이나 치료를 대신하지 않습니다. 증상이 있거나 건강 수치가 걱정된다면 의료 전문가와 상담하시기 바랍니다."
     elif any(w in kw_lower for w in {"법률", "민법", "형법", "법원", "계약", "소송", "판결", "권리", "임대차", "약관", "분쟁"}):
         disclaimer = "이 글은 일반적인 정보 제공 목적이며, 법률 자문이 아닙니다. 중요한 계약이나 분쟁은 전문가 상담을 권장합니다."
@@ -1590,6 +1590,31 @@ _LEGAL_KW = {"법률", "민법", "형법", "법원", "계약", "소송", "판결
              "임대차", "약관", "분쟁", "상속", "이혼", "고소", "변호사"}
 
 
+
+# '약'(medicine) 한 글자는 '예약'·'계약'·'요약'·'절약' 같은 낱말 안에도 들어 있어
+# 단순 포함 검사로는 여행 글('…예약 늘어난 이유')이 건강 글로 분류됐습니다.
+# 2026-12-25 blog1 여행 글에 의료 면책 문구가 들어가 팩트체크 보류된 원인입니다.
+_NON_MEDICAL_YAK = (
+    "예약", "계약", "요약", "절약", "공약", "조약", "협약", "특약", "약관", "약속",
+    "약간", "규약", "서약", "언약", "선약", "확약", "취약", "도약", "비약", "활약",
+    "약점", "약자", "약화", "약세", "약정", "약혼", "위약", "해약", "제약 조건",
+)
+
+
+def _kw_hit(text: str, kws) -> bool:
+    """text에 kws 낱말이 들어 있는지 봅니다. '약'은 약이 아닌 낱말을 빼고 봅니다."""
+    for w in kws:
+        if w == "약":
+            stripped = text
+            for c in _NON_MEDICAL_YAK:
+                stripped = stripped.replace(c, " ")
+            if "약" in stripped:
+                return True
+        elif w in text:
+            return True
+    return False
+
+
 def _assess_risk_level(keyword: str) -> str:
     """키워드의 YMYL(돈·건강·법률) 위험도를 분류합니다.
 
@@ -1598,7 +1623,7 @@ def _assess_risk_level(keyword: str) -> str:
     low    — 여행·드라마·연예·스포츠 등 엔터테인먼트
     """
     kw = keyword.lower()
-    if any(w in kw for w in _FINANCE_KW | _HEALTH_KW | _LEGAL_KW):
+    if _kw_hit(kw, _FINANCE_KW | _HEALTH_KW | _LEGAL_KW):
         return "high"
     if any(w in kw for w in _DRAMA_KW | _TRAVEL_KW | _SPORTS_KW):
         return "low"
@@ -1610,7 +1635,7 @@ def _detect_theme(keyword: str, article_type: str) -> dict:
     kw = keyword.lower()
     if any(w in kw for w in _FINANCE_KW):
         return _THEMES["finance"]
-    if any(w in kw for w in _HEALTH_KW):
+    if _kw_hit(kw, _HEALTH_KW):
         return _THEMES["health"]
     if any(w in kw for w in _DRAMA_KW) or article_type in ("drama_review", "kpop_review"):
         return _THEMES["drama"]
@@ -3064,7 +3089,16 @@ def _fact_check_content(post_data: dict, keyword: str, evidence_pack: dict | Non
             """fix가 대체 문구가 아닌 편집 지시문인지 판별합니다.
             (본문에 지시문이 그대로 삽입되는 사고 방지 — 2026-07-19 실제 발생)"""
             t = fix_text.strip()
-            if re.search(r'(하세요|해야\s*합니다|필요합니다|바랍니다)\s*[.!]?$', t):
+            # 독자에게 권하는 본문 문장('…확인하시기 바랍니다', '…상담하세요')은 대체 문구입니다.
+            # 편집 동작(수정·삭제·명시 등)을 시키는 문장만 지시문으로 봅니다.
+            # 2026-12-25 blog1: 면책 문장이 '바랍니다'로 끝나 지시문으로 오판돼 보류됐습니다.
+            if re.search(
+                r'(수정|삭제|제거|교체|변경|추가|명시|표기|보완|완화|기재|삽입|언급|대체)'
+                r'\s*(하세요|해\s*주세요|하시기\s*바랍니다|해야\s*합니다|이\s*필요합니다|가\s*필요합니다|하는\s*것이\s*(?:필요합니다|좋습니다))\s*[.!]?$',
+                t,
+            ):
+                return True
+            if re.search(r'(바꾸|바꿔|빼|고치|고쳐)\s*(세요|주세요|야\s*합니다)\s*[.!]?$', t):
                 return True
             # "~로 수정", "~등으로 완화", "~로 교체/변경/삭제" 형태로 끝나는 지시문
             return bool(re.search(r'(으로|로)\s*(수정|완화|교체|변경|삭제|대체)\s*[.!]?$', t))

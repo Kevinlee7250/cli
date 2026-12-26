@@ -1,117 +1,3 @@
-2026-12-25 02:18:41,029 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-25 02:18:41,030 [INFO] research_collector — 검색 의도: 겨울철 골프장 라운딩을 준비하는 골퍼에게 필요한 준비물과 실전 팁을 안내
-2026-12-25 02:18:49,200 [INFO] research_collector — 자료 조사: 8개 수집 (신뢰 도메인 0개) — '겨울 골프장 라운딩 준비물 및 팁'
-2026-12-25 02:19:01,829 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-25 02:19:01,830 [INFO] evidence_builder — 자료팩 생성: 사실 6개 — '겨울 골프장 라운딩 준비물 및 팁'
-2026-12-25 02:19:06,402 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-25 02:19:06,403 [INFO] source_validator — 출처 검증: 5/6개 통과, 등급 분포 {'C': 3, 'D': 2, 'X': 1}
-2026-12-25 02:19:06,405 [INFO] evidence_builder — 자료팩: 중요 사실 3개 제외 (A/B 등급 출처 없음)
-2026-12-25 02:19:06,443 [INFO] content_generator —   AI 제공자: CLAUDE (시도 1/3)
-2026-12-25 02:19:06,447 [WARNING] config — anthropic SDK가 'temperature' 인자를 받지 않아 제외하고 재시도합니다
-2026-12-25 02:19:06,784 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-25 02:20:09,917 [INFO] content_generator —   📌 핵심 요약 박스 삽입
-2026-12-25 02:20:10,356 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-25 02:20:25,182 [INFO] content_generator — 팩트체크: 이슈 2건 발견, 2건 자동 수정 적용
-2026-12-25 02:20:25,182 [INFO] content_generator — 이미지 계획 2건 사용: ['winter golf course layered clothing', 'golf glove hand warmer winter']
-2026-12-25 02:20:25,371 [INFO] image_fetcher — 이미지 수집 성공: 'winter golf course layered clothing' → 제목='golf / golf-ball / putter / putting / gr' (관련성=0.40)
-2026-12-25 02:20:25,518 [INFO] image_fetcher — 이미지 수집 성공: 'golf glove hand warmer winter' → 제목='golf / golf-ball / ball / hand / finger ' (관련성=0.40)
-2026-12-25 02:20:28,371 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-25 02:20:28,372 [INFO] image_fetcher — 이미지 관련성 검증: 관련 이미지 없음 — 전체 제거
-2026-12-25 02:20:28,372 [INFO] image_fetcher — IMGBB_API_KEY 없음 — AI 생성 이미지 호스팅 불가, SVG 썸네일로 폴백
-2026-12-25 02:20:28,372 [INFO] image_fetcher — 제목 썸네일 생성: '겨울 골프 라운딩 준비물 체크리스트' (data URI, 975B)
-2026-12-25 02:20:28,480 [INFO] image_fetcher — 썸네일 폴백 + 관련 이미지 추가: 'winter / lake / tree / shore / frozen / '
-2026-12-25 02:20:28,527 [WARNING] image_mirror — 이미지 내려받기 실패: https://pixabay.com/get/g3cf39809e9d5838035840b9a99413fb333b26c86e41bb — 429 Client Error: Too Many Requests for url: https://pixabay.com/get/g3cf39809e9d5838035840b9a99413fb333b26c86e41bb17cb794e63d7bb06bd8275045f8e331111e0db760877d475c290592a63263ca13b574e24d27aec37471_1280.jpg
-2026-12-25 02:20:28,537 [INFO] image_mirror — 🖼️ 이미지 자체 호스팅 1장 (docs/images)
-2026-12-25 02:20:28,537 [INFO] image_fetcher — 만료되는 주소 대신 영구 주소 사용: https://pixabay.com/get/gfffdf136512fabebd4f64f419fc308ed12c8ef301aac6
-2026-12-25 02:20:28,537 [INFO] content_generator — 이미지 2장 수집 완료 (최소 1 / 최대 3)
-2026-12-25 02:20:28,543 [INFO] content_generator — 이미지 2개 본문 삽입 완료
-2026-12-25 02:20:28,544 [INFO] content_generator — 포스트 생성 완료: '겨울 골프 라운딩 준비물 체크리스트' (2707자, 이미지 2개)
-2026-12-25 02:20:28,854 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-25 02:20:49,253 [INFO] adsense_validator — AdSense 검증 ✅ [UPLOAD] 점수: 84/100 — '겨울 골프 라운딩 준비물 체크리스트'
-2026-12-25 02:20:49,253 [INFO] adsense_validator —   ⚠️ E-E-A-T 신뢰도: 출처 2개 포함되나 기관명·구체 시점 없이 '자료에 따르면','후기' 식 모호한 인용
-2026-12-25 02:20:49,253 [INFO] adsense_validator —   ⚠️ 이미지 정책: Pixabay 라이선스 및 직접 제작 이미지로 저작권 문제는 없으나 alt 텍스트 여부 확인 불가
-2026-12-25 02:20:49,253 [INFO] adsense_validator —   ⚠️ AI 생성 의심도: 핵심 요약 박스가 중복 배치되고 단계별 나열식 구조가 반복되어 AI 생성 패턴 의심
-2026-12-25 02:20:49,256 [INFO] internal_linker — 내부 링크 후보 5개 발견
-2026-12-25 02:20:49,261 [INFO] internal_linker — 내부 링크 삽입 대상 텍스트 없음 (키워드 미등장)
-2026-12-25 02:20:49,261 [INFO] main —   제목: 겨울 골프 라운딩 준비물 체크리스트
-2026-12-25 02:20:49,261 [INFO] main —   이미지: 2개 삽입
-2026-12-25 02:20:49,261 [INFO] main —   글자 수: 2707자
-2026-12-25 02:20:49,580 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-25 02:21:08,132 [INFO] adsense_validator — AdSense 검증 ✅ [UPLOAD] 점수: 84/100 — '겨울 골프 라운딩 준비물 체크리스트'
-2026-12-25 02:21:08,132 [INFO] adsense_validator —   ⚠️ E-E-A-T 신뢰도: 출처 2개 존재하나 본문 인용이 '자료에 따르면', '후기에서' 등으로 기관명·시점이 명확히 드러나지 않음
-2026-12-25 02:21:08,132 [INFO] adsense_validator —   ⚠️ 이미지 정책: Pixabay·직접제작 이미지 출처는 있으나 저작권 완전성 확인 어려워 기본 warn 처리
-2026-12-25 02:21:08,132 [INFO] adsense_validator —   ⚠️ AI 생성 의심도: 단계별(1~4단계) 나열과 '~습니다' 반복형 격식체가 다소 기계적인 패턴을 보임
-2026-12-25 02:21:08,132 [INFO] main —   ✅ AdSense 검증 통과 (점수: 84/100) — 업로드
-2026-12-25 02:21:08,502 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-25 02:21:44,114 [INFO] final_editor —   ✏️ 제목 최종 교정: '겨울 골프 라운딩 준비물 체크리스트' → '겨울 골프장 라운딩 준비물 체크리스트'
-2026-12-25 02:21:44,114 [INFO] final_editor —   ✏️ 메타 설명 교정 (123자)
-2026-12-25 02:21:44,114 [INFO] final_editor —   ✅ 3차 최종 편집 완료 — 제목에 '골프장' 키워드를 추가하고 메타 설명을 120~160자 기준에 맞게 재작성했으며, 긴 문단을 모바일 친화적으로 분리하고 이미지 alt 텍스트를 구체화했습니다.
-2026-12-25 02:21:44,114 [INFO] shop_cta —   🛍️ 호구와트몰 링크 삽입 (blog2)
-2026-12-25 02:21:44,204 [INFO] related_posts — 내려간 글 1편을 관련 포스트 후보에서 제외
-2026-12-25 02:21:44,206 [INFO] related_posts — 관련 포스트 3개 섹션 생성
-2026-12-25 02:21:44,206 [INFO] blogger_uploader — 업로드 대상 블로그: HOGU 여행,스포츠,연예 (blog_id=8903166932049624994)
-2026-12-25 02:21:45,194 [INFO] blogger_uploader — 업로드 성공: https://hogugolfntraval.blogspot.com/2026/12/blog-post_25.html
-2026-12-25 02:21:45,204 [INFO] main —   ✅ 업로드 성공: https://hogugolfntraval.blogspot.com/2026/12/blog-post_25.html
-2026-12-25 02:21:45,207 [INFO] main —   📱 소셜 콘텐츠 스위치 꺼짐 — 생성 건너뜀
-2026-12-25 02:21:45,213 [INFO] comment_manager — 
-🌱 씨앗 댓글 작성: '겨울 골프장 라운딩 준비물 체크리스트'
-2026-12-25 02:21:45,907 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-25 02:21:48,798 [INFO] comment_manager —   생성된 댓글: 겨울 라운딩 때 의외로 놓치기 쉬운 게 골프공인데요, 기온이 낮으면 공 반발력이 떨어져서 평소보다 비거리가 10~15야드 정도 줄어드는 경우가 ...
-2026-12-25 02:24:48,920 [WARNING] comment_manager —   ⚠️ 댓글 게시 실패 [404]: <!DOCTYPE html>
-<html lang=en>
-  <meta charset=utf-8>
-  <meta name=viewport content="initial-scale=1, minimum-scale=1, width=device-width">
-  <title>Error 404 (Not Found)!!1</title>
-  <style>
-    *{ma — 큐잉
-2026-12-25 02:24:48,921 [INFO] comment_manager —   📥 댓글 큐잉: pending_comments.json (1개)
-2026-12-25 02:24:48,921 [INFO] main — 
-============================================================
-2026-12-25 02:24:48,921 [INFO] main — [HOGU 여행,스포츠,연예] 완료: 게시 1개 / 검토 대기 0개 / 실패 0개
-2026-12-25 02:24:48,921 [INFO] main — ============================================================
-2026-12-25 02:24:48,940 [INFO] dashboard_exporter — 실행 이력 저장 완료 (총 152개)
-2026-12-25 02:24:48,949 [INFO] dashboard_exporter — 분석 필드 유지: 115/139개 (등급·조회수·수익)
-2026-12-25 02:24:48,964 [INFO] dashboard_exporter —   시리즈: 50개 내보내기 완료
-2026-12-25 02:24:48,975 [INFO] dashboard_exporter —   SNS 데이터: 50개 내보내기 완료
-2026-12-25 02:24:49,464 [INFO] gsc_fetcher — GSC 데이터 수집 완료: 0개 쿼리 / 0개 카테고리
-2026-12-25 02:24:49,955 [INFO] gsc_fetcher — GSC 데이터 수집 완료: 0개 쿼리 / 0개 카테고리
-2026-12-25 02:24:49,956 [INFO] gsc_fetcher — GSC 대시보드 데이터 저장: /home/runner/work/cli/cli/blog-automation/../docs/data/gsc.json
-2026-12-25 02:24:49,958 [INFO] dashboard_exporter —   학습 이력: 14주 내보내기 완료
-2026-12-25 02:24:49,960 [INFO] dashboard_exporter —   수리 이력: 50건 내보내기 완료
-2026-12-25 02:24:49,973 [INFO] post_manager —   포스트 레지스트리: 전체 300개 (게시 215 / 실패 0 / 대기 74)
-2026-12-25 02:24:49,973 [INFO] dashboard_exporter — 대시보드 데이터 내보내기 완료 → /home/runner/work/cli/cli/blog-automation/../docs/data
-2026-12-25 02:24:49,973 [INFO] dashboard_exporter —   포스트: 139개 / 실행 이력: 120개 / 블로그: 3개
-2026-12-25 02:24:49,974 [INFO] main — 대시보드 데이터 업데이트 완료
-2026-12-25 02:24:49,975 [INFO] main — 발행 요약: 게시 1건 / 검토 대기 0건 / 실패 0건
-2026-12-25 02:58:39,787 [INFO] main — 다중 블로그 모드: 3개 블로그 순차 실행
-2026-12-25 02:58:39,787 [INFO] main —   - [blog1] HOGU What?
-2026-12-25 02:58:39,787 [INFO] main —   - [blog2] HOGU 여행,스포츠,연예
-2026-12-25 02:58:39,787 [INFO] main —   - [blog3] 금융NEWS
-2026-12-25 02:58:39,791 [INFO] main — 오늘 처리할 발행 예약 편이 없습니다
-2026-12-25 03:07:37,737 [INFO] main — ============================================================
-2026-12-25 03:07:37,737 [INFO] main — [HOGU What?] 블로그 자동화 시작: 2026-12-25 03:07:37
-2026-12-25 03:07:37,737 [INFO] main — ============================================================
-2026-12-25 03:07:37,757 [INFO] keyword_collector — 타 블로그 최근 키워드 19개 중복 방지 코퍼스 합류
-2026-12-25 03:07:37,757 [INFO] keyword_collector — 포스팅 이력 코퍼스: 211개 항목 로드 (blog_id=blog1 중복 방지 기준)
-2026-12-25 03:07:37,789 [INFO] keyword_collector — 행사가 지난 시즌 예약 키워드 36개 제외: ['2026 추석 연휴 볼만한 영화 추천 방법', '10월 신작 드라마 OTT 비교 정리', '2026 가을 드라마 편성표 추천']...
-2026-12-25 03:07:37,789 [INFO] keyword_collector — 시즌 예약 키워드 1개 로드 (blog=blog1): ['2026 새해맞이 명소 직접 다녀온 후기']
-2026-12-25 03:07:41,548 [INFO] keyword_collector — Naver 실시간 뉴스 헤드라인 수집: 40개
-2026-12-25 03:07:47,167 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-25 03:07:47,180 [INFO] keyword_collector — Naver 뉴스 → 블로그 키워드 변환: 4개
-2026-12-25 03:07:47,180 [INFO] keyword_collector — 네이버 실시간 뉴스 키워드: 4개
-2026-12-25 03:07:47,550 [INFO] keyword_collector — 고CPC 키워드 1개 주입 (blog_id=blog1): ['여행자보험 가입 꼭 해야 할까 실제 보상 경험 후기']
-2026-12-25 03:07:48,064 [INFO] gsc_fetcher — GSC 데이터 수집 완료: 0개 쿼리 / 0개 카테고리
-2026-12-25 03:07:48,065 [INFO] gsc_fetcher — GSC 고성과 카테고리 순위: []
-2026-12-25 03:07:48,066 [INFO] keyword_collector — 시간대 기반 주제 우선순위 적용: noon → sports
-2026-12-25 03:07:48,072 [INFO] keyword_collector — 유사 주제 제외 2개: ['일본 프리미엄 여행상품 비교 추천 2026', '다낭 여행 저렴하게 가는 방법 유류할증료 인하 시기']
-2026-12-25 03:07:48,072 [INFO] keyword_collector — 경험 주장형 키워드 제외 2개: ['여행자보험 가입 꼭 해야 할까 실제 보상 경험 후기', '2026 새해맞이 명소 직접 다녀온 후기']
-2026-12-25 03:07:48,074 [INFO] keyword_collector —   [naver_realtime] 2개: ['겨울방학 스키 온천 여행지 추천 가이드', '연말연시 해외여행 숙소 예약 꿀팁 비교']
-2026-12-25 03:07:48,074 [INFO] keyword_collector — 최종 선정 키워드 2개: ['겨울방학 스키 온천 여행지 추천 가이드', '연말연시 해외여행 숙소 예약 꿀팁 비교']
-2026-12-25 03:07:48,074 [INFO] main — 수집된 키워드 2개: ['겨울방학 스키 온천 여행지 추천 가이드', '연말연시 해외여행 숙소 예약 꿀팁 비교']
-2026-12-25 03:07:48,080 [INFO] main — 자동 시리즈 대기 중 (마지막 시리즈 6일 전, 1일 후 활성화)
-2026-12-25 03:07:48,080 [INFO] main — 단독 포스트 대상 키워드 1개: ['겨울방학 스키 온천 여행지 추천 가이드']
-2026-12-25 03:07:48,094 [INFO] main — 
-[1/1] 키워드: '겨울방학 스키 온천 여행지 추천 가이드'
 2026-12-25 03:07:48,094 [INFO] content_generator — 포스트 생성 중: '겨울방학 스키 온천 여행지 추천 가이드'
 2026-12-25 03:07:52,886 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
 2026-12-25 03:07:52,887 [INFO] research_collector — 검색 의도: 겨울방학 기간 스키장과 온천을 함께 즐길 수 있는 여행지 정보를 찾는 의도
@@ -612,3 +498,193 @@
 2026-12-26 02:52:44,141 [INFO] main —   - [blog2] HOGU 여행,스포츠,연예
 2026-12-26 02:52:44,141 [INFO] main —   - [blog3] 금융NEWS
 2026-12-26 02:52:44,145 [INFO] main — 오늘 처리할 발행 예약 편이 없습니다
+2026-12-26 22:36:30,417 [INFO] main — ============================================================
+2026-12-26 22:36:30,417 [INFO] main — [HOGU What?] 블로그 자동화 시작: 2026-12-26 22:36:30
+2026-12-26 22:36:30,417 [INFO] main — ============================================================
+2026-12-26 22:36:30,436 [INFO] keyword_collector — 타 블로그 최근 키워드 18개 중복 방지 코퍼스 합류
+2026-12-26 22:36:30,436 [INFO] keyword_collector — 포스팅 이력 코퍼스: 210개 항목 로드 (blog_id=blog1 중복 방지 기준)
+2026-12-26 22:36:30,442 [INFO] keyword_collector — 행사가 지난 시즌 예약 키워드 36개 제외: ['2026 추석 연휴 볼만한 영화 추천 방법', '10월 신작 드라마 OTT 비교 정리', '2026 가을 드라마 편성표 추천']...
+2026-12-26 22:36:30,442 [INFO] keyword_collector — 시즌 예약 키워드 1개 로드 (blog=blog1): ['2026 새해맞이 명소 직접 다녀온 후기']
+2026-12-26 22:36:34,842 [INFO] keyword_collector — Naver 실시간 뉴스 헤드라인 수집: 40개
+2026-12-26 22:36:40,580 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-26 22:36:40,595 [INFO] keyword_collector — Naver 뉴스 → 블로그 키워드 변환: 4개
+2026-12-26 22:36:40,595 [INFO] keyword_collector — 네이버 실시간 뉴스 키워드: 4개
+2026-12-26 22:36:40,880 [INFO] keyword_collector — 고CPC 키워드 1개 주입 (blog_id=blog1): ['여행자보험 가입 꼭 해야 할까 실제 보상 경험 후기']
+2026-12-26 22:36:41,273 [INFO] gsc_fetcher — GSC 데이터 수집 완료: 0개 쿼리 / 0개 카테고리
+2026-12-26 22:36:41,273 [INFO] gsc_fetcher — GSC 고성과 카테고리 순위: []
+2026-12-26 22:36:41,274 [INFO] keyword_collector — 시간대 기반 주제 우선순위 적용: morning → travel
+2026-12-26 22:36:41,281 [INFO] keyword_collector — 유사 주제 제외 1개: ['일본 여행 프리미엄 상품 추천과 예약 꿀팁 2026']
+2026-12-26 22:36:41,281 [INFO] keyword_collector — 경험 주장형 키워드 제외 2개: ['여행자보험 가입 꼭 해야 할까 실제 보상 경험 후기', '2026 새해맞이 명소 직접 다녀온 후기']
+2026-12-26 22:36:41,283 [INFO] keyword_collector —   [naver_realtime] 2개: ['12월 신작 OTT 라인업 비교 추천', '겨울 스키장 온천 호텔 예약 꿀팁 설 연휴 얼리버드 할인']
+2026-12-26 22:36:41,283 [INFO] keyword_collector — 최종 선정 키워드 2개: ['12월 신작 OTT 라인업 비교 추천', '겨울 스키장 온천 호텔 예약 꿀팁 설 연휴 얼리버드 할인']
+2026-12-26 22:36:41,283 [INFO] main — 수집된 키워드 2개: ['12월 신작 OTT 라인업 비교 추천', '겨울 스키장 온천 호텔 예약 꿀팁 설 연휴 얼리버드 할인']
+2026-12-26 22:36:41,289 [INFO] main — 자동 시리즈 조건 충족 (마지막 시리즈: 7일 전)
+2026-12-26 22:36:45,208 [INFO] keyword_collector — 드라마 뉴스 헤드라인 수집: 40개
+2026-12-26 22:36:47,290 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-26 22:36:47,291 [INFO] keyword_collector — 화제 드라마 감지: ['너의 그라운드', '굿파트너2', '크로스2']
+2026-12-26 22:36:47,291 [INFO] main — [자동 드라마 시리즈] '너의 그라운드' 감지 — 리뷰 시리즈 기획 시작
+2026-12-26 22:36:51,530 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-26 22:36:51,531 [INFO] series_planner — 드라마 시리즈 기획 완료: '너의 그라운드 드라마 리뷰 시리즈' 3편
+2026-12-26 22:36:51,531 [INFO] main — [자동 시리즈] '너의 그라운드' 3편 기획 시작 (이후 단독 포스트 0개)
+2026-12-26 22:36:51,531 [INFO] main — ============================================================
+2026-12-26 22:36:51,531 [INFO] main — [HOGU What?] 시리즈 모드 시작: '너의 그라운드' 3편
+2026-12-26 22:36:51,531 [INFO] main — ============================================================
+2026-12-26 22:36:51,534 [INFO] main — 시리즈 기획 완료: '너의 그라운드 드라마 리뷰 시리즈'
+2026-12-26 22:36:51,534 [INFO] main —   편 1: 너의 그라운드 첫인상 솔직 리뷰
+2026-12-26 22:36:51,535 [INFO] main —   편 2: 너의 그라운드 등장인물 완벽 분석
+2026-12-26 22:36:51,535 [INFO] main —   편 3: 너의 그라운드 결말 총평 별점 공개
+2026-12-26 22:36:51,535 [INFO] main — 
+--- [1/3편] '너의 그라운드 첫인상 리뷰' 생성 중 ---
+2026-12-26 22:36:51,535 [INFO] content_generator — 시리즈 포스트 생성: '너의 그라운드 첫인상 리뷰' (1/3편)
+2026-12-26 22:36:56,906 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-26 22:36:56,907 [INFO] research_collector — 검색 의도: '너의 그라운드' 작품(웹툰/드라마/게임 등)의 첫 회 또는 초반부에 대한 사용자의 첫인상과 평가를 찾고자 
+2026-12-26 22:37:05,034 [INFO] research_collector — 자료 조사: 8개 수집 (신뢰 도메인 0개) — '너의 그라운드 첫인상 리뷰'
+2026-12-26 22:37:15,942 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-26 22:37:15,943 [INFO] evidence_builder — 자료팩 생성: 사실 4개 — '너의 그라운드 첫인상 리뷰'
+2026-12-26 22:37:17,363 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-26 22:37:17,364 [INFO] source_validator — 출처 검증: 1/4개 통과, 등급 분포 {'X': 3, 'D': 1}
+2026-12-26 22:37:17,373 [INFO] content_generator —   AI 제공자: CLAUDE (시도 1/3)
+2026-12-26 22:37:17,379 [WARNING] config — anthropic SDK가 'temperature' 인자를 받지 않아 제외하고 재시도합니다
+2026-12-26 22:37:17,731 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-26 22:38:28,961 [INFO] content_generator —   📌 핵심 요약 박스 삽입
+2026-12-26 22:38:28,961 [WARNING] content_generator — 컨텐츠 너무 짧음(366자, 최소 2500자) — 재시도 1/3
+2026-12-26 22:38:31,962 [INFO] content_generator —   AI 제공자: CLAUDE (시도 2/3)
+2026-12-26 22:38:31,962 [WARNING] config — anthropic SDK가 'temperature' 인자를 받지 않아 제외하고 재시도합니다
+2026-12-26 22:38:32,471 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-26 22:39:34,652 [INFO] content_generator —   📌 핵심 요약 박스 삽입
+2026-12-26 22:39:34,654 [WARNING] content_generator — 제목 정책 위반(['경험 주장: 솔직 후기']) — 재작성 요청 2/3
+2026-12-26 22:39:36,654 [INFO] content_generator —   AI 제공자: CLAUDE (시도 3/3)
+2026-12-26 22:39:36,654 [WARNING] config — anthropic SDK가 'temperature' 인자를 받지 않아 제외하고 재시도합니다
+2026-12-26 22:39:37,059 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-26 22:40:42,740 [INFO] content_generator —   📌 핵심 요약 박스 삽입
+2026-12-26 22:40:42,741 [INFO] content_generator — 출처 검증: 1개 유효 / 1개 제거
+2026-12-26 22:40:43,187 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-26 22:41:01,698 [INFO] content_generator — 팩트체크: 이슈 3건 발견, 1건 자동 수정 적용
+2026-12-26 22:41:01,698 [INFO] content_generator — 이미지 계획 3건 사용: ['baseball player stadium lights alone', 'baseball jersey desk laptop contract', 'tv remote schedule friday night']
+2026-12-26 22:41:01,922 [INFO] image_fetcher — 이미지 수집 성공: 'baseball player stadium lights alone' → 제목='baseball / pitcher / player / uniform / ' (관련성=0.60)
+2026-12-26 22:41:02,060 [INFO] image_fetcher — 이미지 수집 성공: 'baseball jersey desk laptop contract' → 제목='laptop / notebook / coffee / desk / work' (관련성=0.60)
+2026-12-26 22:41:02,191 [INFO] image_fetcher — 이미지 수집 성공: 'tv remote schedule friday night' → 제목='remote-control / tv-remote / television ' (관련성=0.50)
+2026-12-26 22:41:04,486 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-26 22:41:04,487 [INFO] image_fetcher — 이미지 관련성 검증: 1개 제거, 2개 유지
+2026-12-26 22:41:04,928 [INFO] image_mirror — 🖼️ 이미지 자체 호스팅 2장 (docs/images)
+2026-12-26 22:41:04,928 [INFO] content_generator — 이미지 2장 수집 완료 (최소 1 / 최대 3)
+2026-12-26 22:41:04,937 [INFO] content_generator — 시리즈 포스트 생성 완료: '[1편] 너의 그라운드 첫인상 리뷰, 장르 분위기 종합 정리' (2525자, 이미지 2개)
+2026-12-26 22:41:05,376 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-26 22:41:24,535 [INFO] adsense_validator — AdSense 검증 ⚠️ [REVIEW] 점수: 74/100 — '[1편] 너의 그라운드 첫인상 리뷰, 장르 분위기 종합 정리'
+2026-12-26 22:41:24,535 [INFO] adsense_validator —   ⚠️ 원본성 및 품질: 글자 수는 충족하나 단일 출처(eden08.com)에 의존한 추측성 해석이 많고 '2편에서 다루겠다' 식 분량 채우기가 반복됨
+2026-12-26 22:41:24,535 [INFO] adsense_validator —   ⚠️ 구조 및 가독성: H2 6개로 구조는 양호하나 일부 섹션(스포츠물/로맨스물 분석)에서 500자 이상 긴 단락이 발견됨
+2026-12-26 22:41:24,535 [INFO] adsense_validator —   ⚠️ E-E-A-T 신뢰도: 출처(eden08.com)와 날짜를 명시하고 불확실성을 인정하는 점은 긍정적이나 단일 출처 교차검증 부족
+2026-12-26 22:41:24,535 [INFO] adsense_validator —   ⚠️ 이미지 정책: Pixabay 라이선스 이미지로 저작권 문제는 없으나 정책상 기본값으로 warn 처리
+2026-12-26 22:41:24,535 [INFO] adsense_validator —   ⚠️ AI 생성 의심도: 📌⚠️💡 이모지 구획, '~것으로 보입니다/가능성이 있습니다' 등 유사 문형 반복으로 정형화된 패턴이 다소 보임
+2026-12-26 22:41:24,535 [WARNING] main —   ⚠️ [편 1] AdSense 검토 필요 — pending 저장 (점수: 74/100)
+2026-12-26 22:41:24,538 [INFO] main — 
+--- [2/3편] '너의 그라운드 등장인물 배우 연기력' 생성 중 ---
+2026-12-26 22:41:24,539 [INFO] content_generator — 시리즈 포스트 생성: '너의 그라운드 등장인물 배우 연기력' (2/3편)
+2026-12-26 22:41:29,263 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-26 22:41:29,264 [INFO] research_collector — 검색 의도: '너의 그라운드' 작품의 등장인물과 배우진, 각 배우의 연기력에 대한 평가 정보를 찾는 검색 의도
+2026-12-26 22:41:39,134 [INFO] research_collector — 자료 조사: 8개 수집 (신뢰 도메인 2개) — '너의 그라운드 등장인물 배우 연기력'
+2026-12-26 22:41:50,854 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-26 22:41:50,855 [INFO] evidence_builder — 자료팩 생성: 사실 6개 — '너의 그라운드 등장인물 배우 연기력'
+2026-12-26 22:41:57,158 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-26 22:41:57,159 [INFO] source_validator — 출처 검증: 3/6개 통과, 등급 분포 {'B': 3, 'X': 3}
+2026-12-26 22:41:58,831 [INFO] content_generator — [시리즈] 드라마/영화 참고 리뷰 데이터 수집 완료: '너의 그라운드 등장인물 배우 연기력'
+2026-12-26 22:41:58,831 [INFO] content_generator —   AI 제공자: CLAUDE (시도 1/3)
+2026-12-26 22:41:58,831 [WARNING] config — anthropic SDK가 'temperature' 인자를 받지 않아 제외하고 재시도합니다
+2026-12-26 22:41:59,201 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-26 22:43:23,618 [INFO] content_generator —   📌 핵심 요약 박스 삽입
+2026-12-26 22:43:23,989 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-26 22:43:47,980 [INFO] content_generator — 팩트체크 치환을 문장 단위로 적용 (삭제 요청): '(문장 삭제)'
+2026-12-26 22:43:47,980 [INFO] content_generator — 팩트체크 치환을 문장 단위로 적용 (삭제 요청): '(문장 삭제)'
+2026-12-26 22:43:47,980 [INFO] content_generator — 팩트체크: 이슈 4건 발견, 2건 자동 수정 적용
+2026-12-26 22:43:47,980 [INFO] content_generator — 이미지 계획 3건 사용: ['baseball pitcher romance drama scene', 'law office baseball team office', 'tv ratings graph living room']
+2026-12-26 22:43:48,187 [INFO] image_fetcher — 이미지 수집 성공: 'baseball pitcher romance drama scene' → 제목='baseball / pitcher / baseball-pitcher / ' (관련성=0.40)
+2026-12-26 22:43:48,359 [INFO] image_fetcher — 이미지 수집 성공: 'law office baseball team office' → 제목='business / meeting / handshake / office ' (관련성=0.50)
+2026-12-26 22:43:48,891 [WARNING] image_fetcher — 이미지 없음: 'tv ratings graph living room'
+2026-12-26 22:43:51,980 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-26 22:43:52,362 [INFO] image_mirror — 🖼️ 이미지 자체 호스팅 2장 (docs/images)
+2026-12-26 22:43:52,362 [INFO] content_generator — 이미지 2장 수집 완료 (최소 1 / 최대 3)
+2026-12-26 22:43:52,370 [INFO] content_generator — 시리즈 포스트 생성 완료: '[2편] 너의 그라운드 등장인물 관계도와 연기력 평가' (3303자, 이미지 2개)
+2026-12-26 22:43:52,715 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-26 22:44:11,562 [INFO] adsense_validator — AdSense 검증 ✅ [UPLOAD] 점수: 84/100 — '[2편] 너의 그라운드 등장인물 관계도와 연기력 평가'
+2026-12-26 22:44:11,562 [INFO] adsense_validator —   ⚠️ 원본성 및 품질: 글자수(3303자)는 기준 충족하나 등장인물/줄거리/캐스팅 정보가 공개 자료 재구성 위주로 독창적 수치·사례 제시가 부족함
+2026-12-26 22:44:11,562 [INFO] adsense_validator —   ⚠️ E-E-A-T 신뢰도: 시청률(1.6%)·제작진명 등 구체적 정보는 있으나 본문 내 출처(기관명·시점) 명시가 부족함
+2026-12-26 22:44:11,562 [INFO] adsense_validator —   ⚠️ 이미지 정책: Pixabay 출처는 명시됐으나 alt텍스트 여부 불명확 및 드라마 내용과 직접 연관성 낮은 스톡 이미지 사용
+2026-12-26 22:44:11,895 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-26 22:44:46,126 [INFO] final_editor —   ✏️ 메타 설명 교정 (122자)
+2026-12-26 22:44:46,126 [INFO] final_editor —   ✅ 3차 최종 편집 완료 — 메타 설명·슬러그·대표 이미지를 신규 구성하고 긴 문단을 모바일 친화적으로 분할했으며, 기존 요약 박스와 표 구조는 유지한 채 이미지 alt 텍스트를 구체화했습니다.
+2026-12-26 22:44:46,228 [INFO] related_posts — 내려간 글 1편을 관련 포스트 후보에서 제외
+2026-12-26 22:44:46,230 [INFO] related_posts — 관련 포스트 3개 섹션 생성
+2026-12-26 22:44:46,231 [INFO] blogger_uploader — 업로드 대상 블로그: HOGU What? (blog_id=4782599180249292575)
+2026-12-26 22:44:46,865 [INFO] blogger_uploader — 업로드 성공: https://www.hoguwhat.com/2026/12/2.html
+2026-12-26 22:44:46,866 [INFO] main —   ✅ 편 2 업로드 완료: https://www.hoguwhat.com/2026/12/2.html
+2026-12-26 22:44:49,869 [INFO] main — 
+--- [3/3편] '너의 그라운드 결말 OST 별점' 생성 중 ---
+2026-12-26 22:44:49,870 [INFO] content_generator — 시리즈 포스트 생성: '너의 그라운드 결말 OST 별점' (3/3편)
+2026-12-26 22:44:55,556 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-26 22:44:55,557 [INFO] research_collector — 검색 의도: 드라마 '너의 그라운드'의 결말 내용, OST 음악 정보, 시청자 평점/별점을 확인하려는 검색 의도
+2026-12-26 22:45:05,858 [INFO] research_collector — 자료 조사: 8개 수집 (신뢰 도메인 1개) — '너의 그라운드 결말 OST 별점'
+2026-12-26 22:45:11,725 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-26 22:45:11,726 [INFO] evidence_builder — 자료팩 생성: 사실 0개 — '너의 그라운드 결말 OST 별점'
+2026-12-26 22:45:12,945 [INFO] content_generator — [시리즈] 드라마/영화 참고 리뷰 데이터 수집 완료: '너의 그라운드 결말 OST 별점'
+2026-12-26 22:45:12,945 [INFO] content_generator —   AI 제공자: CLAUDE (시도 1/3)
+2026-12-26 22:45:12,945 [WARNING] config — anthropic SDK가 'temperature' 인자를 받지 않아 제외하고 재시도합니다
+2026-12-26 22:45:13,258 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-26 22:46:24,388 [INFO] content_generator —   📌 핵심 요약 박스 삽입
+2026-12-26 22:46:24,842 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-26 22:46:36,807 [INFO] content_generator — 팩트체크: 이슈 2건 발견, 2건 자동 수정 적용
+2026-12-26 22:46:36,807 [INFO] content_generator — 이미지 계획 3건 사용: ['drama finale scene screen', 'streaming recommendation screen', 'listening music app phone']
+2026-12-26 22:46:37,043 [INFO] image_fetcher — 이미지 수집 성공: 'drama finale scene screen' → 제목='cinema / the-end / audience / movie / sc' (관련성=0.50)
+2026-12-26 22:46:37,200 [INFO] image_fetcher — 이미지 수집 성공: 'streaming recommendation screen' → 제목='couple / woman / man / laptop / headphon' (관련성=0.67)
+2026-12-26 22:46:37,449 [INFO] image_fetcher — 이미지 수집 성공: 'listening music app phone' → 제목='smartphone / earphone / headphone / musi' (관련성=0.75)
+2026-12-26 22:46:39,179 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-26 22:46:39,180 [INFO] image_fetcher — 이미지 관련성 검증: 1개 제거, 2개 유지
+2026-12-26 22:46:39,645 [INFO] image_mirror — 🖼️ 이미지 자체 호스팅 2장 (docs/images)
+2026-12-26 22:46:39,645 [INFO] content_generator — 이미지 2장 수집 완료 (최소 1 / 최대 3)
+2026-12-26 22:46:39,653 [INFO] content_generator — 시리즈 포스트 생성 완료: '[3편] 너의 그라운드 결말 총평과 OST, 별점 총정리' (2574자, 이미지 2개)
+2026-12-26 22:46:39,945 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-26 22:46:57,863 [INFO] adsense_validator — AdSense 검증 ⚠️ [REVIEW] 점수: 74/100 — '[3편] 너의 그라운드 결말 총평과 OST, 별점 총정리'
+2026-12-26 22:46:57,863 [INFO] adsense_validator —   ⚠️ 원본성 및 품질: 글자수는 충족하나 작품명·가수명·구체 수치 없이 일반론적 서술로 채워져 독창적 깊이가 부족함
+2026-12-26 22:46:57,863 [INFO] adsense_validator —   ⚠️ 구조 및 가독성: H2 5개로 구조는 양호하나 일부 단락이 500자 이상으로 길게 이어짐
+2026-12-26 22:46:57,864 [INFO] adsense_validator —   ⚠️ E-E-A-T 신뢰도: 출처 2개와 플랫폼명 언급은 있으나 구체 수치·날짜·기관 교차검증이 부족함
+2026-12-26 22:46:57,864 [INFO] adsense_validator —   ⚠️ 이미지 정책: Pixabay 출처 이미지와 설명은 있으나 정책상 기본 warn 처리
+2026-12-26 22:46:57,864 [INFO] adsense_validator —   ⚠️ AI 생성 의심도: '다음 항목에서 짚어볼게요' 등 유사 전환구 반복으로 템플릿화된 패턴이 다소 보임
+2026-12-26 22:46:57,864 [WARNING] main —   ⚠️ [편 3] AdSense 검토 필요 — pending 저장 (점수: 74/100)
+2026-12-26 22:46:57,886 [INFO] dashboard_exporter —   검토 대기 저장: [1편] 너의 그라운드 첫인상 리뷰, 장르 분위기 종합 정리 (9321자 HTML)
+2026-12-26 22:46:57,887 [INFO] dashboard_exporter —   검토 대기 저장: [3편] 너의 그라운드 결말 총평과 OST, 별점 총정리 (10932자 HTML)
+2026-12-26 22:46:57,930 [INFO] pending_store — 검토 대기 저장: 목록 64건 / 보관 206건 / 본문 64건
+2026-12-26 22:46:57,930 [INFO] dashboard_exporter — 검토 대기 포스트 저장 완료: 2개 추가 (총 270개)
+2026-12-26 22:46:57,958 [INFO] dashboard_exporter — 실행 이력 저장 완료 (총 158개)
+2026-12-26 22:46:57,970 [INFO] dashboard_exporter — 분석 필드 유지: 110/142개 (등급·조회수·수익)
+2026-12-26 22:46:57,989 [INFO] dashboard_exporter —   시리즈: 50개 내보내기 완료
+2026-12-26 22:46:58,004 [INFO] dashboard_exporter —   SNS 데이터: 50개 내보내기 완료
+2026-12-26 22:46:58,399 [INFO] gsc_fetcher — GSC 데이터 수집 완료: 0개 쿼리 / 0개 카테고리
+2026-12-26 22:46:58,759 [INFO] gsc_fetcher — GSC 데이터 수집 완료: 0개 쿼리 / 0개 카테고리
+2026-12-26 22:46:58,760 [INFO] gsc_fetcher — GSC 대시보드 데이터 저장: /home/runner/work/cli/cli/blog-automation/../docs/data/gsc.json
+2026-12-26 22:46:58,763 [INFO] dashboard_exporter —   학습 이력: 14주 내보내기 완료
+2026-12-26 22:46:58,765 [INFO] dashboard_exporter —   수리 이력: 50건 내보내기 완료
+2026-12-26 22:46:58,781 [INFO] post_manager —   포스트 레지스트리: 전체 300개 (게시 214 / 실패 0 / 대기 75)
+2026-12-26 22:46:58,781 [INFO] dashboard_exporter — 대시보드 데이터 내보내기 완료 → /home/runner/work/cli/cli/blog-automation/../docs/data
+2026-12-26 22:46:58,781 [INFO] dashboard_exporter —   포스트: 142개 / 실행 이력: 120개 / 블로그: 3개
+2026-12-26 22:46:58,782 [INFO] main — 대시보드 데이터 업데이트 완료
+2026-12-26 22:46:58,782 [INFO] main — 
+============================================================
+2026-12-26 22:46:58,782 [INFO] main — [HOGU What?] 시리즈 완료: 1/3편 성공
+2026-12-26 22:46:58,782 [INFO] main — ============================================================
+2026-12-26 22:46:58,782 [INFO] main — 단독 포스트 대상 키워드 0개: []
+2026-12-26 22:46:58,802 [INFO] post_manager — run_history 마이그레이션: 3개 포스트 추가
+2026-12-26 22:46:58,802 [INFO] main — 
+============================================================
+2026-12-26 22:46:58,802 [INFO] main — [HOGU What?] 완료: 게시 0개 / 검토 대기 0개 / 실패 0개
+2026-12-26 22:46:58,802 [INFO] main — ============================================================
+2026-12-26 22:46:58,826 [INFO] dashboard_exporter — 실행 이력 저장 완료 (총 159개)
+2026-12-26 22:46:58,839 [INFO] dashboard_exporter — 분석 필드 유지: 110/142개 (등급·조회수·수익)
+2026-12-26 22:46:58,855 [INFO] dashboard_exporter —   시리즈: 50개 내보내기 완료
+2026-12-26 22:46:58,870 [INFO] dashboard_exporter —   SNS 데이터: 50개 내보내기 완료
+2026-12-26 22:46:58,870 [INFO] gsc_fetcher — GSC 대시보드 데이터 저장: /home/runner/work/cli/cli/blog-automation/../docs/data/gsc.json
+2026-12-26 22:46:58,873 [INFO] dashboard_exporter —   학습 이력: 14주 내보내기 완료
+2026-12-26 22:46:58,875 [INFO] dashboard_exporter —   수리 이력: 50건 내보내기 완료
+2026-12-26 22:46:58,891 [INFO] post_manager —   포스트 레지스트리: 전체 300개 (게시 212 / 실패 2 / 대기 75)
+2026-12-26 22:46:58,891 [INFO] dashboard_exporter — 대시보드 데이터 내보내기 완료 → /home/runner/work/cli/cli/blog-automation/../docs/data
+2026-12-26 22:46:58,892 [INFO] dashboard_exporter —   포스트: 142개 / 실행 이력: 120개 / 블로그: 3개
+2026-12-26 22:46:58,892 [INFO] main — 대시보드 데이터 업데이트 완료
+2026-12-26 22:46:58,893 [INFO] main — 발행 요약: 게시 1건 / 검토 대기 2건 / 실패 0건

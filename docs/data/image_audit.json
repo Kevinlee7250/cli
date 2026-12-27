@@ -1,5 +1,5 @@
 {
-  "auditedAt": "2026-12-20T00:29:24.443446+00:00",
+  "auditedAt": "2026-12-27T01:11:48.543685+00:00",
   "applied": true,
   "aiJudged": false,
   "blogFilter": "",
@@ -16,19 +16,20 @@
   ],
   "incompleteBlogs": [],
   "stoppedAtLimit": false,
-  "scanned": 294,
-  "withIssues": 208,
-  "targeted": 4,
-  "fixed": 4,
+  "scanned": 319,
+  "withIssues": 231,
+  "targeted": 8,
+  "fixed": 8,
   "issueCounts": {
-    "insufficient": 207,
-    "weak_alt": 5,
-    "suspect": 5
+    "insufficient": 228,
+    "weak_alt": 7,
+    "suspect": 7,
+    "broken": 2
   },
   "posts": [
     {
-      "title": "연말 겨울 해외여행 저렴하게 가는 법 2026 항공권 특가",
-      "url": "https://www.hoguwhat.com/2026/12/2026_0348778457.html",
+      "title": "너의 그라운드 첫인상 리뷰 종합정리",
+      "url": "https://www.hoguwhat.com/2026/12/blog-post_27.html",
       "images": 1,
       "needed": 3,
       "issues": [
@@ -43,38 +44,173 @@
       ]
     },
     {
-      "title": "굿파트너2 결말 총평 정리 | 별점·OST·추천 드라마",
-      "url": "https://www.hoguwhat.com/2026/12/2-ost.html",
+      "title": "[2편] 너의 그라운드 등장인물 관계도와 연기력 평가",
+      "url": "https://www.hoguwhat.com/2026/12/2.html",
       "images": 2,
-      "needed": 2,
+      "needed": 3,
       "issues": [
         {
+          "type": "insufficient",
+          "detail": "이미지 2장 (권장 3장)"
+        },
+        {
           "type": "weak_alt",
-          "url": "https://kevinlee7250.github.io/cli/images/f81c858bff103a53.jpg",
-          "detail": "본문과 겹치는 말이 없는 alt (\"이혼 소송 서류를 검토하는 변호사의 손 이미지\")",
-          "alt": "이혼 소송 서류를 검토하는 변호사의 손 이미지"
+          "url": "https://kevinlee7250.github.io/cli/images/c114ce3be20e366c.jpg",
+          "detail": "본문과 겹치는 말이 없는 alt (\"로펌과 에이전트 사무실 느낌을 함께 보여주는 이미지\")",
+          "alt": "로펌과 에이전트 사무실 느낌을 함께 보여주는 이미지"
         },
         {
           "type": "suspect",
-          "url": "https://kevinlee7250.github.io/cli/images/f81c858bff103a53.jpg",
+          "url": "https://kevinlee7250.github.io/cli/images/c114ce3be20e366c.jpg",
           "detail": "관련성 낮음 (점수 0.0) — --ai로 확정 판정",
           "score": 0.0,
-          "alt": "이혼 소송 서류를 검토하는 변호사의 손 이미지",
-          "imageTerms": "이혼 소송 서류를 검토하는 변호사의 손 이미지 f81c858bff103a53",
+          "alt": "로펌과 에이전트 사무실 느낌을 함께 보여주는 이미지",
+          "imageTerms": "로펌과 에이전트 사무실 느낌을 함께 보여주는 이미지 c114ce3be20e366c",
           "postTerms": [
-            "굿파트너",
-            "결말",
-            "총평",
-            "별점",
-            "OST",
-            "드라마"
+            "너의",
+            "그라운드",
+            "등장인물",
+            "관계도와",
+            "연기력",
+            "평가"
           ]
         }
       ],
       "blog": "HOGU What?",
       "actions": [
-        "alt 재작성 → \"굿파트너2 결말 총평 정리 관련 이미지\" (캡션 포함)",
+        "alt 재작성 → \"[2편] 너의 그라운드 등장인물 관계도와 연기력 평가 관련 이미지\" (캡션 포함)",
         "캡션 동기화 2건"
+      ]
+    },
+    {
+      "title": "다낭 재방문 가성비 코스 정리: 일정·숙소 위치·통신 준비 팁",
+      "url": "https://www.hoguwhat.com/2026/12/esim.html",
+      "images": 1,
+      "needed": 2,
+      "issues": [
+        {
+          "type": "insufficient",
+          "detail": "이미지 1장 (권장 2장)"
+        }
+      ],
+      "blog": "HOGU What?",
+      "actions": [
+        "변경 없음"
+      ]
+    },
+    {
+      "title": "겨울방학 스키 온천 여행지 추천 비교",
+      "url": "https://www.hoguwhat.com/2026/12/blog-post_25.html",
+      "images": 1,
+      "needed": 3,
+      "issues": [
+        {
+          "type": "insufficient",
+          "detail": "이미지 1장 (권장 3장)"
+        }
+      ],
+      "blog": "HOGU What?",
+      "actions": [
+        "변경 없음"
+      ]
+    },
+    {
+      "title": "2026 겨울 해외여행지 비교: 홍콩·다낭·일본 설경",
+      "url": "https://www.hoguwhat.com/2026/12/2026_0707269887.html",
+      "images": 1,
+      "needed": 2,
+      "issues": [
+        {
+          "type": "insufficient",
+          "detail": "이미지 1장 (권장 2장)"
+        }
+      ],
+      "blog": "HOGU What?",
+      "actions": [
+        "변경 없음"
+      ]
+    },
+    {
+      "title": "2026 호텔 예약 방식 비교: OTA·여행사 관광 트렌드 분석",
+      "url": "https://www.hoguwhat.com/2026/12/2026-ota.html",
+      "images": 1,
+      "needed": 2,
+      "issues": [
+        {
+          "type": "insufficient",
+          "detail": "이미지 1장 (권장 2장)"
+        }
+      ],
+      "blog": "HOGU What?",
+      "actions": [
+        "변경 없음"
+      ]
+    },
+    {
+      "title": "다낭 여행 추천 코스와 유류할증료 인하 시기 확인법 총정리",
+      "url": "https://www.hoguwhat.com/2026/12/blog-post_22.html",
+      "images": 2,
+      "needed": 2,
+      "issues": [
+        {
+          "type": "weak_alt",
+          "url": "https://kevinlee7250.github.io/cli/images/3336270d5a956c0b.jpg",
+          "detail": "본문과 겹치는 말이 없는 alt (\"호이안 올드타운의 등불 거리 야경 모습\")",
+          "alt": "호이안 올드타운의 등불 거리 야경 모습"
+        },
+        {
+          "type": "suspect",
+          "url": "https://kevinlee7250.github.io/cli/images/3336270d5a956c0b.jpg",
+          "detail": "관련성 낮음 (점수 0.0) — --ai로 확정 판정",
+          "score": 0.0,
+          "alt": "호이안 올드타운의 등불 거리 야경 모습",
+          "imageTerms": "호이안 올드타운의 등불 거리 야경 모습 3336270d5a956c0b",
+          "postTerms": [
+            "다낭",
+            "여행",
+            "코스와",
+            "유류할증료",
+            "인하",
+            "시기"
+          ]
+        }
+      ],
+      "blog": "HOGU What?",
+      "actions": [
+        "alt 재작성 → \"다낭 여행 추천 코스와 유류할증료 인하 시기 확인법 총정리 관련 이미지\" (캡션 포함)",
+        "캡션 동기화 2건"
+      ]
+    },
+    {
+      "title": "2026년 연말 모임 장소 추천 후기 완벽 체크리스트 정리",
+      "url": "https://www.hoguwhat.com/2026/12/2026_01331488923.html",
+      "images": 1,
+      "needed": 3,
+      "issues": [
+        {
+          "type": "insufficient",
+          "detail": "이미지 1장 (권장 3장)"
+        }
+      ],
+      "blog": "HOGU What?",
+      "actions": [
+        "변경 없음"
+      ]
+    },
+    {
+      "title": "연말 겨울 해외여행 저렴하게 가는 법 2026 항공권 특가",
+      "url": "https://www.hoguwhat.com/2026/12/2026_0348778457.html",
+      "images": 1,
+      "needed": 3,
+      "issues": [
+        {
+          "type": "insufficient",
+          "detail": "이미지 1장 (권장 3장)"
+        }
+      ],
+      "blog": "HOGU What?",
+      "actions": [
+        "변경 없음"
       ]
     },
     {
@@ -102,34 +238,11 @@
         {
           "type": "insufficient",
           "detail": "이미지 1장 (권장 3장)"
-        },
-        {
-          "type": "weak_alt",
-          "url": "https://kevinlee7250.github.io/cli/images/c5f379e270053408.jpg",
-          "detail": "본문과 겹치는 말이 없는 alt (\"노트북과 지도 앱으로 항공권과 숙소 일정을 비교하는 모\")",
-          "alt": "노트북과 지도 앱으로 항공권과 숙소 일정을 비교하는 모습"
-        },
-        {
-          "type": "suspect",
-          "url": "https://kevinlee7250.github.io/cli/images/c5f379e270053408.jpg",
-          "detail": "관련성 낮음 (점수 0.0) — --ai로 확정 판정",
-          "score": 0.0,
-          "alt": "노트북과 지도 앱으로 항공권과 숙소 일정을 비교하는 모습",
-          "imageTerms": "노트북과 지도 앱으로 항공권과 숙소 일정을 비교하는 모습 c5f379e270053408",
-          "postTerms": [
-            "메타",
-            "뮤즈",
-            "GPT",
-            "제미나이",
-            "여행",
-            "AI"
-          ]
         }
       ],
       "blog": "HOGU What?",
       "actions": [
-        "alt 재작성 → \"메타 뮤즈·챗GPT·제미나이 여행 AI 비서 비교 2026 관련 이미지\" (캡션 포함)",
-        "캡션 동기화 1건"
+        "변경 없음"
       ]
     },
     {
@@ -157,57 +270,11 @@
         {
           "type": "insufficient",
           "detail": "이미지 2장 (권장 3장)"
-        },
-        {
-          "type": "weak_alt",
-          "url": "https://kevinlee7250.github.io/cli/images/0d8a202890a30cf0.jpg",
-          "detail": "본문과 겹치는 말이 없는 alt (\"겨울 캠핑장 텐트 안에서 담요를 덮고 태블릿으로 영상을\")",
-          "alt": "겨울 캠핑장 텐트 안에서 담요를 덮고 태블릿으로 영상을 시청하는 모습"
-        },
-        {
-          "type": "suspect",
-          "url": "https://kevinlee7250.github.io/cli/images/0d8a202890a30cf0.jpg",
-          "detail": "관련성 낮음 (점수 0.0) — --ai로 확정 판정",
-          "score": 0.0,
-          "alt": "겨울 캠핑장 텐트 안에서 담요를 덮고 태블릿으로 영상을 시청하는 모습",
-          "imageTerms": "겨울 캠핑장 텐트 안에서 담요를 덮고 태블릿으로 영상을 시청하는 모습 0d8a202890a30cf0",
-          "postTerms": [
-            "OTT",
-            "연말",
-            "볼만한",
-            "드라마",
-            "영화",
-            "모음"
-          ]
-        },
-        {
-          "type": "weak_alt",
-          "url": "https://kevinlee7250.github.io/cli/images/827d299011ab07d2.jpg",
-          "detail": "본문과 겹치는 말이 없는 alt (\"글램핑장 실내에 설치된 스마트TV와 와이파이 공유기\")",
-          "alt": "글램핑장 실내에 설치된 스마트TV와 와이파이 공유기"
-        },
-        {
-          "type": "suspect",
-          "url": "https://kevinlee7250.github.io/cli/images/827d299011ab07d2.jpg",
-          "detail": "관련성 낮음 (점수 0.0) — --ai로 확정 판정",
-          "score": 0.0,
-          "alt": "글램핑장 실내에 설치된 스마트TV와 와이파이 공유기",
-          "imageTerms": "글램핑장 실내에 설치된 스마트TV와 와이파이 공유기 827d299011ab07d2",
-          "postTerms": [
-            "OTT",
-            "연말",
-            "볼만한",
-            "드라마",
-            "영화",
-            "모음"
-          ]
         }
       ],
       "blog": "HOGU What?",
       "actions": [
-        "alt 재작성 → \"12월 OTT 추천, 연말 볼만한 드라마·영화 모음 총정리 관련 이미지\" (캡션 포함)",
-        "alt 재작성 → \"12월 OTT 추천, 연말 볼만한 드라마·영화 모음 총정리 관련 이미지\" (캡션 포함)",
-        "캡션 동기화 2건"
+        "변경 없음"
       ]
     },
     {
@@ -219,34 +286,11 @@
         {
           "type": "insufficient",
           "detail": "이미지 1장 (권장 3장)"
-        },
-        {
-          "type": "weak_alt",
-          "url": "https://kevinlee7250.github.io/cli/images/87304d18bd1680a4.jpg",
-          "detail": "본문과 겹치는 말이 없는 alt (\"음악 스트리밍 앱으로 신곡 발매 소식을 확인하는 모습\")",
-          "alt": "음악 스트리밍 앱으로 신곡 발매 소식을 확인하는 모습"
-        },
-        {
-          "type": "suspect",
-          "url": "https://kevinlee7250.github.io/cli/images/87304d18bd1680a4.jpg",
-          "detail": "관련성 낮음 (점수 0.0) — --ai로 확정 판정",
-          "score": 0.0,
-          "alt": "음악 스트리밍 앱으로 신곡 발매 소식을 확인하는 모습",
-          "imageTerms": "음악 스트리밍 앱으로 신곡 발매 소식을 확인하는 모습 87304d18bd1680a4",
-          "postTerms": [
-            "상반기",
-            "아이돌",
-            "컴백",
-            "정보",
-            "확정과",
-            "추측"
-          ]
         }
       ],
       "blog": "HOGU What?",
       "actions": [
-        "alt 재작성 → \"2027 상반기 아이돌 컴백 정보, 확정과 추측 구분해 정리 관련 이미지\" (캡션 포함)",
-        "캡션 동기화 1건"
+        "변경 없음"
       ]
     },
     {
@@ -1130,6 +1174,143 @@
       ]
     },
     {
+      "title": "KBS·SBS·MBC 연기대상 수상 기준 비교",
+      "url": "https://hogugolfntraval.blogspot.com/2026/12/kbssbsmbc.html",
+      "images": 1,
+      "needed": 2,
+      "issues": [
+        {
+          "type": "insufficient",
+          "detail": "이미지 1장 (권장 2장)"
+        }
+      ],
+      "blog": "HOGU 여행,스포츠,연예",
+      "actions": [
+        "변경 없음"
+      ]
+    },
+    {
+      "title": "겨울 골프장 라운딩 준비물 체크리스트",
+      "url": "https://hogugolfntraval.blogspot.com/2026/12/blog-post_25.html",
+      "images": 2,
+      "needed": 2,
+      "issues": [
+        {
+          "type": "broken",
+          "url": "https://pixabay.com/get/gfffdf136512fabebd4f64f419fc308ed12c8ef301aac608f220bc0389ff3dd7051f81f6883f2680b06e3d62617f48946089b949841e4868edb391336c4b5eb34_640.jpg",
+          "detail": "HTTP 400 (만료된 주소)"
+        }
+      ],
+      "blog": "HOGU 여행,스포츠,연예",
+      "actions": [
+        "broken 교체 → pixabay",
+        "캡션 동기화 2건"
+      ]
+    },
+    {
+      "title": "호텔 AI 컨시어지 도입 현황과 전망",
+      "url": "https://hogugolfntraval.blogspot.com/2026/12/ai_02021893356.html",
+      "images": 1,
+      "needed": 2,
+      "issues": [
+        {
+          "type": "insufficient",
+          "detail": "이미지 1장 (권장 2장)"
+        }
+      ],
+      "blog": "HOGU 여행,스포츠,연예",
+      "actions": [
+        "변경 없음"
+      ]
+    },
+    {
+      "title": "2027년형 AI TV 기능 비교, 스포츠·드라마 시청 전 체크리스트",
+      "url": "https://hogugolfntraval.blogspot.com/2026/12/2027-ai-tv_01812596208.html",
+      "images": 1,
+      "needed": 3,
+      "issues": [
+        {
+          "type": "insufficient",
+          "detail": "이미지 1장 (권장 3장)"
+        }
+      ],
+      "blog": "HOGU 여행,스포츠,연예",
+      "actions": [
+        "변경 없음"
+      ]
+    },
+    {
+      "title": "2026 연말 모임 장소 선택 가이드: 상황별 체크리스트 총정리",
+      "url": "https://hogugolfntraval.blogspot.com/2026/12/2026_01013785594.html",
+      "images": 2,
+      "needed": 3,
+      "issues": [
+        {
+          "type": "insufficient",
+          "detail": "이미지 2장 (권장 3장)"
+        }
+      ],
+      "blog": "HOGU 여행,스포츠,연예",
+      "actions": [
+        "변경 없음"
+      ]
+    },
+    {
+      "title": "2026 연말 모임 장소 후기 비교: 분위기·가격·접근성 총정리",
+      "url": "https://hogugolfntraval.blogspot.com/2026/12/2026_0888318527.html",
+      "images": 1,
+      "needed": 3,
+      "issues": [
+        {
+          "type": "insufficient",
+          "detail": "이미지 1장 (권장 3장)"
+        },
+        {
+          "type": "weak_alt",
+          "url": "https://kevinlee7250.github.io/cli/images/2d2b6eb649c01119.jpg",
+          "detail": "본문과 겹치는 말이 없는 alt (\"심야까지 운영되는 소규모 포장마차 골목 풍경\")",
+          "alt": "심야까지 운영되는 소규모 포장마차 골목 풍경"
+        },
+        {
+          "type": "suspect",
+          "url": "https://kevinlee7250.github.io/cli/images/2d2b6eb649c01119.jpg",
+          "detail": "관련성 낮음 (점수 0.0) — --ai로 확정 판정",
+          "score": 0.0,
+          "alt": "심야까지 운영되는 소규모 포장마차 골목 풍경",
+          "imageTerms": "심야까지 운영되는 소규모 포장마차 골목 풍경 2d2b6eb649c01119",
+          "postTerms": [
+            "연말",
+            "모임",
+            "장소",
+            "비교",
+            "분위기",
+            "가격"
+          ]
+        }
+      ],
+      "blog": "HOGU 여행,스포츠,연예",
+      "actions": [
+        "alt 재작성 → \"2026 연말 모임 장소 후기 비교: 분위기·가격·접근성 총정리 관련 이미지\" (캡션 포함)",
+        "캡션 동기화 1건"
+      ]
+    },
+    {
+      "title": "가을 골프 여행지 추천 비교와 골프 앱 활용법 완전정리",
+      "url": "https://hogugolfntraval.blogspot.com/2026/12/blog-post_22.html",
+      "images": 1,
+      "needed": 2,
+      "issues": [
+        {
+          "type": "insufficient",
+          "detail": "이미지 1장 (권장 2장)"
+        }
+      ],
+      "blog": "HOGU 여행,스포츠,연예",
+      "actions": [
+        "변경 없음"
+      ]
+    },
+    {
       "title": "2027년형 AI TV 스포츠모드 구매 체크리스트 총정리",
       "url": "https://hogugolfntraval.blogspot.com/2026/12/2027-ai-tv.html",
       "images": 1,
@@ -1506,230 +1687,6 @@
         {
           "type": "insufficient",
           "detail": "이미지 2장 (권장 3장)"
-        }
-      ],
-      "blog": "HOGU 여행,스포츠,연예",
-      "actions": [
-        "변경 없음"
-      ]
-    },
-    {
-      "title": "2026 수능 이후 할 일 리스트 추천, 스포츠·드라마 총정리",
-      "url": "https://hogugolfntraval.blogspot.com/2026/10/2026_01958576024.html",
-      "images": 1,
-      "needed": 2,
-      "issues": [
-        {
-          "type": "insufficient",
-          "detail": "이미지 1장 (권장 2장)"
-        }
-      ],
-      "blog": "HOGU 여행,스포츠,연예",
-      "actions": [
-        "변경 없음"
-      ]
-    },
-    {
-      "title": "2026 재수 결정 체크리스트, 체대 입시 수능 기준 정리",
-      "url": "https://hogugolfntraval.blogspot.com/2026/10/2026_01219604285.html",
-      "images": 2,
-      "needed": 3,
-      "issues": [
-        {
-          "type": "insufficient",
-          "detail": "이미지 2장 (권장 3장)"
-        }
-      ],
-      "blog": "HOGU 여행,스포츠,연예",
-      "actions": [
-        "변경 없음"
-      ]
-    },
-    {
-      "title": "강원도 캠핑장 밤 기온차 대비, 지역별 숫자로 확인하기",
-      "url": "https://hogugolfntraval.blogspot.com/2026/10/blog-post_22.html",
-      "images": 1,
-      "needed": 2,
-      "issues": [
-        {
-          "type": "insufficient",
-          "detail": "이미지 1장 (권장 2장)"
-        }
-      ],
-      "blog": "HOGU 여행,스포츠,연예",
-      "actions": [
-        "변경 없음"
-      ]
-    },
-    {
-      "title": "[1편] 강원도 첫 캠핑 실패 사례 종합, 준비물 체크리스트",
-      "url": "https://hogugolfntraval.blogspot.com/2026/10/1.html",
-      "images": 2,
-      "needed": 3,
-      "issues": [
-        {
-          "type": "insufficient",
-          "detail": "이미지 2장 (권장 3장)"
-        }
-      ],
-      "blog": "HOGU 여행,스포츠,연예",
-      "actions": [
-        "변경 없음"
-      ]
-    },
-    {
-      "title": "할로윈 소품 다이소 솔직 비교 후기, 생일카페 꾸미기 총정리",
-      "url": "https://hogugolfntraval.blogspot.com/2026/10/blog-post_19.html",
-      "images": 2,
-      "needed": 3,
-      "issues": [
-        {
-          "type": "insufficient",
-          "detail": "이미지 2장 (권장 3장)"
-        }
-      ],
-      "blog": "HOGU 여행,스포츠,연예",
-      "actions": [
-        "변경 없음"
-      ]
-    },
-    {
-      "title": "할로윈 코스튬 저렴하게 구매하는 방법과 아이돌 콘셉트 참고 팁",
-      "url": "https://hogugolfntraval.blogspot.com/2026/10/blog-post_18.html",
-      "images": 2,
-      "needed": 3,
-      "issues": [
-        {
-          "type": "insufficient",
-          "detail": "이미지 2장 (권장 3장)"
-        }
-      ],
-      "blog": "HOGU 여행,스포츠,연예",
-      "actions": [
-        "변경 없음"
-      ]
-    },
-    {
-      "title": "부산 1박2일 혼자 여행 비용, 범위별 정리",
-      "url": "https://hogugolfntraval.blogspot.com/2026/10/12.html",
-      "images": 1,
-      "needed": 3,
-      "issues": [
-        {
-          "type": "insufficient",
-          "detail": "이미지 1장 (권장 3장)"
-        }
-      ],
-      "blog": "HOGU 여행,스포츠,연예",
-      "actions": [
-        "변경 없음"
-      ]
-    },
-    {
-      "title": "부산 혼자 여행 준비, 흔한 실수 모음",
-      "url": "https://hogugolfntraval.blogspot.com/2026/10/blog-post_15.html",
-      "images": 1,
-      "needed": 3,
-      "issues": [
-        {
-          "type": "insufficient",
-          "detail": "이미지 1장 (권장 3장)"
-        }
-      ],
-      "blog": "HOGU 여행,스포츠,연예",
-      "actions": [
-        "변경 없음"
-      ]
-    },
-    {
-      "title": "부산 혼자 여행 예산 짜기 3편, 1박2일 적정 비용 총정리",
-      "url": "https://hogugolfntraval.blogspot.com/2026/10/3-12.html",
-      "images": 2,
-      "needed": 3,
-      "issues": [
-        {
-          "type": "insufficient",
-          "detail": "이미지 2장 (권장 3장)"
-        }
-      ],
-      "blog": "HOGU 여행,스포츠,연예",
-      "actions": [
-        "변경 없음"
-      ]
-    },
-    {
-      "title": "2026 KBO 직관 준비물 체크리스트 총정리: 날씨부터 대기시간까지",
-      "url": "https://hogugolfntraval.blogspot.com/2026/10/2026-kbo.html",
-      "images": 2,
-      "needed": 3,
-      "issues": [
-        {
-          "type": "insufficient",
-          "detail": "이미지 2장 (권장 3장)"
-        }
-      ],
-      "blog": "HOGU 여행,스포츠,연예",
-      "actions": [
-        "변경 없음"
-      ]
-    },
-    {
-      "title": "[2편] KBO 야구장 좌석별 준비물, 외야 내야 테이블석 비교",
-      "url": "https://hogugolfntraval.blogspot.com/2026/10/2-kbo.html",
-      "images": 2,
-      "needed": 3,
-      "issues": [
-        {
-          "type": "insufficient",
-          "detail": "이미지 2장 (권장 3장)"
-        }
-      ],
-      "blog": "HOGU 여행,스포츠,연예",
-      "actions": [
-        "변경 없음"
-      ]
-    },
-    {
-      "title": "야구장 직관 처음 준비물 실패 사례 총정리와 체크포인트",
-      "url": "https://hogugolfntraval.blogspot.com/2026/10/blog-post_06.html",
-      "images": 2,
-      "needed": 3,
-      "issues": [
-        {
-          "type": "insufficient",
-          "detail": "이미지 2장 (권장 3장)"
-        }
-      ],
-      "blog": "HOGU 여행,스포츠,연예",
-      "actions": [
-        "변경 없음"
-      ]
-    },
-    {
-      "title": "제주도 여행 현지인처럼 즐기는 법, 솔직 맛집 후기와 동선 정리",
-      "url": "https://hogugolfntraval.blogspot.com/2026/10/blog-post_05.html",
-      "images": 1,
-      "needed": 3,
-      "issues": [
-        {
-          "type": "insufficient",
-          "detail": "이미지 1장 (권장 3장)"
-        }
-      ],
-      "blog": "HOGU 여행,스포츠,연예",
-      "actions": [
-        "변경 없음"
-      ]
-    },
-    {
-      "title": "2026 넷플릭스·티빙 구독료 비교와 결합 요금제 절약법",
-      "url": "https://hogugolfntraval.blogspot.com/2026/10/2026_01671582330.html",
-      "images": 1,
-      "needed": 3,
-      "issues": [
-        {
-          "type": "insufficient",
-          "detail": "이미지 1장 (권장 3장)"
         }
       ],
       "blog": "HOGU 여행,스포츠,연예",

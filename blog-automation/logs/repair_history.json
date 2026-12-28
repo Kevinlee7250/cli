@@ -1,5 +1,57 @@
 [
   {
+    "timestamp": "2026-12-28T01:44:12.463375",
+    "health_score": 90,
+    "issues_found": 2,
+    "issues": [
+      {
+        "id": "posts_missing_url",
+        "level": "warning",
+        "message": "발행 URL 없는 글 54/129개 — 성과 추적 불가",
+        "context": {
+          "withoutUrl": 54,
+          "totalPosts": 129
+        },
+        "fix": null
+      },
+      {
+        "id": "stale_pending_posts",
+        "level": "low",
+        "message": "30일 이상 대기 중인 포스트 1개",
+        "context": {
+          "count": 1,
+          "titles": [
+            "[3편] 굿파트너2 결말 총평과 별점, 16부작 완주 "
+          ]
+        },
+        "fix": "expire_old_pending"
+      }
+    ],
+    "repairs_applied": 1,
+    "repairs": [
+      {
+        "issue_id": "posts_missing_url",
+        "issue_level": "warning",
+        "issue_message": "발행 URL 없는 글 54/129개 — 성과 추적 불가",
+        "fix_applied": null,
+        "timestamp": "2026-12-28T01:44:12.444497",
+        "success": null,
+        "detail": "수동 조치 필요 (자동 수리 불가)"
+      },
+      {
+        "issue_id": "stale_pending_posts",
+        "issue_level": "low",
+        "issue_message": "30일 이상 대기 중인 포스트 1개",
+        "fix_applied": "expire_old_pending",
+        "timestamp": "2026-12-28T01:44:12.444575",
+        "success": true,
+        "detail": "대기 포스트 1개 → expired 처리",
+        "expired": 1
+      }
+    ],
+    "dry_run": false
+  },
+  {
     "timestamp": "2026-12-27T23:03:54.805401",
     "health_score": 93,
     "issues_found": 1,
@@ -1913,60 +1965,6 @@
         "issue_message": "발행 URL 없는 글 16/68개 — 성과 추적 불가",
         "fix_applied": null,
         "timestamp": "2026-12-13T09:50:08.973436",
-        "success": null,
-        "detail": "수동 조치 필요 (자동 수리 불가)"
-      }
-    ],
-    "dry_run": false
-  },
-  {
-    "timestamp": "2026-12-13T09:26:26.723300",
-    "health_score": 86,
-    "issues_found": 2,
-    "issues": [
-      {
-        "id": "consecutive_pending_review",
-        "level": "warning",
-        "message": "최근 4회 연속 검토 대기 전환 (분량/AdSense 점수 미달)",
-        "context": {
-          "pending_count": 4,
-          "recent_dates": [
-            "2026-12-13",
-            "2026-12-13",
-            "2026-12-13",
-            "2026-12-12"
-          ]
-        },
-        "fix": null
-      },
-      {
-        "id": "posts_missing_url",
-        "level": "warning",
-        "message": "발행 URL 없는 글 16/68개 — 성과 추적 불가",
-        "context": {
-          "withoutUrl": 16,
-          "totalPosts": 68
-        },
-        "fix": null
-      }
-    ],
-    "repairs_applied": 0,
-    "repairs": [
-      {
-        "issue_id": "consecutive_pending_review",
-        "issue_level": "warning",
-        "issue_message": "최근 4회 연속 검토 대기 전환 (분량/AdSense 점수 미달)",
-        "fix_applied": null,
-        "timestamp": "2026-12-13T09:26:26.723208",
-        "success": null,
-        "detail": "수동 조치 필요 (자동 수리 불가)"
-      },
-      {
-        "issue_id": "posts_missing_url",
-        "issue_level": "warning",
-        "issue_message": "발행 URL 없는 글 16/68개 — 성과 추적 불가",
-        "fix_applied": null,
-        "timestamp": "2026-12-13T09:26:26.723258",
         "success": null,
         "detail": "수동 조치 필요 (자동 수리 불가)"
       }

@@ -1,5 +1,35 @@
 [
   {
+    "timestamp": "2026-12-28T02:27:17.484097",
+    "health_score": 93,
+    "issues_found": 1,
+    "issues": [
+      {
+        "id": "posts_missing_url",
+        "level": "warning",
+        "message": "발행 URL 없는 글 54/129개 — 성과 추적 불가",
+        "context": {
+          "withoutUrl": 54,
+          "totalPosts": 129
+        },
+        "fix": null
+      }
+    ],
+    "repairs_applied": 0,
+    "repairs": [
+      {
+        "issue_id": "posts_missing_url",
+        "issue_level": "warning",
+        "issue_message": "발행 URL 없는 글 54/129개 — 성과 추적 불가",
+        "fix_applied": null,
+        "timestamp": "2026-12-28T02:27:17.484003",
+        "success": null,
+        "detail": "수동 조치 필요 (자동 수리 불가)"
+      }
+    ],
+    "dry_run": false
+  },
+  {
     "timestamp": "2026-12-28T01:44:12.463375",
     "health_score": 90,
     "issues_found": 2,
@@ -1911,60 +1941,6 @@
         "issue_message": "발행 URL 없는 글 16/68개 — 성과 추적 불가",
         "fix_applied": null,
         "timestamp": "2026-12-14T06:56:25.205370",
-        "success": null,
-        "detail": "수동 조치 필요 (자동 수리 불가)"
-      }
-    ],
-    "dry_run": false
-  },
-  {
-    "timestamp": "2026-12-13T09:50:08.973518",
-    "health_score": 86,
-    "issues_found": 2,
-    "issues": [
-      {
-        "id": "consecutive_pending_review",
-        "level": "warning",
-        "message": "최근 4회 연속 검토 대기 전환 (분량/AdSense 점수 미달)",
-        "context": {
-          "pending_count": 4,
-          "recent_dates": [
-            "2026-12-13",
-            "2026-12-13",
-            "2026-12-13",
-            "2026-12-13"
-          ]
-        },
-        "fix": null
-      },
-      {
-        "id": "posts_missing_url",
-        "level": "warning",
-        "message": "발행 URL 없는 글 16/68개 — 성과 추적 불가",
-        "context": {
-          "withoutUrl": 16,
-          "totalPosts": 68
-        },
-        "fix": null
-      }
-    ],
-    "repairs_applied": 0,
-    "repairs": [
-      {
-        "issue_id": "consecutive_pending_review",
-        "issue_level": "warning",
-        "issue_message": "최근 4회 연속 검토 대기 전환 (분량/AdSense 점수 미달)",
-        "fix_applied": null,
-        "timestamp": "2026-12-13T09:50:08.973313",
-        "success": null,
-        "detail": "수동 조치 필요 (자동 수리 불가)"
-      },
-      {
-        "issue_id": "posts_missing_url",
-        "issue_level": "warning",
-        "issue_message": "발행 URL 없는 글 16/68개 — 성과 추적 불가",
-        "fix_applied": null,
-        "timestamp": "2026-12-13T09:50:08.973436",
         "success": null,
         "detail": "수동 조치 필요 (자동 수리 불가)"
       }

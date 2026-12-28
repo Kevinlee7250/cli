@@ -1,87 +1,3 @@
-2026-12-26 22:54:48,418 [INFO] adsense_validator —   ⚠️ 이미지 정책: Pixabay 라이선스 이미지와 alt 설명 텍스트는 있으나 실제 alt 속성 적용 여부 확인 불가
-2026-12-26 22:54:48,418 [INFO] adsense_validator —   ⚠️ AI 생성 의심도: 📌 핵심 요약·💡 핵심 포인트 박스 등 전형적 AI 블로그 템플릿 패턴과 '~라는 지적이 나옵니다' 식 formal 문체 반복
-2026-12-26 22:54:48,418 [INFO] main —   ✅ AdSense 검증 통과 (점수: 84/100) — 업로드
-2026-12-26 22:54:48,793 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-26 22:55:10,319 [INFO] final_editor —   ✏️ 메타 설명 교정 (80자)
-2026-12-26 22:55:10,319 [INFO] final_editor —   ✅ 3차 최종 편집 완료 — 제목·메타·슬러그를 발행 기준에 맞게 정리하고, 이미지 4개의 위치·alt를 구체화했으며 내부 링크 주제와 참고자료 출처를 명확히 정리했습니다.
-2026-12-26 22:55:10,319 [INFO] shop_cta —   🛍️ 호구와트몰 링크 삽입 (blog3)
-2026-12-26 22:55:10,439 [INFO] related_posts — 내려간 글 1편을 관련 포스트 후보에서 제외
-2026-12-26 22:55:10,440 [INFO] related_posts — 관련 포스트 3개 섹션 생성
-2026-12-26 22:55:10,441 [INFO] blogger_uploader — ⚠️ 고위험(YMYL) 주제 업로드: '레버리지 투자 손실 원금 회복 전략' — 면책·팩트체크 확인 권장
-2026-12-26 22:55:10,441 [INFO] blogger_uploader — 업로드 대상 블로그: 금융NEWS (blog_id=3612975334194190709)
-2026-12-26 22:55:11,209 [INFO] blogger_uploader — 업로드 성공: https://hoguasset.blogspot.com/2026/12/blog-post_27.html
-2026-12-26 22:55:11,219 [INFO] main —   ✅ 업로드 성공: https://hoguasset.blogspot.com/2026/12/blog-post_27.html
-2026-12-26 22:55:11,222 [INFO] main —   📱 소셜 콘텐츠 스위치 꺼짐 — 생성 건너뜀
-2026-12-26 22:55:11,225 [INFO] comment_manager — 
-🌱 씨앗 댓글 작성: '레버리지 투자 손실 원금 회복 전략 점검'
-2026-12-26 22:55:11,999 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-26 22:55:14,575 [INFO] comment_manager —   생성된 댓글: 덧붙이자면 손실 제한 규칙을 세울 때 '퍼센트 기준'과 '금액 기준' 중 하나만 정해놓고 기계적으로 지키는 것도 도움이 되더라고요. 감정에 휘둘...
-2026-12-26 22:58:14,820 [WARNING] comment_manager —   ⚠️ 댓글 게시 실패 [404]: <!DOCTYPE html>
-<html lang=en>
-  <meta charset=utf-8>
-  <meta name=viewport content="initial-scale=1, minimum-scale=1, width=device-width">
-  <title>Error 404 (Not Found)!!1</title>
-  <style>
-    *{ma — 큐잉
-2026-12-26 22:58:14,821 [INFO] comment_manager —   📥 댓글 큐잉: pending_comments.json (1개)
-2026-12-26 22:58:14,821 [INFO] main — 
-============================================================
-2026-12-26 22:58:14,821 [INFO] main — [금융NEWS] 완료: 게시 1개 / 검토 대기 0개 / 실패 0개
-2026-12-26 22:58:14,821 [INFO] main — ============================================================
-2026-12-26 22:58:14,841 [INFO] dashboard_exporter — 실행 이력 저장 완료 (총 161개)
-2026-12-26 22:58:14,851 [INFO] dashboard_exporter — 분석 필드 유지: 110/144개 (등급·조회수·수익)
-2026-12-26 22:58:14,866 [INFO] dashboard_exporter —   시리즈: 50개 내보내기 완료
-2026-12-26 22:58:14,878 [INFO] dashboard_exporter —   SNS 데이터: 50개 내보내기 완료
-2026-12-26 22:58:15,370 [INFO] gsc_fetcher — GSC 데이터 수집 완료: 0개 쿼리 / 0개 카테고리
-2026-12-26 22:58:15,808 [INFO] gsc_fetcher — GSC 데이터 수집 완료: 0개 쿼리 / 0개 카테고리
-2026-12-26 22:58:15,809 [INFO] gsc_fetcher — GSC 대시보드 데이터 저장: /home/runner/work/cli/cli/blog-automation/../docs/data/gsc.json
-2026-12-26 22:58:15,812 [INFO] dashboard_exporter —   학습 이력: 14주 내보내기 완료
-2026-12-26 22:58:15,814 [INFO] dashboard_exporter —   수리 이력: 50건 내보내기 완료
-2026-12-26 22:58:15,826 [INFO] post_manager —   포스트 레지스트리: 전체 300개 (게시 211 / 실패 2 / 대기 76)
-2026-12-26 22:58:15,826 [INFO] dashboard_exporter — 대시보드 데이터 내보내기 완료 → /home/runner/work/cli/cli/blog-automation/../docs/data
-2026-12-26 22:58:15,826 [INFO] dashboard_exporter —   포스트: 144개 / 실행 이력: 120개 / 블로그: 3개
-2026-12-26 22:58:15,827 [INFO] main — 대시보드 데이터 업데이트 완료
-2026-12-26 22:58:15,828 [INFO] main — 발행 요약: 게시 1건 / 검토 대기 0건 / 실패 0건
-2026-12-27 01:02:47,626 [INFO] main — ============================================================
-2026-12-27 01:02:47,626 [INFO] main — [HOGU 여행,스포츠,연예] 블로그 자동화 시작: 2026-12-27 01:02:47
-2026-12-27 01:02:47,626 [INFO] main — ============================================================
-2026-12-27 01:02:47,640 [INFO] keyword_collector — 타 블로그 최근 키워드 12개 중복 방지 코퍼스 합류
-2026-12-27 01:02:47,640 [INFO] keyword_collector — 포스팅 이력 코퍼스: 219개 항목 로드 (blog_id=blog2 중복 방지 기준)
-2026-12-27 01:02:47,644 [INFO] keyword_collector — 행사가 지난 시즌 예약 키워드 36개 제외: ['2026 추석 연휴 볼만한 영화 추천 방법', '10월 신작 드라마 OTT 비교 정리', '2026 가을 드라마 편성표 추천']...
-2026-12-27 01:02:47,644 [INFO] keyword_collector — 시즌 예약 키워드 1개 로드 (blog=blog2): ['2026 새해맞이 명소 직접 다녀온 후기']
-2026-12-27 01:02:51,146 [INFO] keyword_collector — Naver 실시간 뉴스 헤드라인 수집: 60개
-2026-12-27 01:02:56,209 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-27 01:02:56,218 [INFO] keyword_collector — Naver 뉴스 → 블로그 키워드 변환: 4개
-2026-12-27 01:02:56,219 [INFO] keyword_collector — 네이버 실시간 뉴스 키워드: 4개
-2026-12-27 01:02:57,112 [INFO] gsc_fetcher — GSC 데이터 수집 완료: 0개 쿼리 / 0개 카테고리
-2026-12-27 01:02:57,112 [INFO] gsc_fetcher — GSC 고성과 카테고리 순위: []
-2026-12-27 01:02:57,113 [INFO] keyword_collector — 시간대 기반 주제 우선순위 적용: morning → travel
-2026-12-27 01:02:57,123 [INFO] keyword_collector — 유사 주제 제외 10개: ['호텔 AI 컨시어지 서비스 비교 및 스마트 숙박 트렌드', '연말 대형마트 아울렛 특가 쇼핑 체크리스트', '부산 1박2일 혼자 여행 현실 비용 공개', '설악산 단풍 트레킹 초보자가 가도 괜찮을까', '일본 오사카 여행 2026 달라진 점과 환전 꿀팁']
-2026-12-27 01:02:57,123 [INFO] keyword_collector — 경험 주장형 키워드 제외 6개: ['2026 새해맞이 명소 직접 다녀온 후기', '제주도 여행 현지인처럼 즐기는 방법 솔직 후기', '강원도 캠핑 처음 해봤을 때 몰랐던 것들', '경주 당일치기 놓치면 후회하는 코스 직접 다녀와서', '국내 호캉스 가성비 호텔 실제 후기 비교']
-2026-12-27 01:02:57,126 [WARNING] keyword_collector — 선정 키워드 부족 (0/2) — 유사도 기준 완화하여 재시도
-2026-12-27 01:02:57,136 [WARNING] keyword_collector — 선정 키워드 여전히 부족 (0/2) — 이전 사용 키워드 일부 허용
-2026-12-27 01:03:13,490 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-27 01:03:13,491 [INFO] keyword_collector — Claude AI 키워드 생성: 8개
-2026-12-27 01:03:13,497 [INFO] keyword_collector — 후보 고갈 보충: 새 키워드 8개 중 2개 선정 ['스크린골프 실외골프 비용 비교 기준', '골프 레슨 1대1 그룹 선택 기준']
-2026-12-27 01:03:13,497 [INFO] keyword_collector —   [claude_refill] 2개: ['스크린골프 실외골프 비용 비교 기준', '골프 레슨 1대1 그룹 선택 기준']
-2026-12-27 01:03:13,497 [INFO] keyword_collector — 최종 선정 키워드 2개: ['스크린골프 실외골프 비용 비교 기준', '골프 레슨 1대1 그룹 선택 기준']
-2026-12-27 01:03:13,497 [INFO] main — 수집된 키워드 2개: ['스크린골프 실외골프 비용 비교 기준', '골프 레슨 1대1 그룹 선택 기준']
-2026-12-27 01:03:13,501 [INFO] main — 자동 시리즈 대기 중 (마지막 시리즈 4일 전, 3일 후 활성화)
-2026-12-27 01:03:13,502 [INFO] main — 단독 포스트 대상 키워드 1개: ['스크린골프 실외골프 비용 비교 기준']
-2026-12-27 01:03:13,514 [INFO] main — 
-[1/1] 키워드: '스크린골프 실외골프 비용 비교 기준'
-2026-12-27 01:03:13,514 [INFO] content_generator — 포스트 생성 중: '스크린골프 실외골프 비용 비교 기준'
-2026-12-27 01:03:19,993 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-27 01:03:19,993 [INFO] research_collector — 검색 의도: 스크린골프와 실외골프(필드)의 비용을 항목별로 비교하여 어떤 것이 더 경제적인지 판단하려는 의도
-2026-12-27 01:03:47,257 [INFO] research_collector — 자료 조사: 8개 수집 (신뢰 도메인 3개) — '스크린골프 실외골프 비용 비교 기준'
-2026-12-27 01:04:01,157 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-27 01:04:01,158 [INFO] evidence_builder — 자료팩 생성: 사실 6개 — '스크린골프 실외골프 비용 비교 기준'
-2026-12-27 01:04:11,611 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-27 01:04:11,612 [INFO] source_validator — 출처 검증: 3/6개 통과, 등급 분포 {'X': 3, 'C': 1, 'B': 2}
-2026-12-27 01:04:11,613 [INFO] evidence_builder — 자료팩: 중요 사실 1개 제외 (A/B 등급 출처 없음)
-2026-12-27 01:04:11,639 [INFO] content_generator —   AI 제공자: CLAUDE (시도 1/3)
-2026-12-27 01:04:11,643 [WARNING] config — anthropic SDK가 'temperature' 인자를 받지 않아 제외하고 재시도합니다
-2026-12-27 01:04:11,995 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
 2026-12-27 01:05:07,925 [INFO] content_generator —   📌 핵심 요약 박스 삽입
 2026-12-27 01:05:08,677 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
 2026-12-27 01:05:41,836 [WARNING] config — 응답이 max_tokens로 잘림 — 이어쓰기 요청
@@ -582,3 +498,92 @@
 2026-12-28 22:40:13,237 [WARNING] main —    보류 사유: 사유 미기록 193건 · 팩트체크 미수정 55건 · 근거 없는 경험 주장 3건
 2026-12-28 22:40:13,237 [WARNING] main —    품질 게이트가 의도대로 막은 것입니다 — 대시보드 검토 대기에서 확인하세요
 2026-12-28 22:40:13,237 [WARNING] main — ============================================================
+2026-12-28 22:41:13,877 [INFO] main — ============================================================
+2026-12-28 22:41:13,877 [INFO] main — [HOGU 여행,스포츠,연예] 블로그 자동화 시작: 2026-12-28 22:41:13
+2026-12-28 22:41:13,877 [INFO] main — ============================================================
+2026-12-28 22:41:13,900 [INFO] keyword_collector — 타 블로그 최근 키워드 8개 중복 방지 코퍼스 합류
+2026-12-28 22:41:13,901 [INFO] keyword_collector — 포스팅 이력 코퍼스: 213개 항목 로드 (blog_id=blog2 중복 방지 기준)
+2026-12-28 22:41:13,907 [INFO] keyword_collector — 행사가 지난 시즌 예약 키워드 36개 제외: ['2026 추석 연휴 볼만한 영화 추천 방법', '10월 신작 드라마 OTT 비교 정리', '2026 가을 드라마 편성표 추천']...
+2026-12-28 22:41:13,907 [INFO] keyword_collector — 시즌 예약 키워드 1개 로드 (blog=blog2): ['2026 새해맞이 명소 직접 다녀온 후기']
+2026-12-28 22:41:20,203 [INFO] keyword_collector — Naver 실시간 뉴스 헤드라인 수집: 60개
+2026-12-28 22:41:25,907 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-28 22:41:25,924 [INFO] keyword_collector — Naver 뉴스 → 블로그 키워드 변환: 4개
+2026-12-28 22:41:25,924 [INFO] keyword_collector — 네이버 실시간 뉴스 키워드: 4개
+2026-12-28 22:41:26,701 [INFO] gsc_fetcher — GSC 데이터 수집 완료: 0개 쿼리 / 0개 카테고리
+2026-12-28 22:41:26,703 [INFO] gsc_fetcher — GSC 고성과 카테고리 순위: []
+2026-12-28 22:41:26,705 [INFO] keyword_collector — 시간대 기반 주제 우선순위 적용: morning → travel
+2026-12-28 22:41:26,722 [INFO] keyword_collector — 유사 주제 제외 9개: ['호텔 AI 컨시어지 서비스 트렌드와 활용법', '연말 대형마트·아울렛 할인 특가 쇼핑 정보', '부산 1박2일 혼자 여행 현실 비용 공개', '설악산 단풍 트레킹 초보자가 가도 괜찮을까', '일본 오사카 여행 2026 달라진 점과 환전 꿀팁']
+2026-12-28 22:41:26,722 [INFO] keyword_collector — 경험 주장형 키워드 제외 6개: ['2026 새해맞이 명소 직접 다녀온 후기', '제주도 여행 현지인처럼 즐기는 방법 솔직 후기', '강원도 캠핑 처음 해봤을 때 몰랐던 것들', '경주 당일치기 놓치면 후회하는 코스 직접 다녀와서', '국내 호캉스 가성비 호텔 실제 후기 비교']
+2026-12-28 22:41:26,727 [WARNING] keyword_collector — 선정 키워드 부족 (1/2) — 유사도 기준 완화하여 재시도
+2026-12-28 22:41:26,742 [WARNING] keyword_collector — 선정 키워드 여전히 부족 (1/2) — 이전 사용 키워드 일부 허용
+2026-12-28 22:41:41,575 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-28 22:41:41,576 [INFO] keyword_collector — Claude AI 키워드 생성: 6개
+2026-12-28 22:41:41,582 [INFO] keyword_collector — 후보 고갈 보충: 새 키워드 6개 중 1개 선정 ['2026 로맨스 드라마 클리셰 비교']
+2026-12-28 22:41:41,583 [INFO] keyword_collector —   [naver_realtime] 1개: ['2027년형 AI TV 추천 비교 가이드']
+2026-12-28 22:41:41,583 [INFO] keyword_collector —   [claude_refill] 1개: ['2026 로맨스 드라마 클리셰 비교']
+2026-12-28 22:41:41,583 [INFO] keyword_collector — 최종 선정 키워드 2개: ['2027년형 AI TV 추천 비교 가이드', '2026 로맨스 드라마 클리셰 비교']
+2026-12-28 22:41:41,583 [INFO] main — 수집된 키워드 2개: ['2027년형 AI TV 추천 비교 가이드', '2026 로맨스 드라마 클리셰 비교']
+2026-12-28 22:41:41,590 [INFO] main — 자동 시리즈 대기 중 (마지막 시리즈 5일 전, 2일 후 활성화)
+2026-12-28 22:41:41,590 [INFO] main — 단독 포스트 대상 키워드 1개: ['2027년형 AI TV 추천 비교 가이드']
+2026-12-28 22:41:41,610 [INFO] main — 
+[1/1] 키워드: '2027년형 AI TV 추천 비교 가이드'
+2026-12-28 22:41:41,610 [INFO] content_generator — 포스트 생성 중: '2027년형 AI TV 추천 비교 가이드'
+2026-12-28 22:41:47,431 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-28 22:41:47,433 [INFO] research_collector — 검색 의도: 2027년 출시 예정 또는 출시된 AI TV 제품들을 비교하여 구매 결정에 도움을 주려는 검색 의도
+2026-12-28 22:41:57,344 [INFO] research_collector — 자료 조사: 8개 수집 (신뢰 도메인 1개) — '2027년형 AI TV 추천 비교 가이드'
+2026-12-28 22:42:05,584 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-28 22:42:05,586 [INFO] evidence_builder — 자료팩 생성: 사실 6개 — '2027년형 AI TV 추천 비교 가이드'
+2026-12-28 22:42:08,512 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-28 22:42:08,514 [INFO] source_validator — 출처 검증: 6/6개 통과, 등급 분포 {'C': 6}
+2026-12-28 22:42:08,517 [INFO] evidence_builder — 자료팩: 중요 사실 4개 제외 (A/B 등급 출처 없음)
+2026-12-28 22:42:08,517 [INFO] content_generator —   AI 제공자: CLAUDE (시도 1/3)
+2026-12-28 22:42:08,523 [WARNING] config — anthropic SDK가 'temperature' 인자를 받지 않아 제외하고 재시도합니다
+2026-12-28 22:42:08,952 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-28 22:43:19,928 [INFO] content_generator —   📌 핵심 요약 박스 삽입
+2026-12-28 22:43:20,481 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-28 22:43:33,165 [INFO] content_generator — 팩트체크: 이슈 2건 발견, 1건 자동 수정 적용
+2026-12-28 22:43:33,165 [INFO] content_generator — 이미지 계획 1건 사용: ['living room smart tv sports broadcast']
+2026-12-28 22:43:33,337 [INFO] image_fetcher — 이미지 수집 성공: 'living room smart tv sports broadcast' → 제목='smart-tv / television / screen / display' (관련성=0.60)
+2026-12-28 22:43:33,511 [INFO] image_mirror — 🖼️ 이미지 자체 호스팅 1장 (docs/images)
+2026-12-28 22:43:33,511 [INFO] content_generator — 이미지 1장 수집 완료 (최소 1 / 최대 3)
+2026-12-28 22:43:33,518 [INFO] content_generator — 이미지 1개 본문 삽입 완료
+2026-12-28 22:43:33,521 [INFO] content_generator — 포스트 생성 완료: '2027년형 AI TV 비교, 스포츠 중계 기준 정리' (2748자, 이미지 1개)
+2026-12-28 22:43:33,852 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-28 22:43:52,025 [INFO] adsense_validator — AdSense 검증 ✅ [UPLOAD] 점수: 84/100 — '2027년형 AI TV 비교, 스포츠 중계 기준 정리'
+2026-12-28 22:43:52,025 [INFO] adsense_validator —   ⚠️ 구조 및 가독성: H2 8개로 구조는 양호하나 '핵심 요약' 블록이 중복 삽입되어 가독성을 해침
+2026-12-28 22:43:52,025 [INFO] adsense_validator —   ⚠️ 이미지 정책: Pixabay 출처 이미지 1개가 있으나 정책상 저작권 위반 없음 시 기본 warn 처리
+2026-12-28 22:43:52,025 [INFO] adsense_validator —   ⚠️ AI 생성 의심도: '핵심 요약' 섹션이 거의 동일한 내용으로 두 번 반복되는 등 AI 생성 흔적이 보임
+2026-12-28 22:43:52,031 [INFO] internal_linker — 내부 링크 후보 5개 발견
+2026-12-28 22:43:52,032 [INFO] internal_linker —   [1/5] 'CES 2027' -> https://hogugolfntraval.blogspot.com/2026/12/2027-ai-tv_0181
+2026-12-28 22:43:52,034 [INFO] internal_linker —   [2/5] '체크리스트' -> https://hogugolfntraval.blogspot.com/2026/12/2027-ai-tv.html
+2026-12-28 22:43:52,039 [INFO] internal_linker — 내부 링크 2개 삽입 완료
+2026-12-28 22:43:52,039 [INFO] main —   제목: 2027년형 AI TV 비교, 스포츠 중계 기준 정리
+2026-12-28 22:43:52,039 [INFO] main —   이미지: 1개 삽입
+2026-12-28 22:43:52,039 [INFO] main —   글자 수: 2748자
+2026-12-28 22:43:52,039 [WARNING] main —   ⚠️ 팩트체크 이슈 1건을 고치지 못했습니다 — pending 저장: '2027년형 AI TV 비교, 스포츠 중계 기준 정리'
+2026-12-28 22:43:52,039 [WARNING] main —      '초이스뉴스'라는 매체명과 구체적 보도 날짜(2026-12-07)가 자료팩에 없는 내용으로, 존재 여부를 검; 구체적 보도 날짜(2026-12-08)와 매체 지칭이 자료팩에 없어 검증 불가능하며, 자료팩상 LG전자는 사
+2026-12-28 22:43:52,077 [INFO] dashboard_exporter —   검토 대기 저장: 2027년형 AI TV 비교, 스포츠 중계 기준 정리 (11367자 HTML)
+2026-12-28 22:43:52,127 [INFO] pending_store — 검토 대기 저장: 목록 66건 / 보관 207건 / 본문 67건
+2026-12-28 22:43:52,127 [INFO] dashboard_exporter — 검토 대기 포스트 저장 완료: 1개 추가 (총 273개)
+2026-12-28 22:43:52,128 [INFO] main — 
+============================================================
+2026-12-28 22:43:52,128 [INFO] main — [HOGU 여행,스포츠,연예] 완료: 게시 0개 / 검토 대기 1개 / 실패 0개
+2026-12-28 22:43:52,128 [INFO] main — ============================================================
+2026-12-28 22:43:52,154 [INFO] dashboard_exporter — 실행 이력 저장 완료 (총 167개)
+2026-12-28 22:43:52,165 [INFO] dashboard_exporter — 분석 필드 유지: 143/145개 (등급·조회수·수익)
+2026-12-28 22:43:52,189 [INFO] dashboard_exporter —   시리즈: 50개 내보내기 완료
+2026-12-28 22:43:52,205 [INFO] dashboard_exporter —   SNS 데이터: 50개 내보내기 완료
+2026-12-28 22:43:52,589 [INFO] gsc_fetcher — GSC 데이터 수집 완료: 0개 쿼리 / 0개 카테고리
+2026-12-28 22:43:52,968 [INFO] gsc_fetcher — GSC 데이터 수집 완료: 0개 쿼리 / 0개 카테고리
+2026-12-28 22:43:52,971 [INFO] gsc_fetcher — GSC 대시보드 데이터 저장: /home/runner/work/cli/cli/blog-automation/../docs/data/gsc.json
+2026-12-28 22:43:52,975 [INFO] dashboard_exporter —   학습 이력: 15주 내보내기 완료
+2026-12-28 22:43:52,977 [INFO] dashboard_exporter —   수리 이력: 50건 내보내기 완료
+2026-12-28 22:43:52,994 [INFO] post_manager —   포스트 레지스트리: 전체 300개 (게시 211 / 실패 0 / 대기 78)
+2026-12-28 22:43:52,994 [INFO] dashboard_exporter — 대시보드 데이터 내보내기 완료 → /home/runner/work/cli/cli/blog-automation/../docs/data
+2026-12-28 22:43:52,994 [INFO] dashboard_exporter —   포스트: 145개 / 실행 이력: 120개 / 블로그: 3개
+2026-12-28 22:43:52,996 [INFO] main — 대시보드 데이터 업데이트 완료
+2026-12-28 22:43:52,998 [WARNING] main — ============================================================
+2026-12-28 22:43:52,998 [WARNING] main — ⚠️ 게시 0건 — 생성은 됐지만 1건 모두 검토 대기로 빠졌습니다
+2026-12-28 22:43:53,019 [WARNING] main —    보류 사유: 사유 미기록 193건 · 팩트체크 미수정 56건 · 근거 없는 경험 주장 3건
+2026-12-28 22:43:53,019 [WARNING] main —    품질 게이트가 의도대로 막은 것입니다 — 대시보드 검토 대기에서 확인하세요
+2026-12-28 22:43:53,019 [WARNING] main — ============================================================

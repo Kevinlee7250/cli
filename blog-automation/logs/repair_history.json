@@ -1,5 +1,59 @@
 [
   {
+    "timestamp": "2026-12-29T04:42:01.632591",
+    "health_score": 86,
+    "issues_found": 2,
+    "issues": [
+      {
+        "id": "consecutive_pending_review",
+        "level": "warning",
+        "message": "최근 4회 연속 검토 대기 전환 (분량/AdSense 점수 미달)",
+        "context": {
+          "pending_count": 4,
+          "recent_dates": [
+            "2026-12-29",
+            "2026-12-29",
+            "2026-12-29",
+            "2026-12-28"
+          ]
+        },
+        "fix": null
+      },
+      {
+        "id": "posts_missing_url",
+        "level": "warning",
+        "message": "발행 URL 없는 글 65/145개 — 성과 추적 불가",
+        "context": {
+          "withoutUrl": 65,
+          "totalPosts": 145
+        },
+        "fix": null
+      }
+    ],
+    "repairs_applied": 0,
+    "repairs": [
+      {
+        "issue_id": "consecutive_pending_review",
+        "issue_level": "warning",
+        "issue_message": "최근 4회 연속 검토 대기 전환 (분량/AdSense 점수 미달)",
+        "fix_applied": null,
+        "timestamp": "2026-12-29T04:42:01.632523",
+        "success": null,
+        "detail": "수동 조치 필요 (자동 수리 불가)"
+      },
+      {
+        "issue_id": "posts_missing_url",
+        "issue_level": "warning",
+        "issue_message": "발행 URL 없는 글 65/145개 — 성과 추적 불가",
+        "fix_applied": null,
+        "timestamp": "2026-12-29T04:42:01.632559",
+        "success": null,
+        "detail": "수동 조치 필요 (자동 수리 불가)"
+      }
+    ],
+    "dry_run": false
+  },
+  {
     "timestamp": "2026-12-29T04:19:13.724590",
     "health_score": 86,
     "issues_found": 2,
@@ -1870,55 +1924,6 @@
         "timestamp": "2026-12-15T23:12:58.136657",
         "success": null,
         "detail": "수동 조치 필요 (자동 수리 불가)"
-      }
-    ],
-    "dry_run": false
-  },
-  {
-    "timestamp": "2026-12-15T16:21:22.207999",
-    "health_score": 90,
-    "issues_found": 2,
-    "issues": [
-      {
-        "id": "posts_missing_url",
-        "level": "warning",
-        "message": "발행 URL 없는 글 31/94개 — 성과 추적 불가",
-        "context": {
-          "withoutUrl": 31,
-          "totalPosts": 94
-        },
-        "fix": null
-      },
-      {
-        "id": "history_bloat",
-        "level": "low",
-        "message": "실행 이력 201개 — 최근 150개로 정리 필요",
-        "context": {
-          "count": 201
-        },
-        "fix": "trim_history"
-      }
-    ],
-    "repairs_applied": 1,
-    "repairs": [
-      {
-        "issue_id": "posts_missing_url",
-        "issue_level": "warning",
-        "issue_message": "발행 URL 없는 글 31/94개 — 성과 추적 불가",
-        "fix_applied": null,
-        "timestamp": "2026-12-15T16:21:22.184381",
-        "success": null,
-        "detail": "수동 조치 필요 (자동 수리 불가)"
-      },
-      {
-        "issue_id": "history_bloat",
-        "issue_level": "low",
-        "issue_message": "실행 이력 201개 — 최근 150개로 정리 필요",
-        "fix_applied": "trim_history",
-        "timestamp": "2026-12-15T16:21:22.184442",
-        "success": true,
-        "detail": "이력 201개 → 150개로 축소",
-        "removed": 51
       }
     ],
     "dry_run": false

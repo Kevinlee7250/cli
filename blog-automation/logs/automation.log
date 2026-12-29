@@ -1,86 +1,3 @@
-2026-12-27 22:44:12,530 [INFO] main — 발행 요약: 게시 1건 / 검토 대기 0건 / 실패 0건
-2026-12-27 22:45:22,516 [INFO] main — ============================================================
-2026-12-27 22:45:22,516 [INFO] main — [HOGU 여행,스포츠,연예] 블로그 자동화 시작: 2026-12-27 22:45:22
-2026-12-27 22:45:22,516 [INFO] main — ============================================================
-2026-12-27 22:45:22,535 [INFO] keyword_collector — 타 블로그 최근 키워드 8개 중복 방지 코퍼스 합류
-2026-12-27 22:45:22,535 [INFO] keyword_collector — 포스팅 이력 코퍼스: 217개 항목 로드 (blog_id=blog2 중복 방지 기준)
-2026-12-27 22:45:22,550 [INFO] keyword_collector — 행사가 지난 시즌 예약 키워드 36개 제외: ['2026 추석 연휴 볼만한 영화 추천 방법', '10월 신작 드라마 OTT 비교 정리', '2026 가을 드라마 편성표 추천']...
-2026-12-27 22:45:22,550 [INFO] keyword_collector — 시즌 예약 키워드 1개 로드 (blog=blog2): ['2026 새해맞이 명소 직접 다녀온 후기']
-2026-12-27 22:45:27,153 [INFO] keyword_collector — Naver 실시간 뉴스 헤드라인 수집: 60개
-2026-12-27 22:45:32,143 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-27 22:45:32,158 [INFO] keyword_collector — Naver 뉴스 → 블로그 키워드 변환: 4개
-2026-12-27 22:45:32,158 [INFO] keyword_collector — 네이버 실시간 뉴스 키워드: 4개
-2026-12-27 22:45:32,926 [INFO] gsc_fetcher — GSC 데이터 수집 완료: 0개 쿼리 / 0개 카테고리
-2026-12-27 22:45:32,927 [INFO] gsc_fetcher — GSC 고성과 카테고리 순위: []
-2026-12-27 22:45:32,928 [INFO] keyword_collector — 시간대 기반 주제 우선순위 적용: morning → travel
-2026-12-27 22:45:32,943 [INFO] keyword_collector — 유사 주제 제외 10개: ['호텔 AI 컨시어지 서비스 이용 후기 모음과 활용법', '연말 아울렛 할인 정보 알뜰 쇼핑 노하우', '부산 1박2일 혼자 여행 현실 비용 공개', '설악산 단풍 트레킹 초보자가 가도 괜찮을까', '일본 오사카 여행 2026 달라진 점과 환전 꿀팁']
-2026-12-27 22:45:32,943 [INFO] keyword_collector — 경험 주장형 키워드 제외 6개: ['2026 새해맞이 명소 직접 다녀온 후기', '제주도 여행 현지인처럼 즐기는 방법 솔직 후기', '강원도 캠핑 처음 해봤을 때 몰랐던 것들', '경주 당일치기 놓치면 후회하는 코스 직접 다녀와서', '국내 호캉스 가성비 호텔 실제 후기 비교']
-2026-12-27 22:45:32,947 [WARNING] keyword_collector — 선정 키워드 부족 (0/2) — 유사도 기준 완화하여 재시도
-2026-12-27 22:45:32,960 [WARNING] keyword_collector — 선정 키워드 여전히 부족 (0/2) — 이전 사용 키워드 일부 허용
-2026-12-27 22:45:50,470 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-27 22:45:50,471 [INFO] keyword_collector — Claude AI 키워드 생성: 8개
-2026-12-27 22:45:50,482 [INFO] keyword_collector — 후보 고갈 보충: 새 키워드 8개 중 2개 선정 ['겨울 골프웨어 보온성 브랜드 비교', '연말 시상식 드라마 영화 수상 기준']
-2026-12-27 22:45:50,483 [INFO] keyword_collector —   [claude_refill] 2개: ['겨울 골프웨어 보온성 브랜드 비교', '연말 시상식 드라마 영화 수상 기준']
-2026-12-27 22:45:50,483 [INFO] keyword_collector — 최종 선정 키워드 2개: ['겨울 골프웨어 보온성 브랜드 비교', '연말 시상식 드라마 영화 수상 기준']
-2026-12-27 22:45:50,483 [INFO] main — 수집된 키워드 2개: ['겨울 골프웨어 보온성 브랜드 비교', '연말 시상식 드라마 영화 수상 기준']
-2026-12-27 22:45:50,488 [INFO] main — 자동 시리즈 대기 중 (마지막 시리즈 5일 전, 2일 후 활성화)
-2026-12-27 22:45:50,488 [INFO] main — 단독 포스트 대상 키워드 1개: ['겨울 골프웨어 보온성 브랜드 비교']
-2026-12-27 22:45:50,504 [INFO] main — 
-[1/1] 키워드: '겨울 골프웨어 보온성 브랜드 비교'
-2026-12-27 22:45:50,505 [INFO] content_generator — 포스트 생성 중: '겨울 골프웨어 보온성 브랜드 비교'
-2026-12-27 22:46:02,418 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-27 22:46:02,419 [INFO] research_collector — 검색 의도: 겨울철 골프 라운딩을 위한 보온성 높은 골프웨어 브랜드를 비교하고 구매 결정에 참고하려는 의도
-2026-12-27 22:46:27,634 [INFO] research_collector — 자료 조사: 8개 수집 (신뢰 도메인 2개) — '겨울 골프웨어 보온성 브랜드 비교'
-2026-12-27 22:46:34,539 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-27 22:46:34,540 [INFO] evidence_builder — 자료팩 생성: 사실 2개 — '겨울 골프웨어 보온성 브랜드 비교'
-2026-12-27 22:46:37,899 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-27 22:46:37,900 [INFO] source_validator — 출처 검증: 0/2개 통과, 등급 분포 {'X': 2}
-2026-12-27 22:46:37,901 [INFO] evidence_builder — 자료팩: 중요 사실 1개 제외 (A/B 등급 출처 없음)
-2026-12-27 22:46:37,907 [INFO] content_generator —   AI 제공자: CLAUDE (시도 1/3)
-2026-12-27 22:46:37,912 [WARNING] config — anthropic SDK가 'temperature' 인자를 받지 않아 제외하고 재시도합니다
-2026-12-27 22:46:38,802 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-27 22:48:04,083 [INFO] content_generator —   📌 핵심 요약 박스 삽입
-2026-12-27 22:48:05,042 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-27 22:48:19,417 [INFO] content_generator — 팩트체크: 이슈 2건 발견, 2건 자동 수정 적용
-2026-12-27 22:48:19,417 [INFO] content_generator — 이미지 계획 2건 사용: ['winter golf jacket course', 'lightweight down golf jacket']
-2026-12-27 22:48:19,691 [INFO] image_fetcher — 이미지 수집 성공: 'winter golf jacket course' → 제목='golf / golf-ball / putter / putting / gr' (관련성=0.50)
-2026-12-27 22:48:20,382 [INFO] image_fetcher — 이미지 수집 성공: 'lightweight down golf jacket' → 제목='hoodie / hood / man / male / portrait / ' (관련성=0.25)
-2026-12-27 22:48:22,021 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-27 22:48:22,022 [INFO] image_fetcher — 이미지 관련성 검증: 관련 이미지 없음 — 전체 제거
-2026-12-27 22:48:22,022 [INFO] image_fetcher — IMGBB_API_KEY 없음 — AI 생성 이미지 호스팅 불가, SVG 썸네일로 폴백
-2026-12-27 22:48:22,022 [INFO] image_fetcher — 제목 썸네일 생성: '겨울 골프웨어 보온성 브랜드 비교 정리' (data URI, 979B)
-2026-12-27 22:48:22,205 [INFO] image_fetcher — 썸네일 폴백 + 관련 이미지 추가: 'golf / cold / winter / nature / landscap'
-2026-12-27 22:48:22,559 [INFO] image_mirror — 🖼️ 이미지 자체 호스팅 2장 (docs/images)
-2026-12-27 22:48:22,559 [INFO] content_generator — 이미지 2장 수집 완료 (최소 1 / 최대 3)
-2026-12-27 22:48:22,566 [INFO] content_generator — 이미지 2개 본문 삽입 완료
-2026-12-27 22:48:22,568 [INFO] content_generator — 포스트 생성 완료: '겨울 골프웨어 보온성 브랜드 비교 정리' (2754자, 이미지 2개)
-2026-12-27 22:48:22,953 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-27 22:48:40,582 [INFO] adsense_validator — AdSense 검증 ⚠️ [REVIEW] 점수: 74/100 — '겨울 골프웨어 보온성 브랜드 비교 정리'
-2026-12-27 22:48:40,582 [INFO] adsense_validator —   ⚠️ 원본성 및 품질: 글자 수는 충족하나 일반적인 소재·브랜드 정보 재구성 중심이며 독자적 분석 깊이는 제한적
-2026-12-27 22:48:40,582 [INFO] adsense_validator —   ⚠️ 구조 및 가독성: H2 6개로 구조는 양호하나 일부 단락이 500자 이상으로 길어 가독성 저하
-2026-12-27 22:48:40,582 [INFO] adsense_validator —   ⚠️ E-E-A-T 신뢰도: 3개 출처 인용은 있으나 구체적 기관명·시점이 모호하고('유통업계 뉴스레터') 수치 근거가 부족
-2026-12-27 22:48:40,582 [INFO] adsense_validator —   ⚠️ 이미지 정책: Pixabay·직접제작 이미지 출처는 명시됐으나 저작권 위반 없는 경우에도 기본 warn 처리
-2026-12-27 22:48:40,582 [INFO] adsense_validator —   ⚠️ AI 생성 의심도: '~라는 평가가 많습니다', '~라는 후기가 많습니다' 등 유사 패턴 반복으로 AI 생성 문체 특징 보임
-2026-12-27 22:48:40,587 [INFO] internal_linker — 내부 링크 후보 5개 발견
-2026-12-27 22:48:40,589 [INFO] internal_linker —   [1/5] '라운딩' -> https://hogugolfntraval.blogspot.com/2026/12/blog-post_25.ht
-2026-12-27 22:48:40,594 [INFO] internal_linker —   [2/5] '고르는' -> https://hogugolfntraval.blogspot.com/2026/12/2026.html
-2026-12-27 22:48:40,594 [INFO] internal_linker — 내부 링크 2개 삽입 완료
-2026-12-27 22:48:40,594 [INFO] main —   제목: 겨울 골프웨어 보온성 브랜드 비교 정리
-2026-12-27 22:48:40,594 [INFO] main —   이미지: 2개 삽입
-2026-12-27 22:48:40,594 [INFO] main —   글자 수: 2754자
-2026-12-27 22:48:40,977 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-27 22:48:57,875 [INFO] adsense_validator — AdSense 검증 ✅ [UPLOAD] 점수: 84/100 — '겨울 골프웨어 보온성 브랜드 비교 정리'
-2026-12-27 22:48:57,875 [INFO] adsense_validator —   ⚠️ 구조 및 가독성: H2 6개로 구조는 양호하나 일부 단락이 길게 이어져 가독성이 다소 떨어짐
-2026-12-27 22:48:57,875 [INFO] adsense_validator —   ⚠️ 이미지 정책: Pixabay/직접 제작 출처는 명시됐으나 alt 텍스트 여부 불명확하여 주의 필요
-2026-12-27 22:48:57,875 [INFO] adsense_validator —   ⚠️ AI 생성 의심도: 핵심 요약 박스 중복 및 '그렇다면~짚어보겠습니다' 같은 정형화된 전환 문구 반복이 다수 발견됨
-2026-12-27 22:48:57,875 [INFO] main —   ✅ AdSense 검증 통과 (점수: 84/100) — 업로드
-2026-12-27 22:48:58,257 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-27 22:49:46,433 [INFO] final_editor —   ✏️ 메타 설명 교정 (137자)
-2026-12-27 22:49:46,433 [INFO] final_editor —   ✅ 3차 최종 편집 완료 — 긴 문단을 2~4문장 단위로 쪼개고, 요약 박스·표·자료 정리 메모·주의사항·FAQ·작성자 메모를 발행 포맷에 맞춰 보강했습니다. 제목·메타·슬러그·이미지 alt를 최종 발행 기준으로 정리했습니다.
-2026-12-27 22:49:46,433 [INFO] shop_cta —   🛍️ 호구와트몰 링크 삽입 (blog2)
-2026-12-27 22:49:46,563 [INFO] related_posts — 내려간 글 1편을 관련 포스트 후보에서 제외
-2026-12-27 22:49:46,566 [INFO] related_posts — 관련 포스트 3개 섹션 생성
-2026-12-27 22:49:46,566 [INFO] blogger_uploader — 업로드 대상 블로그: HOGU 여행,스포츠,연예 (blog_id=8903166932049624994)
 2026-12-27 22:49:47,479 [INFO] blogger_uploader — 업로드 성공: https://hogugolfntraval.blogspot.com/2026/12/blog-post_28.html
 2026-12-27 22:49:47,492 [INFO] main —   ✅ 업로드 성공: https://hogugolfntraval.blogspot.com/2026/12/blog-post_28.html
 2026-12-27 22:49:47,496 [INFO] main —   📱 소셜 콘텐츠 스위치 꺼짐 — 생성 건너뜀
@@ -581,3 +498,91 @@
 2026-12-29 04:03:54,287 [WARNING] main —    보류 사유: 사유 미기록 193건 · 팩트체크 미수정 58건 · 근거 없는 경험 주장 3건
 2026-12-29 04:03:54,287 [WARNING] main —    품질 게이트가 의도대로 막은 것입니다 — 대시보드 검토 대기에서 확인하세요
 2026-12-29 04:03:54,287 [WARNING] main — ============================================================
+2026-12-29 04:05:03,120 [INFO] main — ============================================================
+2026-12-29 04:05:03,121 [INFO] main — [HOGU 여행,스포츠,연예] 블로그 자동화 시작: 2026-12-29 04:05:03
+2026-12-29 04:05:03,121 [INFO] main — ============================================================
+2026-12-29 04:05:03,135 [INFO] keyword_collector — 타 블로그 최근 키워드 10개 중복 방지 코퍼스 합류
+2026-12-29 04:05:03,135 [INFO] keyword_collector — 포스팅 이력 코퍼스: 218개 항목 로드 (blog_id=blog2 중복 방지 기준)
+2026-12-29 04:05:03,179 [INFO] keyword_collector — 행사가 지난 시즌 예약 키워드 36개 제외: ['2026 추석 연휴 볼만한 영화 추천 방법', '10월 신작 드라마 OTT 비교 정리', '2026 가을 드라마 편성표 추천']...
+2026-12-29 04:05:03,179 [INFO] keyword_collector — 시즌 예약 키워드 1개 로드 (blog=blog2): ['2026 새해맞이 명소 직접 다녀온 후기']
+2026-12-29 04:05:06,723 [INFO] keyword_collector — Naver 실시간 뉴스 헤드라인 수집: 60개
+2026-12-29 04:05:14,225 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-29 04:05:14,235 [INFO] keyword_collector — Naver 뉴스 → 블로그 키워드 변환: 4개
+2026-12-29 04:05:14,235 [INFO] keyword_collector — 네이버 실시간 뉴스 키워드: 4개
+2026-12-29 04:05:15,117 [INFO] gsc_fetcher — GSC 데이터 수집 완료: 0개 쿼리 / 0개 카테고리
+2026-12-29 04:05:15,118 [INFO] gsc_fetcher — GSC 고성과 카테고리 순위: []
+2026-12-29 04:05:15,118 [INFO] keyword_collector — 시간대 기반 주제 우선순위 적용: noon → sports
+2026-12-29 04:05:15,129 [INFO] keyword_collector — 최근 사용 제외 1개: ['2027년형 AI TV 기능 비교 및 구매 가이드']
+2026-12-29 04:05:15,129 [INFO] keyword_collector — 유사 주제 제외 6개: ['손흥민 토트넘 2026 최신 경기 분석과 전망', 'KBO 야구 직관 처음 가는 사람을 위한 준비물', '골프 비기너 첫 필드 나가기 전 준비 체크리스트', '호텔 AI 컨시어지 서비스 활용법과 장점', '가을 단풍 골프장 추천 코스 비교']
+2026-12-29 04:05:15,129 [INFO] keyword_collector — 경험 주장형 키워드 제외 4개: ['2026 새해맞이 명소 직접 다녀온 후기', '제주도 여행 현지인처럼 즐기는 방법 솔직 후기', '강원도 캠핑 처음 해봤을 때 몰랐던 것들', '경주 당일치기 놓치면 후회하는 코스 직접 다녀와서']
+2026-12-29 04:05:15,130 [INFO] keyword_collector —   [naver_realtime] 1개: ['2026 연말정산 미리 준비하는 절세 방법']
+2026-12-29 04:05:15,130 [INFO] keyword_collector —   [fallback] 1개: ['전주 한옥마을 사람 적은 시간대와 숨은 맛집']
+2026-12-29 04:05:15,130 [INFO] keyword_collector — 최종 선정 키워드 2개: ['2026 연말정산 미리 준비하는 절세 방법', '전주 한옥마을 사람 적은 시간대와 숨은 맛집']
+2026-12-29 04:05:15,130 [INFO] main — 수집된 키워드 2개: ['2026 연말정산 미리 준비하는 절세 방법', '전주 한옥마을 사람 적은 시간대와 숨은 맛집']
+2026-12-29 04:05:15,134 [INFO] main — 자동 시리즈 대기 중 (마지막 시리즈 6일 전, 1일 후 활성화)
+2026-12-29 04:05:15,134 [INFO] main — 단독 포스트 대상 키워드 1개: ['2026 연말정산 미리 준비하는 절세 방법']
+2026-12-29 04:05:15,147 [INFO] main — 
+[1/1] 키워드: '2026 연말정산 미리 준비하는 절세 방법'
+2026-12-29 04:05:15,147 [INFO] content_generator — 포스트 생성 중: '2026 연말정산 미리 준비하는 절세 방법'
+2026-12-29 04:05:20,526 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-29 04:05:20,527 [INFO] research_collector — 검색 의도: 2026년 연말정산을 대비해 미리 알아둘 수 있는 절세 방법과 변경사항을 알고 싶음
+2026-12-29 04:05:57,317 [INFO] research_collector — 자료 조사: 8개 수집 (신뢰 도메인 4개) — '2026 연말정산 미리 준비하는 절세 방법'
+2026-12-29 04:06:14,199 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-29 04:06:14,200 [INFO] evidence_builder — 자료팩 생성: 사실 7개 — '2026 연말정산 미리 준비하는 절세 방법'
+2026-12-29 04:06:57,073 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-29 04:06:57,074 [INFO] source_validator — 출처 검증: 2/7개 통과, 등급 분포 {'X': 5, 'C': 2}
+2026-12-29 04:06:57,076 [INFO] evidence_builder — 자료팩: 중요 사실 2개 제외 (A/B 등급 출처 없음)
+2026-12-29 04:06:57,076 [INFO] content_generator —   AI 제공자: CLAUDE (시도 1/3)
+2026-12-29 04:06:57,080 [WARNING] config — anthropic SDK가 'temperature' 인자를 받지 않아 제외하고 재시도합니다
+2026-12-29 04:06:57,536 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-29 04:08:37,324 [WARNING] content_generator — JSON 자동 복구 후 파싱 성공
+2026-12-29 04:08:37,324 [INFO] content_generator —   📌 핵심 요약 박스 삽입
+2026-12-29 04:08:37,804 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-29 04:09:00,408 [INFO] content_generator — 팩트체크 치환을 문장 단위로 적용 (삭제 요청): '(문장 삭제)'
+2026-12-29 04:09:00,408 [INFO] content_generator — 팩트체크 치환을 문장 단위로 적용 (삭제 요청): '(문장 삭제)'
+2026-12-29 04:09:00,409 [INFO] content_generator — 팩트체크 치환을 문장 단위로 적용 (삭제 요청): '(문장 삭제)'
+2026-12-29 04:09:00,409 [INFO] content_generator — 팩트체크: 이슈 5건 발견, 3건 자동 수정 적용
+2026-12-29 04:09:00,409 [INFO] content_generator — 이미지 계획 1건 사용: ['checking concert ticket receipt smartphone']
+2026-12-29 04:09:00,612 [INFO] image_fetcher — 이미지 수집 성공: 'checking concert ticket receipt smartphone' → 제목='ticket / coupon / admission / raffle / s' (관련성=0.40)
+2026-12-29 04:09:00,868 [INFO] image_mirror — 🖼️ 이미지 자체 호스팅 1장 (docs/images)
+2026-12-29 04:09:00,868 [INFO] content_generator — 이미지 1장 수집 완료 (최소 1 / 최대 3)
+2026-12-29 04:09:00,873 [INFO] content_generator — 이미지 1개 본문 삽입 완료
+2026-12-29 04:09:00,874 [INFO] content_generator — 포스트 생성 완료: '콘서트·영화비 연말정산 절세법 총정리' (3223자, 이미지 1개)
+2026-12-29 04:09:01,577 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-29 04:09:20,586 [INFO] adsense_validator — AdSense 검증 ✅ [UPLOAD] 점수: 84/100 — '콘서트·영화비 연말정산 절세법 총정리'
+2026-12-29 04:09:20,586 [INFO] adsense_validator —   ⚠️ 구조 및 가독성: H2 5개로 구조는 양호하나 체크리스트·배경설명 단락이 500자 이상으로 길게 이어짐
+2026-12-29 04:09:20,586 [INFO] adsense_validator —   ⚠️ 이미지 정책: 이미지 1장(Pixabay 출처 명시)만 포함되어 있어 저작권 문제는 없으나 수량이 적음
+2026-12-29 04:09:20,587 [INFO] adsense_validator —   ⚠️ AI 생성 의심도: 핵심요약 박스·단계별 번호 매김·반복적 전환구('짚어보겠습니다')가 AI 생성 패턴과 유사
+2026-12-29 04:09:20,590 [INFO] internal_linker — 내부 링크 후보 5개 발견
+2026-12-29 04:09:20,591 [INFO] internal_linker —   [1/5] '준비하는' -> https://hoguasset.blogspot.com/2026/12/blog-post.html
+2026-12-29 04:09:20,594 [INFO] internal_linker — 내부 링크 1개 삽입 완료
+2026-12-29 04:09:20,594 [INFO] main —   제목: 콘서트·영화비 연말정산 절세법 총정리
+2026-12-29 04:09:20,594 [INFO] main —   이미지: 1개 삽입
+2026-12-29 04:09:20,594 [INFO] main —   글자 수: 3223자
+2026-12-29 04:09:20,594 [WARNING] main —   ⚠️ 팩트체크 이슈 2건을 고치지 못했습니다 — pending 저장: '콘서트·영화비 연말정산 절세법 총정리'
+2026-12-29 04:09:20,594 [WARNING] main —      구체적인 소득 기준 금액이 제공된 자료팩에서 확인되지 않는 수치; 구체적 비율(25%)이 자료팩에 없는 검증 불가능한 수치; 구체적 시행 날짜가 자료팩에서 확인되지 않는 수치
+2026-12-29 04:09:20,619 [INFO] dashboard_exporter —   검토 대기 저장: 콘서트·영화비 연말정산 절세법 총정리 (9640자 HTML)
+2026-12-29 04:09:20,652 [INFO] pending_store — 검토 대기 저장: 목록 69건 / 보관 207건 / 본문 70건
+2026-12-29 04:09:20,652 [INFO] dashboard_exporter — 검토 대기 포스트 저장 완료: 1개 추가 (총 276개)
+2026-12-29 04:09:20,653 [INFO] main — 
+============================================================
+2026-12-29 04:09:20,653 [INFO] main — [HOGU 여행,스포츠,연예] 완료: 게시 0개 / 검토 대기 1개 / 실패 0개
+2026-12-29 04:09:20,653 [INFO] main — ============================================================
+2026-12-29 04:09:20,671 [INFO] dashboard_exporter — 실행 이력 저장 완료 (총 170개)
+2026-12-29 04:09:20,678 [INFO] dashboard_exporter — 분석 필드 유지: 140/145개 (등급·조회수·수익)
+2026-12-29 04:09:20,691 [INFO] dashboard_exporter —   시리즈: 50개 내보내기 완료
+2026-12-29 04:09:20,702 [INFO] dashboard_exporter —   SNS 데이터: 50개 내보내기 완료
+2026-12-29 04:09:21,011 [INFO] gsc_fetcher — GSC 데이터 수집 완료: 0개 쿼리 / 0개 카테고리
+2026-12-29 04:09:21,298 [INFO] gsc_fetcher — GSC 데이터 수집 완료: 0개 쿼리 / 0개 카테고리
+2026-12-29 04:09:21,299 [INFO] gsc_fetcher — GSC 대시보드 데이터 저장: /home/runner/work/cli/cli/blog-automation/../docs/data/gsc.json
+2026-12-29 04:09:21,301 [INFO] dashboard_exporter —   학습 이력: 15주 내보내기 완료
+2026-12-29 04:09:21,303 [INFO] dashboard_exporter —   수리 이력: 50건 내보내기 완료
+2026-12-29 04:09:21,314 [INFO] post_manager —   포스트 레지스트리: 전체 300개 (게시 210 / 실패 0 / 대기 80)
+2026-12-29 04:09:21,315 [INFO] dashboard_exporter — 대시보드 데이터 내보내기 완료 → /home/runner/work/cli/cli/blog-automation/../docs/data
+2026-12-29 04:09:21,315 [INFO] dashboard_exporter —   포스트: 145개 / 실행 이력: 120개 / 블로그: 3개
+2026-12-29 04:09:21,315 [INFO] main — 대시보드 데이터 업데이트 완료
+2026-12-29 04:09:21,316 [WARNING] main — ============================================================
+2026-12-29 04:09:21,316 [WARNING] main — ⚠️ 게시 0건 — 생성은 됐지만 1건 모두 검토 대기로 빠졌습니다
+2026-12-29 04:09:21,329 [WARNING] main —    보류 사유: 사유 미기록 193건 · 팩트체크 미수정 59건 · 근거 없는 경험 주장 3건
+2026-12-29 04:09:21,329 [WARNING] main —    품질 게이트가 의도대로 막은 것입니다 — 대시보드 검토 대기에서 확인하세요
+2026-12-29 04:09:21,329 [WARNING] main — ============================================================

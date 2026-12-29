@@ -1,17 +1,22 @@
 {
-  "checkedAt": "2026-12-28T00:02:11.393001+00:00",
+  "checkedAt": "2026-12-29T03:03:50.840826+00:00",
   "windowHours": 12,
   "failedRuns": [],
   "publishOutcomes": {
     "windowDays": 7,
     "held": 11,
     "failed": 0,
-    "published": 23,
+    "published": 21,
     "partial": 1,
     "idle": 4
   },
-  "systemAlerts": [],
+  "systemAlerts": [
+    {
+      "key": "auth:ads_txt:HOGU What?",
+      "text": "🔑 ads_txt:HOGU What?: 요청 실패: HTTPSConnectionPool(host='www.hoguwhat.com', port=443): Max retries exceeded with url: /ads.t"
+    }
+  ],
   "newFailedRuns": 0,
-  "newSystemAlerts": 0,
+  "newSystemAlerts": 1,
   "sent": false
 }

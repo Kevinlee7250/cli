@@ -1,109 +1,3 @@
-2026-12-29 23:11:46,827 [INFO] main — 
-============================================================
-2026-12-29 23:11:46,827 [INFO] main — [금융NEWS] 완료: 게시 0개 / 검토 대기 0개 / 실패 0개
-2026-12-29 23:11:46,827 [INFO] main — ============================================================
-2026-12-29 23:11:46,852 [INFO] dashboard_exporter — 실행 이력 저장 완료 (총 178개)
-2026-12-29 23:11:46,862 [INFO] dashboard_exporter — 분석 필드 유지: 140/155개 (등급·조회수·수익)
-2026-12-29 23:11:46,879 [INFO] dashboard_exporter —   시리즈: 50개 내보내기 완료
-2026-12-29 23:11:46,894 [INFO] dashboard_exporter —   SNS 데이터: 50개 내보내기 완료
-2026-12-29 23:11:46,895 [INFO] gsc_fetcher — GSC 대시보드 데이터 저장: /home/runner/work/cli/cli/blog-automation/../docs/data/gsc.json
-2026-12-29 23:11:46,898 [INFO] dashboard_exporter —   학습 이력: 15주 내보내기 완료
-2026-12-29 23:11:46,900 [INFO] dashboard_exporter —   수리 이력: 50건 내보내기 완료
-2026-12-29 23:11:46,914 [INFO] post_manager —   포스트 레지스트리: 전체 300개 (게시 209 / 실패 1 / 대기 80)
-2026-12-29 23:11:46,914 [INFO] dashboard_exporter — 대시보드 데이터 내보내기 완료 → /home/runner/work/cli/cli/blog-automation/../docs/data
-2026-12-29 23:11:46,914 [INFO] dashboard_exporter —   포스트: 155개 / 실행 이력: 120개 / 블로그: 3개
-2026-12-29 23:11:46,915 [INFO] main — 대시보드 데이터 업데이트 완료
-2026-12-29 23:11:46,916 [INFO] main — 발행 요약: 게시 2건 / 검토 대기 1건 / 실패 0건
-2026-12-30 02:15:44,322 [INFO] main — ============================================================
-2026-12-30 02:15:44,322 [INFO] main — [HOGU 여행,스포츠,연예] 블로그 자동화 시작: 2026-12-30 02:15:44
-2026-12-30 02:15:44,322 [INFO] main — ============================================================
-2026-12-30 02:15:44,338 [INFO] keyword_collector — 타 블로그 최근 키워드 14개 중복 방지 코퍼스 합류
-2026-12-30 02:15:44,338 [INFO] keyword_collector — 포스팅 이력 코퍼스: 234개 항목 로드 (blog_id=blog2 중복 방지 기준)
-2026-12-30 02:15:44,343 [INFO] keyword_collector — 행사가 지난 시즌 예약 키워드 36개 제외: ['2026 추석 연휴 볼만한 영화 추천 방법', '10월 신작 드라마 OTT 비교 정리', '2026 가을 드라마 편성표 추천']...
-2026-12-30 02:15:44,343 [INFO] keyword_collector — 시즌 예약 키워드 1개 로드 (blog=blog2): ['2026 새해맞이 명소 직접 다녀온 후기']
-2026-12-30 02:15:50,516 [INFO] keyword_collector — Naver 실시간 뉴스 헤드라인 수집: 60개
-2026-12-30 02:15:58,115 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-30 02:15:58,126 [INFO] keyword_collector — Naver 뉴스 → 블로그 키워드 변환: 4개
-2026-12-30 02:15:58,126 [INFO] keyword_collector — 네이버 실시간 뉴스 키워드: 4개
-2026-12-30 02:15:59,039 [INFO] gsc_fetcher — GSC 데이터 수집 완료: 0개 쿼리 / 0개 카테고리
-2026-12-30 02:15:59,040 [INFO] gsc_fetcher — GSC 고성과 카테고리 순위: []
-2026-12-30 02:15:59,041 [INFO] keyword_collector — 시간대 기반 주제 우선순위 적용: noon → sports
-2026-12-30 02:15:59,051 [INFO] keyword_collector — 유사 주제 제외 4개: ['2027년형 AI TV 추천 비교 AI 스포츠 모드 총정리', '손흥민 토트넘 2026 최신 경기 분석과 전망', 'KBO 야구 직관 처음 가는 사람을 위한 준비물', '골프 비기너 첫 필드 나가기 전 준비 체크리스트']
-2026-12-30 02:15:59,051 [INFO] keyword_collector — 경험 주장형 키워드 제외 1개: ['2026 새해맞이 명소 직접 다녀온 후기']
-2026-12-30 02:15:59,052 [INFO] keyword_collector —   [naver_realtime] 2개: ['골프 앱 추천 비교 2026 편의 기능 리뷰', '연말 세일 쇼핑 리스트 2026 알뜰 소비 팁']
-2026-12-30 02:15:59,052 [INFO] keyword_collector — 최종 선정 키워드 2개: ['골프 앱 추천 비교 2026 편의 기능 리뷰', '연말 세일 쇼핑 리스트 2026 알뜰 소비 팁']
-2026-12-30 02:15:59,052 [INFO] main — 수집된 키워드 2개: ['골프 앱 추천 비교 2026 편의 기능 리뷰', '연말 세일 쇼핑 리스트 2026 알뜰 소비 팁']
-2026-12-30 02:15:59,057 [INFO] main — 자동 시리즈 대기 중 (마지막 시리즈 0일 전, 7일 후 활성화)
-2026-12-30 02:15:59,057 [INFO] main — 단독 포스트 대상 키워드 1개: ['골프 앱 추천 비교 2026 편의 기능 리뷰']
-2026-12-30 02:15:59,070 [INFO] main — 
-[1/1] 키워드: '골프 앱 추천 비교 2026 편의 기능 리뷰'
-2026-12-30 02:15:59,070 [INFO] content_generator — 포스트 생성 중: '골프 앱 추천 비교 2026 편의 기능 리뷰'
-2026-12-30 02:16:06,287 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-30 02:16:06,288 [INFO] research_collector — 검색 의도: 2026년 기준 골프 앱들의 편의 기능을 비교하여 자신에게 맞는 앱을 선택하려는 의도
-2026-12-30 02:16:19,170 [INFO] research_collector — 자료 조사: 8개 수집 (신뢰 도메인 0개) — '골프 앱 추천 비교 2026 편의 기능 리뷰'
-2026-12-30 02:16:36,038 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-30 02:16:36,039 [INFO] evidence_builder — 자료팩 생성: 사실 3개 — '골프 앱 추천 비교 2026 편의 기능 리뷰'
-2026-12-30 02:16:42,351 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-30 02:16:42,352 [INFO] source_validator — 출처 검증: 2/3개 통과, 등급 분포 {'D': 1, 'X': 1, 'C': 1}
-2026-12-30 02:16:42,354 [INFO] evidence_builder — 자료팩: 중요 사실 2개 제외 (A/B 등급 출처 없음)
-2026-12-30 02:16:42,354 [INFO] content_generator —   AI 제공자: CLAUDE (시도 1/3)
-2026-12-30 02:16:42,358 [WARNING] config — anthropic SDK가 'temperature' 인자를 받지 않아 제외하고 재시도합니다
-2026-12-30 02:16:43,086 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-30 02:17:48,918 [INFO] content_generator —   📌 핵심 요약 박스 삽입
-2026-12-30 02:17:48,919 [WARNING] content_generator — 컨텐츠 너무 짧음(2094자, 최소 2500자) — 재시도 1/3
-2026-12-30 02:17:51,919 [INFO] content_generator —   AI 제공자: CLAUDE (시도 2/3)
-2026-12-30 02:17:51,919 [WARNING] config — anthropic SDK가 'temperature' 인자를 받지 않아 제외하고 재시도합니다
-2026-12-30 02:17:52,462 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-30 02:18:55,894 [INFO] content_generator —   📌 핵심 요약 박스 삽입
-2026-12-30 02:18:55,894 [WARNING] content_generator — 컨텐츠 너무 짧음(2444자, 최소 2500자) — 재시도 2/3
-2026-12-30 02:18:58,895 [INFO] content_generator —   AI 제공자: CLAUDE (시도 3/3)
-2026-12-30 02:18:58,895 [WARNING] config — anthropic SDK가 'temperature' 인자를 받지 않아 제외하고 재시도합니다
-2026-12-30 02:18:59,482 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-30 02:20:04,313 [INFO] content_generator —   📌 핵심 요약 박스 삽입
-2026-12-30 02:20:04,313 [WARNING] content_generator — 최소 분량 미달(2409자) — 재시도 소진, 해당 분량으로 진행
-2026-12-30 02:20:04,674 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-30 02:20:13,194 [INFO] content_generator — 팩트체크: 통과
-2026-12-30 02:20:13,194 [INFO] content_generator — 이미지 계획 2건 사용: ['golf app smartphone course', 'golf gps app screen']
-2026-12-30 02:20:13,400 [INFO] image_fetcher — 이미지 수집 성공: 'golf app smartphone course' → 제목='smartphone / mobile-phone / keyboard / s' (관련성=0.50)
-2026-12-30 02:20:13,667 [INFO] image_fetcher — 이미지 수집 성공: 'golf gps app screen' → 제목='golf / golfer / golf-club / golf-bag / f' (관련성=0.25)
-2026-12-30 02:20:16,031 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-30 02:20:16,032 [INFO] image_fetcher — 이미지 관련성 검증: 1개 제거, 1개 유지
-2026-12-30 02:20:16,238 [INFO] image_mirror — 🖼️ 이미지 자체 호스팅 1장 (docs/images)
-2026-12-30 02:20:16,238 [INFO] content_generator — 이미지 1장 수집 완료 (최소 1 / 최대 3)
-2026-12-30 02:20:16,243 [INFO] content_generator — 이미지 1개 본문 삽입 완료
-2026-12-30 02:20:16,244 [INFO] content_generator — 포스트 생성 완료: '골프 앱 추천 비교 2026 편의 기능 정리' (2409자, 이미지 1개)
-2026-12-30 02:20:16,514 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-30 02:20:33,470 [INFO] adsense_validator — AdSense 검증 ⚠️ [REVIEW] 점수: 74/100 — '골프 앱 추천 비교 2026 편의 기능 정리'
-2026-12-30 02:20:33,470 [INFO] adsense_validator —   ⚠️ 원본성 및 품질: 2409자로 기준 턱걸이이며, 비교표 외에는 일반적 후기 재조합 수준으로 독창적 수치·사례 부족
-2026-12-30 02:20:33,470 [INFO] adsense_validator —   ⚠️ 구조 및 가독성: H2 4개로 구조는 양호하나 비교표·후기 섹션 단락이 500자 이상으로 길게 이어짐
-2026-12-30 02:20:33,470 [INFO] adsense_validator —   ⚠️ E-E-A-T 신뢰도: 출처 6개 포함됐으나 본문에 구체적 수치·시점·기관명 인용이 약하고 후기 기반 서술에 그침
-2026-12-30 02:20:33,470 [INFO] adsense_validator —   ⚠️ 이미지 정책: 이미지 1개(Pixabay 출처 명시, 저작권 문제 없음)뿐으로 이미지 수가 적어 warn
-2026-12-30 02:20:33,470 [INFO] adsense_validator —   ⚠️ AI 생성 의심도: '~라는 평이 많다/후기가 있다' 식 헤징 표현이 반복되어 다소 정형화된 패턴이 나타남
-2026-12-30 02:20:33,474 [INFO] internal_linker — 내부 링크 후보 5개 발견
-2026-12-30 02:20:33,475 [INFO] internal_linker —   [1/5] '스마트스코어' -> https://hogugolfntraval.blogspot.com/2026/12/2-gps.html
-2026-12-30 02:20:33,476 [INFO] internal_linker —   [2/5] '스코어' -> https://hogugolfntraval.blogspot.com/2026/12/3.html
-2026-12-30 02:20:33,477 [INFO] internal_linker —   [3/5] '카카오VX' -> https://hogugolfntraval.blogspot.com/2026/12/2026.html
-2026-12-30 02:20:33,477 [INFO] internal_linker —   [4/5] '스코어' -> https://hogugolfntraval.blogspot.com/2026/12/1_01471287542.h
-2026-12-30 02:20:33,479 [INFO] internal_linker — 내부 링크 4개 삽입 완료
-2026-12-30 02:20:33,479 [INFO] main —   제목: 골프 앱 추천 비교 2026 편의 기능 정리
-2026-12-30 02:20:33,479 [INFO] main —   이미지: 1개 삽입
-2026-12-30 02:20:33,479 [INFO] main —   글자 수: 2409자
-2026-12-30 02:20:33,479 [WARNING] main —   ⚠️ 글자 수 미달 — pending 저장: '골프 앱 추천 비교 2026 편의 기능 정리' (2409자 < 2500자)
-2026-12-30 02:20:33,506 [INFO] dashboard_exporter —   검토 대기 저장: 골프 앱 추천 비교 2026 편의 기능 정리 (10493자 HTML)
-2026-12-30 02:20:33,542 [INFO] pending_store — 검토 대기 저장: 목록 72건 / 보관 207건 / 본문 73건
-2026-12-30 02:20:33,542 [INFO] dashboard_exporter — 검토 대기 포스트 저장 완료: 1개 추가 (총 279개)
-2026-12-30 02:20:33,543 [INFO] main — 
-============================================================
-2026-12-30 02:20:33,543 [INFO] main — [HOGU 여행,스포츠,연예] 완료: 게시 0개 / 검토 대기 1개 / 실패 0개
-2026-12-30 02:20:33,543 [INFO] main — ============================================================
-2026-12-30 02:20:33,564 [INFO] dashboard_exporter — 실행 이력 저장 완료 (총 179개)
-2026-12-30 02:20:33,572 [INFO] dashboard_exporter — 분석 필드 유지: 140/156개 (등급·조회수·수익)
-2026-12-30 02:20:33,588 [INFO] dashboard_exporter —   시리즈: 50개 내보내기 완료
-2026-12-30 02:20:33,600 [INFO] dashboard_exporter —   SNS 데이터: 50개 내보내기 완료
-2026-12-30 02:20:34,155 [INFO] gsc_fetcher — GSC 데이터 수집 완료: 0개 쿼리 / 0개 카테고리
-2026-12-30 02:20:34,609 [INFO] gsc_fetcher — GSC 데이터 수집 완료: 0개 쿼리 / 0개 카테고리
-2026-12-30 02:20:34,610 [INFO] gsc_fetcher — GSC 대시보드 데이터 저장: /home/runner/work/cli/cli/blog-automation/../docs/data/gsc.json
-2026-12-30 02:20:34,613 [INFO] dashboard_exporter —   학습 이력: 15주 내보내기 완료
 2026-12-30 02:20:34,615 [INFO] dashboard_exporter —   수리 이력: 50건 내보내기 완료
 2026-12-30 02:20:34,626 [INFO] post_manager —   포스트 레지스트리: 전체 300개 (게시 208 / 실패 0 / 대기 82)
 2026-12-30 02:20:34,626 [INFO] dashboard_exporter — 대시보드 데이터 내보내기 완료 → /home/runner/work/cli/cli/blog-automation/../docs/data
@@ -604,3 +498,93 @@
 2026-12-30 22:47:51,597 [INFO] dashboard_exporter —   포스트: 157개 / 실행 이력: 120개 / 블로그: 3개
 2026-12-30 22:47:51,598 [INFO] main — 대시보드 데이터 업데이트 완료
 2026-12-30 22:47:51,598 [INFO] main — 발행 요약: 게시 1건 / 검토 대기 0건 / 실패 0건
+2026-12-30 22:48:48,872 [INFO] main — ============================================================
+2026-12-30 22:48:48,872 [INFO] main — [금융NEWS] 블로그 자동화 시작: 2026-12-30 22:48:48
+2026-12-30 22:48:48,872 [INFO] main — ============================================================
+2026-12-30 22:48:48,884 [INFO] keyword_collector — 타 블로그 최근 키워드 22개 중복 방지 코퍼스 합류
+2026-12-30 22:48:48,885 [INFO] keyword_collector — 포스팅 이력 코퍼스: 249개 항목 로드 (blog_id=blog3 중복 방지 기준)
+2026-12-30 22:48:48,895 [INFO] keyword_collector — 행사가 지난 시즌 예약 키워드 36개 제외: ['2026 추석 연휴 볼만한 영화 추천 방법', '10월 신작 드라마 OTT 비교 정리', '2026 가을 드라마 편성표 추천']...
+2026-12-30 22:48:48,896 [INFO] keyword_collector — 시즌 예약 키워드 1개 로드 (blog=blog3): ['2026 새해맞이 명소 직접 다녀온 후기']
+2026-12-30 22:48:52,088 [INFO] keyword_collector — Naver 실시간 뉴스 헤드라인 수집: 40개
+2026-12-30 22:48:58,248 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-30 22:48:58,256 [INFO] keyword_collector — Naver 뉴스 → 블로그 키워드 변환: 4개
+2026-12-30 22:48:58,256 [INFO] keyword_collector — 네이버 실시간 뉴스 키워드: 4개
+2026-12-30 22:48:58,634 [INFO] keyword_collector — 고CPC 키워드 1개 주입 (blog_id=blog3): ['주택담보대출 금리 최저 은행 2026 직접 발품 팔아 비교']
+2026-12-30 22:48:58,989 [INFO] gsc_fetcher — GSC 데이터 수집 완료: 0개 쿼리 / 0개 카테고리
+2026-12-30 22:48:58,990 [INFO] gsc_fetcher — GSC 고성과 카테고리 순위: []
+2026-12-30 22:48:58,997 [INFO] keyword_collector — 유사 주제 제외 3개: ['주택담보대출 금리 최저 은행 2026 직접 발품 팔아 비교', 'ETF 분배금 비교로 보는 레버리지 투자 방법', '엔비디아 주가 전망 2026 반도체 투자 판단 기준']
+2026-12-30 22:48:58,997 [INFO] keyword_collector — 경험 주장형 키워드 제외 1개: ['2026 새해맞이 명소 직접 다녀온 후기']
+2026-12-30 22:48:58,998 [INFO] keyword_collector —   [naver_realtime] 2개: ['2026년 새해 달라지는 자본시장 제도 총정리', '은행 영업시간 변경 안내 고령층 금융 이용 가이드']
+2026-12-30 22:48:58,998 [INFO] keyword_collector — 최종 선정 키워드 2개: ['2026년 새해 달라지는 자본시장 제도 총정리', '은행 영업시간 변경 안내 고령층 금융 이용 가이드']
+2026-12-30 22:48:58,998 [INFO] main — 수집된 키워드 2개: ['2026년 새해 달라지는 자본시장 제도 총정리', '은행 영업시간 변경 안내 고령층 금융 이용 가이드']
+2026-12-30 22:48:59,001 [INFO] main — 자동 시리즈 대기 중 (마지막 시리즈 0일 전, 7일 후 활성화)
+2026-12-30 22:48:59,001 [INFO] main — 단독 포스트 대상 키워드 1개: ['2026년 새해 달라지는 자본시장 제도 총정리']
+2026-12-30 22:48:59,012 [INFO] main — 
+[1/1] 키워드: '2026년 새해 달라지는 자본시장 제도 총정리'
+2026-12-30 22:48:59,012 [INFO] content_generator — 포스트 생성 중: '2026년 새해 달라지는 자본시장 제도 총정리'
+2026-12-30 22:49:06,328 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-30 22:49:06,329 [INFO] research_collector — 검색 의도: 2026년부터 새롭게 시행되는 자본시장 관련 법규 및 제도 변화를 한눈에 파악하고 싶은 투자자 대상 정보 탐
+2026-12-30 22:49:20,079 [INFO] research_collector — 자료 조사: 8개 수집 (신뢰 도메인 8개) — '2026년 새해 달라지는 자본시장 제도 총정리'
+2026-12-30 22:49:36,333 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-30 22:49:36,334 [INFO] evidence_builder — 자료팩 생성: 사실 5개 — '2026년 새해 달라지는 자본시장 제도 총정리'
+2026-12-30 22:49:47,350 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-30 22:49:47,351 [INFO] source_validator — 출처 검증: 0/5개 통과, 등급 분포 {'X': 5}
+2026-12-30 22:49:47,352 [INFO] evidence_builder — 자료팩: 중요 사실 5개 제외 (A/B 등급 출처 없음)
+2026-12-30 22:49:47,359 [INFO] content_generator —   AI 제공자: CLAUDE (시도 1/3)
+2026-12-30 22:49:47,362 [WARNING] config — anthropic SDK가 'temperature' 인자를 받지 않아 제외하고 재시도합니다
+2026-12-30 22:49:47,802 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-30 22:50:58,840 [WARNING] content_generator — JSON 자동 복구 후 파싱 성공
+2026-12-30 22:50:58,841 [INFO] content_generator —   📌 핵심 요약 박스 삽입
+2026-12-30 22:50:59,367 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-30 22:51:26,374 [INFO] content_generator — 팩트체크 치환을 문장 단위로 적용 (삭제 요청): '(문장 삭제)'
+2026-12-30 22:51:26,375 [INFO] content_generator — 팩트체크 치환을 문장 단위로 적용 (삭제 요청): '(문장 삭제)'
+2026-12-30 22:51:26,375 [INFO] content_generator — 팩트체크 치환을 문장 단위로 적용 (삭제 요청): '(문장 삭제)'
+2026-12-30 22:51:26,375 [INFO] content_generator — 팩트체크: 이슈 5건 발견, 3건 자동 수정 적용
+2026-12-30 22:51:26,375 [INFO] content_generator — 이미지 계획 2건 사용: ['stock market new year chart', 'mobile stock trading app']
+2026-12-30 22:51:26,833 [INFO] image_fetcher — 이미지 수집 성공: 'stock market new year chart' → 제목='bull / statue / sculpture / wall-street ' (관련성=0.60)
+2026-12-30 22:51:27,069 [INFO] image_fetcher — 이미지 수집 성공: 'mobile stock trading app' → 제목='hand / smartphone / mobile / screen / ch' (관련성=1.00)
+2026-12-30 22:51:29,361 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-30 22:51:29,881 [INFO] image_mirror — 🖼️ 이미지 자체 호스팅 2장 (docs/images)
+2026-12-30 22:51:29,881 [INFO] content_generator — 이미지 2장 수집 완료 (최소 1 / 최대 3)
+2026-12-30 22:51:29,886 [INFO] content_generator — 이미지 2개 본문 삽입 완료
+2026-12-30 22:51:29,887 [INFO] content_generator — 포스트 생성 완료: '2026년 새해 자본시장 제도 변화 총정리' (3005자, 이미지 2개)
+2026-12-30 22:51:30,249 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-30 22:51:52,867 [WARNING] config — 응답이 max_tokens로 잘림 — 이어쓰기 요청
+2026-12-30 22:51:53,314 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-30 22:51:57,593 [INFO] adsense_validator — AdSense 검증 ✅ [UPLOAD] 점수: 84/100 — '2026년 새해 자본시장 제도 변화 총정리'
+2026-12-30 22:51:57,593 [INFO] adsense_validator —   ⚠️ 구조 및 가독성: H2 6개로 구조는 양호하나 일부 단락이 500자 이상으로 길게 이어져 가독성 개선 여지 있음
+2026-12-30 22:51:57,593 [INFO] adsense_validator —   ⚠️ 이미지 정책: Pixabay 출처 이미지 1장으로 저작권 문제는 없으나 alt 텍스트 명시 여부 불확실하고 이미지 수가 적음
+2026-12-30 22:51:57,593 [INFO] adsense_validator —   ⚠️ AI 생성 의심도: 핵심 요약 박스, '~짚어보겠습니다/넘어가 보겠습니다' 식의 반복적 전환 문구 등 전형적인 AI 작성 패턴이 다수 관찰됨
+2026-12-30 22:51:57,596 [INFO] internal_linker — 내부 링크 후보 5개 발견
+2026-12-30 22:51:57,597 [INFO] internal_linker —   [1/5] '체크리스트' -> https://www.hoguwhat.com/2026/12/2026_01331488923.html
+2026-12-30 22:51:57,600 [INFO] internal_linker — 내부 링크 1개 삽입 완료
+2026-12-30 22:51:57,600 [INFO] main —   제목: 2026년 새해 자본시장 제도 변화 총정리
+2026-12-30 22:51:57,600 [INFO] main —   이미지: 2개 삽입
+2026-12-30 22:51:57,600 [INFO] main —   글자 수: 3005자
+2026-12-30 22:51:57,600 [WARNING] main —   ⚠️ 팩트체크 이슈 2건을 고치지 못했습니다 — pending 저장: '2026년 새해 자본시장 제도 변화 총정리'
+2026-12-30 22:51:57,600 [WARNING] main —      자료팩이 확인한 2026년 자본시장 관련 실제 조치는 자기주식 공시 강화, 코너스톤투자자 제도, 합병가액 산; 자료팩에 없는 구체적 세제 정책 내용으로 검증 불가; 자료팩에 없는 구체적 제도 내용으로 검증 불가
+2026-12-30 22:51:57,619 [INFO] dashboard_exporter —   검토 대기 저장: 2026년 새해 자본시장 제도 변화 총정리 (11920자 HTML)
+2026-12-30 22:51:57,648 [INFO] pending_store — 검토 대기 저장: 목록 74건 / 보관 208건 / 본문 76건
+2026-12-30 22:51:57,648 [INFO] dashboard_exporter — 검토 대기 포스트 저장 완료: 1개 추가 (총 282개)
+2026-12-30 22:51:57,648 [INFO] main — 
+============================================================
+2026-12-30 22:51:57,648 [INFO] main — [금융NEWS] 완료: 게시 0개 / 검토 대기 1개 / 실패 0개
+2026-12-30 22:51:57,648 [INFO] main — ============================================================
+2026-12-30 22:51:57,663 [INFO] dashboard_exporter — 실행 이력 저장 완료 (총 185개)
+2026-12-30 22:51:57,669 [INFO] dashboard_exporter — 분석 필드 유지: 137/158개 (등급·조회수·수익)
+2026-12-30 22:51:57,683 [INFO] dashboard_exporter —   시리즈: 50개 내보내기 완료
+2026-12-30 22:51:57,692 [INFO] dashboard_exporter —   SNS 데이터: 50개 내보내기 완료
+2026-12-30 22:51:57,988 [INFO] gsc_fetcher — GSC 데이터 수집 완료: 0개 쿼리 / 0개 카테고리
+2026-12-30 22:51:58,277 [INFO] gsc_fetcher — GSC 데이터 수집 완료: 0개 쿼리 / 0개 카테고리
+2026-12-30 22:51:58,278 [INFO] gsc_fetcher — GSC 대시보드 데이터 저장: /home/runner/work/cli/cli/blog-automation/../docs/data/gsc.json
+2026-12-30 22:51:58,280 [INFO] dashboard_exporter —   학습 이력: 15주 내보내기 완료
+2026-12-30 22:51:58,281 [INFO] dashboard_exporter —   수리 이력: 50건 내보내기 완료
+2026-12-30 22:51:58,290 [INFO] post_manager —   포스트 레지스트리: 전체 300개 (게시 204 / 실패 0 / 대기 85)
+2026-12-30 22:51:58,290 [INFO] dashboard_exporter — 대시보드 데이터 내보내기 완료 → /home/runner/work/cli/cli/blog-automation/../docs/data
+2026-12-30 22:51:58,290 [INFO] dashboard_exporter —   포스트: 158개 / 실행 이력: 120개 / 블로그: 3개
+2026-12-30 22:51:58,291 [INFO] main — 대시보드 데이터 업데이트 완료
+2026-12-30 22:51:58,292 [WARNING] main — ============================================================
+2026-12-30 22:51:58,292 [WARNING] main — ⚠️ 게시 0건 — 생성은 됐지만 1건 모두 검토 대기로 빠졌습니다
+2026-12-30 22:51:58,303 [WARNING] main —    보류 사유: 사유 미기록 194건 · 팩트체크 미수정 63건 · 근거 없는 경험 주장 4건
+2026-12-30 22:51:58,303 [WARNING] main —    품질 게이트가 의도대로 막은 것입니다 — 대시보드 검토 대기에서 확인하세요
+2026-12-30 22:51:58,303 [WARNING] main — ============================================================

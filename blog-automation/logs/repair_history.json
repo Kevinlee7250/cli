@@ -1,5 +1,57 @@
 [
   {
+    "timestamp": "2026-12-30T02:30:20.660581",
+    "health_score": 90,
+    "issues_found": 2,
+    "issues": [
+      {
+        "id": "posts_missing_url",
+        "level": "warning",
+        "message": "발행 URL 없는 글 65/145개 — 성과 추적 불가",
+        "context": {
+          "withoutUrl": 65,
+          "totalPosts": 145
+        },
+        "fix": null
+      },
+      {
+        "id": "stale_pending_posts",
+        "level": "low",
+        "message": "30일 이상 대기 중인 포스트 1개",
+        "context": {
+          "count": 1,
+          "titles": [
+            "전주 한옥마을 사람 적은 시간대와 숨은 맛집, 후기로 "
+          ]
+        },
+        "fix": "expire_old_pending"
+      }
+    ],
+    "repairs_applied": 1,
+    "repairs": [
+      {
+        "issue_id": "posts_missing_url",
+        "issue_level": "warning",
+        "issue_message": "발행 URL 없는 글 65/145개 — 성과 추적 불가",
+        "fix_applied": null,
+        "timestamp": "2026-12-30T02:30:20.643044",
+        "success": null,
+        "detail": "수동 조치 필요 (자동 수리 불가)"
+      },
+      {
+        "issue_id": "stale_pending_posts",
+        "issue_level": "low",
+        "issue_message": "30일 이상 대기 중인 포스트 1개",
+        "fix_applied": "expire_old_pending",
+        "timestamp": "2026-12-30T02:30:20.643106",
+        "success": true,
+        "detail": "대기 포스트 1개 → expired 처리",
+        "expired": 1
+      }
+    ],
+    "dry_run": false
+  },
+  {
     "timestamp": "2026-12-29T23:13:02.640264",
     "health_score": 93,
     "issues_found": 1,
@@ -1871,36 +1923,6 @@
         "issue_message": "발행 URL 없는 글 31/94개 — 성과 추적 불가",
         "fix_applied": null,
         "timestamp": "2026-12-18T01:35:48.731962",
-        "success": null,
-        "detail": "수동 조치 필요 (자동 수리 불가)"
-      }
-    ],
-    "dry_run": false
-  },
-  {
-    "timestamp": "2026-12-17T22:58:43.370232",
-    "health_score": 93,
-    "issues_found": 1,
-    "issues": [
-      {
-        "id": "posts_missing_url",
-        "level": "warning",
-        "message": "발행 URL 없는 글 31/94개 — 성과 추적 불가",
-        "context": {
-          "withoutUrl": 31,
-          "totalPosts": 94
-        },
-        "fix": null
-      }
-    ],
-    "repairs_applied": 0,
-    "repairs": [
-      {
-        "issue_id": "posts_missing_url",
-        "issue_level": "warning",
-        "issue_message": "발행 URL 없는 글 31/94개 — 성과 추적 불가",
-        "fix_applied": null,
-        "timestamp": "2026-12-17T22:58:43.370130",
         "success": null,
         "detail": "수동 조치 필요 (자동 수리 불가)"
       }

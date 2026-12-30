@@ -1,102 +1,3 @@
-2026-12-29 22:52:53,085 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-29 22:54:18,925 [WARNING] content_generator — JSON 자동 복구 후 파싱 성공
-2026-12-29 22:54:18,926 [INFO] content_generator —   📌 핵심 요약 박스 삽입
-2026-12-29 22:54:19,738 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-29 22:54:29,114 [INFO] content_generator — 팩트체크 치환을 문장 단위로 적용 (삭제 요청): '(문장 삭제)'
-2026-12-29 22:54:29,114 [INFO] content_generator — 팩트체크 치환을 문장 단위로 적용 (삭제 요청): '(문장 삭제)'
-2026-12-29 22:54:29,114 [INFO] content_generator — 팩트체크: 이슈 2건 발견, 2건 자동 수정 적용
-2026-12-29 22:54:29,114 [INFO] content_generator — 이미지 계획 3건 사용: ['golf gps app smartphone course', 'golf gps distance screen', 'mobile app subscription pricing screen']
-2026-12-29 22:54:29,602 [INFO] image_fetcher — 이미지 수집 성공: 'golf gps app smartphone course' → 제목='golf / golf-ball / putter / putting / gr' (관련성=0.40)
-2026-12-29 22:54:30,011 [INFO] image_fetcher — 대체 이미지 수집: 'golf gps distance screen' → 제목='golf / sport / nature / green / grass / ' (관련성=0.25)
-2026-12-29 22:54:30,011 [INFO] image_fetcher — 이미지 수집 성공: 'golf gps distance screen' → 제목='golf / sport / nature / green / grass / ' (관련성=0.25)
-2026-12-29 22:54:30,219 [INFO] image_fetcher — 이미지 수집 성공: 'mobile app subscription pricing screen' → 제목='ux / ui / wireframe / prototype / smartp' (관련성=0.40)
-2026-12-29 22:54:33,363 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-29 22:54:33,364 [INFO] image_fetcher — 이미지 관련성 검증: 1개 제거, 2개 유지
-2026-12-29 22:54:33,901 [INFO] image_mirror — 🖼️ 이미지 자체 호스팅 2장 (docs/images)
-2026-12-29 22:54:33,901 [INFO] content_generator — 이미지 2장 수집 완료 (최소 1 / 최대 3)
-2026-12-29 22:54:33,907 [INFO] content_generator — 시리즈 포스트 생성 완료: '[2편] GPS·통계·요금제, 골프 어플 기능 격차 뜯어보기' (2580자, 이미지 2개)
-2026-12-29 22:54:34,259 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-29 22:54:50,709 [INFO] adsense_validator — AdSense 검증 ✅ [UPLOAD] 점수: 95/100 — '[2편] GPS·통계·요금제, 골프 어플 기능 격차 뜯어보기'
-2026-12-29 22:54:50,709 [INFO] adsense_validator —   ⚠️ 이미지 정책: Pixabay 라이선스 이미지로 저작권 문제는 없으나 정책상 기본 warn 처리
-2026-12-29 22:54:51,264 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-29 22:55:13,548 [INFO] final_editor —   ✏️ 메타 설명 교정 (96자)
-2026-12-29 22:55:13,548 [INFO] final_editor —   ✅ 3차 최종 편집 완료 — 긴 문단을 2~4문장 단위로 분리하고 요약 박스·자료 정리 메모·FAQ·주의사항·작성자 메모를 추가했으며, 제목·메타설명·슬러그를 발행 기준에 맞게 정리하고 이미지 3곳과 구체적 alt 텍스트를 제안했습니다.
-2026-12-29 22:55:13,548 [INFO] shop_cta —   🛍️ 호구와트몰 링크 삽입 (blog2)
-2026-12-29 22:55:13,641 [INFO] related_posts — 내려간 글 25편을 관련 포스트 후보에서 제외
-2026-12-29 22:55:13,642 [INFO] related_posts — 관련 포스트 3개 섹션 생성
-2026-12-29 22:55:13,643 [INFO] blogger_uploader — 업로드 대상 블로그: HOGU 여행,스포츠,연예 (blog_id=8903166932049624994)
-2026-12-29 22:55:14,463 [INFO] blogger_uploader — 업로드 성공: https://hogugolfntraval.blogspot.com/2026/12/2-gps.html
-2026-12-29 22:55:14,464 [INFO] main —   ✅ 편 2 업로드 완료: https://hogugolfntraval.blogspot.com/2026/12/2-gps.html
-2026-12-29 22:55:17,467 [INFO] main — 
---- [3/3편] '골프 스코어 관리 어플 추천 비교 총정리' 생성 중 ---
-2026-12-29 22:55:17,467 [INFO] content_generator — 시리즈 포스트 생성: '골프 스코어 관리 어플 추천 비교 총정리' (3/3편)
-2026-12-29 22:55:23,429 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-29 22:55:23,430 [INFO] research_collector — 검색 의도: 골프 스코어 관리 어플들을 비교하고 자신에게 맞는 앱을 추천받기 위한 정보 탐색
-2026-12-29 22:55:33,238 [INFO] research_collector — 자료 조사: 8개 수집 (신뢰 도메인 1개) — '골프 스코어 관리 어플 추천 비교 총정리'
-2026-12-29 22:55:44,289 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-29 22:55:44,290 [INFO] evidence_builder — 자료팩 생성: 사실 4개 — '골프 스코어 관리 어플 추천 비교 총정리'
-2026-12-29 22:55:48,348 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-29 22:55:48,349 [INFO] source_validator — 출처 검증: 4/4개 통과, 등급 분포 {'D': 4}
-2026-12-29 22:55:48,350 [INFO] evidence_builder — 자료팩: 중요 사실 1개 제외 (A/B 등급 출처 없음)
-2026-12-29 22:55:48,350 [INFO] content_generator —   AI 제공자: CLAUDE (시도 1/3)
-2026-12-29 22:55:48,350 [WARNING] config — anthropic SDK가 'temperature' 인자를 받지 않아 제외하고 재시도합니다
-2026-12-29 22:55:49,395 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-29 22:56:51,277 [INFO] content_generator —   📌 핵심 요약 박스 삽입
-2026-12-29 22:56:51,855 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-29 22:57:04,576 [INFO] content_generator — 팩트체크: 이슈 4건 발견, 2건 자동 수정 적용
-2026-12-29 22:57:04,576 [INFO] content_generator — 이미지 계획 3건 사용: ['golf score app smartphone', 'golf booking app comparison', 'checklist mobile app install']
-2026-12-29 22:57:05,082 [INFO] image_fetcher — 이미지 수집 성공: 'golf score app smartphone' → 제목='golf / golf-club / golf-bag / clubhead /' (관련성=0.25)
-2026-12-29 22:57:05,491 [INFO] image_fetcher — 대체 이미지 수집: 'golf booking app comparison' → 제목='books / wallpaper hd / free wallpaper / ' (관련성=0.25)
-2026-12-29 22:57:05,491 [INFO] image_fetcher — 이미지 수집 성공: 'golf booking app comparison' → 제목='books / wallpaper hd / free wallpaper / ' (관련성=0.25)
-2026-12-29 22:57:05,701 [INFO] image_fetcher — 이미지 수집 성공: 'checklist mobile app install' → 제목='ux / ui / wireframe / prototype / smartp' (관련성=0.50)
-2026-12-29 22:57:09,381 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-29 22:57:09,382 [INFO] image_fetcher — 이미지 관련성 검증: 1개 제거, 2개 유지
-2026-12-29 22:57:10,171 [INFO] image_mirror — 🖼️ 이미지 자체 호스팅 2장 (docs/images)
-2026-12-29 22:57:10,171 [INFO] content_generator — 이미지 2장 수집 완료 (최소 1 / 최대 3)
-2026-12-29 22:57:10,177 [INFO] content_generator — 시리즈 포스트 생성 완료: '[3편] 골프 스코어 관리 어플 추천 비교 총정리, 유형별 선택법' (2844자, 이미지 2개)
-2026-12-29 22:57:10,694 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-29 22:57:28,993 [INFO] adsense_validator — AdSense 검증 ✅ [UPLOAD] 점수: 95/100 — '[3편] 골프 스코어 관리 어플 추천 비교 총정리, 유형별 선택'
-2026-12-29 22:57:28,994 [INFO] adsense_validator —   ⚠️ 이미지 정책: Pixabay 출처 명시로 저작권 문제는 없으나 이미지 수가 적어 보강 권장
-2026-12-29 22:57:29,330 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-29 22:58:07,665 [INFO] final_editor —   ✏️ 제목 최종 교정: '[3편] 골프 스코어 관리 어플 추천 비교 총정리, 유형별 선택법' → '[3편] 골프 스코어 관리 어플 추천 비교 총정리'
-2026-12-29 22:58:07,665 [INFO] final_editor —   ✏️ 메타 설명 교정 (122자)
-2026-12-29 22:58:07,665 [INFO] final_editor —   ✅ 3차 최종 편집 완료 — 제목은 28자 이내로 핵심 키워드만 남기고 부제를 정리했으며, 메타 설명을 120~160자 기준에 맞춰 재작성했습니다. 긴 문단을 2~4문장 단위로 쪼개고 이미지 3곳의 alt 텍스트를 구체화했습니다.
-2026-12-29 22:58:07,665 [INFO] shop_cta —   🛍️ 호구와트몰 링크 삽입 (blog2)
-2026-12-29 22:58:07,751 [INFO] related_posts — 내려간 글 25편을 관련 포스트 후보에서 제외
-2026-12-29 22:58:07,752 [INFO] related_posts — 관련 포스트 3개 섹션 생성
-2026-12-29 22:58:07,752 [INFO] blogger_uploader — 업로드 대상 블로그: HOGU 여행,스포츠,연예 (blog_id=8903166932049624994)
-2026-12-29 22:58:08,256 [INFO] blogger_uploader — 업로드 성공: https://hogugolfntraval.blogspot.com/2026/12/3.html
-2026-12-29 22:58:08,257 [INFO] main —   ✅ 편 3 업로드 완료: https://hogugolfntraval.blogspot.com/2026/12/3.html
-2026-12-29 22:58:08,282 [INFO] dashboard_exporter — 실행 이력 저장 완료 (총 175개)
-2026-12-29 22:58:08,290 [INFO] dashboard_exporter — 분석 필드 유지: 140/152개 (등급·조회수·수익)
-2026-12-29 22:58:08,303 [INFO] dashboard_exporter —   시리즈: 50개 내보내기 완료
-2026-12-29 22:58:08,315 [INFO] dashboard_exporter —   SNS 데이터: 50개 내보내기 완료
-2026-12-29 22:58:08,673 [INFO] gsc_fetcher — GSC 데이터 수집 완료: 0개 쿼리 / 0개 카테고리
-2026-12-29 22:58:08,968 [INFO] gsc_fetcher — GSC 데이터 수집 완료: 0개 쿼리 / 0개 카테고리
-2026-12-29 22:58:08,969 [INFO] gsc_fetcher — GSC 대시보드 데이터 저장: /home/runner/work/cli/cli/blog-automation/../docs/data/gsc.json
-2026-12-29 22:58:08,971 [INFO] dashboard_exporter —   학습 이력: 15주 내보내기 완료
-2026-12-29 22:58:08,973 [INFO] dashboard_exporter —   수리 이력: 50건 내보내기 완료
-2026-12-29 22:58:08,985 [INFO] post_manager —   포스트 레지스트리: 전체 300개 (게시 210 / 실패 0 / 대기 80)
-2026-12-29 22:58:08,985 [INFO] dashboard_exporter — 대시보드 데이터 내보내기 완료 → /home/runner/work/cli/cli/blog-automation/../docs/data
-2026-12-29 22:58:08,985 [INFO] dashboard_exporter —   포스트: 152개 / 실행 이력: 120개 / 블로그: 3개
-2026-12-29 22:58:08,986 [INFO] main — 대시보드 데이터 업데이트 완료
-2026-12-29 22:58:08,986 [INFO] main — 
-============================================================
-2026-12-29 22:58:08,986 [INFO] main — [HOGU 여행,스포츠,연예] 시리즈 완료: 3/3편 성공
-2026-12-29 22:58:08,986 [INFO] main — ============================================================
-2026-12-29 22:58:08,987 [INFO] main — 단독 포스트 대상 키워드 0개: []
-2026-12-29 22:58:09,000 [INFO] post_manager — run_history 마이그레이션: 3개 포스트 추가
-2026-12-29 22:58:09,000 [INFO] main — 
-============================================================
-2026-12-29 22:58:09,000 [INFO] main — [HOGU 여행,스포츠,연예] 완료: 게시 0개 / 검토 대기 0개 / 실패 0개
-2026-12-29 22:58:09,000 [INFO] main — ============================================================
-2026-12-29 22:58:09,019 [INFO] dashboard_exporter — 실행 이력 저장 완료 (총 176개)
-2026-12-29 22:58:09,027 [INFO] dashboard_exporter — 분석 필드 유지: 140/152개 (등급·조회수·수익)
-2026-12-29 22:58:09,038 [INFO] dashboard_exporter —   시리즈: 50개 내보내기 완료
-2026-12-29 22:58:09,049 [INFO] dashboard_exporter —   SNS 데이터: 50개 내보내기 완료
-2026-12-29 22:58:09,049 [INFO] gsc_fetcher — GSC 대시보드 데이터 저장: /home/runner/work/cli/cli/blog-automation/../docs/data/gsc.json
-2026-12-29 22:58:09,052 [INFO] dashboard_exporter —   학습 이력: 15주 내보내기 완료
-2026-12-29 22:58:09,053 [INFO] dashboard_exporter —   수리 이력: 50건 내보내기 완료
 2026-12-29 22:58:09,064 [INFO] post_manager —   포스트 레지스트리: 전체 300개 (게시 210 / 실패 0 / 대기 80)
 2026-12-29 22:58:09,064 [INFO] dashboard_exporter — 대시보드 데이터 내보내기 완료 → /home/runner/work/cli/cli/blog-automation/../docs/data
 2026-12-29 22:58:09,064 [INFO] dashboard_exporter —   포스트: 152개 / 실행 이력: 120개 / 블로그: 3개
@@ -597,3 +498,94 @@
 2026-12-30 03:25:34,486 [INFO] main —   - [blog2] HOGU 여행,스포츠,연예
 2026-12-30 03:25:34,486 [INFO] main —   - [blog3] 금융NEWS
 2026-12-30 03:25:34,491 [INFO] main — 오늘 처리할 발행 예약 편이 없습니다
+2026-12-30 03:47:19,547 [INFO] main — ============================================================
+2026-12-30 03:47:19,547 [INFO] main — [HOGU 여행,스포츠,연예] 블로그 자동화 시작: 2026-12-30 03:47:19
+2026-12-30 03:47:19,548 [INFO] main — ============================================================
+2026-12-30 03:47:19,565 [INFO] keyword_collector — 타 블로그 최근 키워드 16개 중복 방지 코퍼스 합류
+2026-12-30 03:47:19,565 [INFO] keyword_collector — 포스팅 이력 코퍼스: 240개 항목 로드 (blog_id=blog2 중복 방지 기준)
+2026-12-30 03:47:19,607 [INFO] keyword_collector — 행사가 지난 시즌 예약 키워드 36개 제외: ['2026 추석 연휴 볼만한 영화 추천 방법', '10월 신작 드라마 OTT 비교 정리', '2026 가을 드라마 편성표 추천']...
+2026-12-30 03:47:19,607 [INFO] keyword_collector — 시즌 예약 키워드 1개 로드 (blog=blog2): ['2026 새해맞이 명소 직접 다녀온 후기']
+2026-12-30 03:47:23,232 [INFO] keyword_collector — Naver 실시간 뉴스 헤드라인 수집: 60개
+2026-12-30 03:47:30,855 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-30 03:47:30,864 [INFO] keyword_collector — Naver 뉴스 → 블로그 키워드 변환: 4개
+2026-12-30 03:47:30,864 [INFO] keyword_collector — 네이버 실시간 뉴스 키워드: 4개
+2026-12-30 03:47:31,476 [INFO] gsc_fetcher — GSC 데이터 수집 완료: 0개 쿼리 / 0개 카테고리
+2026-12-30 03:47:31,477 [INFO] gsc_fetcher — GSC 고성과 카테고리 순위: []
+2026-12-30 03:47:31,478 [INFO] keyword_collector — 시간대 기반 주제 우선순위 적용: noon → sports
+2026-12-30 03:47:31,490 [INFO] keyword_collector — 유사 주제 제외 10개: ['2027년형 삼성 AI TV 스포츠 모드 비교 분석', '골프 커뮤니티 앱 추천 2026', '손흥민 토트넘 2026 최신 경기 분석과 전망', 'KBO 야구 직관 처음 가는 사람을 위한 준비물', '골프 비기너 첫 필드 나가기 전 준비 체크리스트']
+2026-12-30 03:47:31,490 [INFO] keyword_collector — 경험 주장형 키워드 제외 6개: ['2026 새해맞이 명소 직접 다녀온 후기', '제주도 여행 현지인처럼 즐기는 방법 솔직 후기', '강원도 캠핑 처음 해봤을 때 몰랐던 것들', '경주 당일치기 놓치면 후회하는 코스 직접 다녀와서', '국내 호캉스 가성비 호텔 실제 후기 비교']
+2026-12-30 03:47:31,493 [WARNING] keyword_collector — 선정 키워드 부족 (0/2) — 유사도 기준 완화하여 재시도
+2026-12-30 03:47:31,505 [WARNING] keyword_collector — 선정 키워드 여전히 부족 (0/2) — 이전 사용 키워드 일부 허용
+2026-12-30 03:47:48,785 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-30 03:47:48,786 [INFO] keyword_collector — Claude AI 키워드 생성: 8개
+2026-12-30 03:47:48,794 [INFO] keyword_collector — 후보 고갈 보충: 새 키워드 8개 중 2개 선정 ['프로야구 FA 연봉 협상 기준 비교', '설 연휴 개봉영화 흥행 예측 기준']
+2026-12-30 03:47:48,795 [INFO] keyword_collector —   [claude_refill] 2개: ['프로야구 FA 연봉 협상 기준 비교', '설 연휴 개봉영화 흥행 예측 기준']
+2026-12-30 03:47:48,795 [INFO] keyword_collector — 최종 선정 키워드 2개: ['프로야구 FA 연봉 협상 기준 비교', '설 연휴 개봉영화 흥행 예측 기준']
+2026-12-30 03:47:48,795 [INFO] main — 수집된 키워드 2개: ['프로야구 FA 연봉 협상 기준 비교', '설 연휴 개봉영화 흥행 예측 기준']
+2026-12-30 03:47:48,799 [INFO] main — 자동 시리즈 대기 중 (마지막 시리즈 0일 전, 7일 후 활성화)
+2026-12-30 03:47:48,799 [INFO] main — 단독 포스트 대상 키워드 1개: ['프로야구 FA 연봉 협상 기준 비교']
+2026-12-30 03:47:48,812 [INFO] main — 
+[1/1] 키워드: '프로야구 FA 연봉 협상 기준 비교'
+2026-12-30 03:47:48,812 [INFO] content_generator — 포스트 생성 중: '프로야구 FA 연봉 협상 기준 비교'
+2026-12-30 03:47:55,337 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-30 03:47:55,338 [INFO] research_collector — 검색 의도: 프로야구 FA(자유계약) 선수들의 연봉 협상 기준과 사례를 비교 분석하여 이해하려는 의도
+2026-12-30 03:48:09,201 [INFO] research_collector — 자료 조사: 8개 수집 (신뢰 도메인 4개) — '프로야구 FA 연봉 협상 기준 비교'
+2026-12-30 03:48:22,072 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-30 03:48:22,073 [INFO] evidence_builder — 자료팩 생성: 사실 7개 — '프로야구 FA 연봉 협상 기준 비교'
+2026-12-30 03:48:45,538 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-30 03:48:45,539 [INFO] source_validator — 출처 검증: 5/7개 통과, 등급 분포 {'X': 2, 'B': 5}
+2026-12-30 03:48:45,578 [INFO] content_generator —   AI 제공자: CLAUDE (시도 1/3)
+2026-12-30 03:48:45,582 [WARNING] config — anthropic SDK가 'temperature' 인자를 받지 않아 제외하고 재시도합니다
+2026-12-30 03:48:46,500 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-30 03:49:48,533 [INFO] content_generator —   📌 핵심 요약 박스 삽입
+2026-12-30 03:49:49,131 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-30 03:50:11,164 [INFO] content_generator — 팩트체크 치환을 문장 단위로 적용 (삭제 요청): '(문장 삭제)'
+2026-12-30 03:50:11,164 [INFO] content_generator — 팩트체크 치환을 문장 단위로 적용 (삭제 요청): '(문장 삭제)'
+2026-12-30 03:50:11,164 [INFO] content_generator — 팩트체크 치환을 문장 단위로 적용 (삭제 요청): '(문장 삭제)'
+2026-12-30 03:50:11,164 [INFO] content_generator — 팩트체크: 이슈 4건 발견, 3건 자동 수정 적용
+2026-12-30 03:50:11,164 [INFO] content_generator — 이미지 계획 2건 사용: ['baseball stadium dugout offseason', 'contract negotiation paperwork sports']
+2026-12-30 03:50:11,422 [INFO] image_fetcher — 이미지 수집 성공: 'baseball stadium dugout offseason' → 제목='baseball / ball / grass / field / sport ' (관련성=0.50)
+2026-12-30 03:50:11,627 [INFO] image_fetcher — 이미지 수집 성공: 'contract negotiation paperwork sports' → 제목='contract / agreement / document / signat' (관련성=0.75)
+2026-12-30 03:50:13,943 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-30 03:50:13,944 [INFO] image_fetcher — 이미지 관련성 검증: 1개 제거, 1개 유지
+2026-12-30 03:50:14,211 [INFO] image_mirror — 🖼️ 이미지 자체 호스팅 1장 (docs/images)
+2026-12-30 03:50:14,211 [INFO] content_generator — 이미지 1장 수집 완료 (최소 1 / 최대 3)
+2026-12-30 03:50:14,217 [INFO] content_generator — 이미지 1개 본문 삽입 완료
+2026-12-30 03:50:14,218 [INFO] content_generator — 포스트 생성 완료: '프로야구 FA 연봉 협상 기준 비교 정리' (2778자, 이미지 1개)
+2026-12-30 03:50:14,643 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-30 03:50:33,942 [INFO] adsense_validator — AdSense 검증 ✅ [UPLOAD] 점수: 84/100 — '프로야구 FA 연봉 협상 기준 비교 정리'
+2026-12-30 03:50:33,942 [INFO] adsense_validator —   ⚠️ 구조 및 가독성: H2 5개로 구조는 양호하나 단락 구분 없이 긴 텍스트 블록이 이어져 가독성이 떨어짐
+2026-12-30 03:50:33,942 [INFO] adsense_validator —   ⚠️ 이미지 정책: Pixabay 라이선스 명시된 이미지 1개 있으나 alt 텍스트 여부 불명확, 저작권 위반은 없음
+2026-12-30 03:50:33,942 [INFO] adsense_validator —   ⚠️ AI 생성 의심도: '📌 핵심 요약'과 '💡 핵심 요약'이 중복 삽입되는 등 자동요약식 패턴과 키워드 반복 삽입이 다소 기계적임
+2026-12-30 03:50:33,946 [INFO] internal_linker — 내부 링크 후보 5개 발견
+2026-12-30 03:50:33,951 [INFO] internal_linker — 내부 링크 삽입 대상 텍스트 없음 (키워드 미등장)
+2026-12-30 03:50:33,951 [INFO] main —   제목: 프로야구 FA 연봉 협상 기준 비교 정리
+2026-12-30 03:50:33,951 [INFO] main —   이미지: 1개 삽입
+2026-12-30 03:50:33,951 [INFO] main —   글자 수: 2778자
+2026-12-30 03:50:33,951 [WARNING] main —   ⚠️ 팩트체크 이슈 1건을 고치지 못했습니다 — pending 저장: '프로야구 FA 연봉 협상 기준 비교 정리'
+2026-12-30 03:50:33,951 [WARNING] main —      자료팩에 없는 구체적 수치로, 출처를 명시했지만 검증 불가능한 통계; 자료팩에 없는 구체적 정책 시행 세부사항으로 검증 불가능; 박찬호·최원준 수치는 자료팩과 일치하나 조상우의 구체적 연봉 수치는 자료팩에 없어 검증 불가
+2026-12-30 03:50:33,976 [INFO] dashboard_exporter —   검토 대기 저장: 프로야구 FA 연봉 협상 기준 비교 정리 (11663자 HTML)
+2026-12-30 03:50:34,010 [INFO] pending_store — 검토 대기 저장: 목록 72건 / 보관 208건 / 본문 74건
+2026-12-30 03:50:34,010 [INFO] dashboard_exporter — 검토 대기 포스트 저장 완료: 1개 추가 (총 280개)
+2026-12-30 03:50:34,010 [INFO] main — 
+============================================================
+2026-12-30 03:50:34,011 [INFO] main — [HOGU 여행,스포츠,연예] 완료: 게시 0개 / 검토 대기 1개 / 실패 0개
+2026-12-30 03:50:34,011 [INFO] main — ============================================================
+2026-12-30 03:50:34,029 [INFO] dashboard_exporter — 실행 이력 저장 완료 (총 182개)
+2026-12-30 03:50:34,037 [INFO] dashboard_exporter — 분석 필드 유지: 137/155개 (등급·조회수·수익)
+2026-12-30 03:50:34,051 [INFO] dashboard_exporter —   시리즈: 50개 내보내기 완료
+2026-12-30 03:50:34,061 [INFO] dashboard_exporter —   SNS 데이터: 50개 내보내기 완료
+2026-12-30 03:50:34,359 [INFO] gsc_fetcher — GSC 데이터 수집 완료: 0개 쿼리 / 0개 카테고리
+2026-12-30 03:50:34,624 [INFO] gsc_fetcher — GSC 데이터 수집 완료: 0개 쿼리 / 0개 카테고리
+2026-12-30 03:50:34,625 [INFO] gsc_fetcher — GSC 대시보드 데이터 저장: /home/runner/work/cli/cli/blog-automation/../docs/data/gsc.json
+2026-12-30 03:50:34,627 [INFO] dashboard_exporter —   학습 이력: 15주 내보내기 완료
+2026-12-30 03:50:34,628 [INFO] dashboard_exporter —   수리 이력: 50건 내보내기 완료
+2026-12-30 03:50:34,639 [INFO] post_manager —   포스트 레지스트리: 전체 300개 (게시 206 / 실패 0 / 대기 83)
+2026-12-30 03:50:34,640 [INFO] dashboard_exporter — 대시보드 데이터 내보내기 완료 → /home/runner/work/cli/cli/blog-automation/../docs/data
+2026-12-30 03:50:34,640 [INFO] dashboard_exporter —   포스트: 155개 / 실행 이력: 120개 / 블로그: 3개
+2026-12-30 03:50:34,640 [INFO] main — 대시보드 데이터 업데이트 완료
+2026-12-30 03:50:34,641 [WARNING] main — ============================================================
+2026-12-30 03:50:34,641 [WARNING] main — ⚠️ 게시 0건 — 생성은 됐지만 1건 모두 검토 대기로 빠졌습니다
+2026-12-30 03:50:34,654 [WARNING] main —    보류 사유: 사유 미기록 194건 · 팩트체크 미수정 61건 · 근거 없는 경험 주장 4건
+2026-12-30 03:50:34,654 [WARNING] main —    품질 게이트가 의도대로 막은 것입니다 — 대시보드 검토 대기에서 확인하세요
+2026-12-30 03:50:34,654 [WARNING] main — ============================================================

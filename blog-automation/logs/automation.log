@@ -1,89 +1,3 @@
-2026-12-29 23:06:00,410 [INFO] adsense_validator — AdSense 검증 ✅ [UPLOAD] 점수: 84/100 — '[2편] 퇴직연금 ETF 위험자산 70% 한도 조건 정리'
-2026-12-29 23:06:00,410 [INFO] adsense_validator —   ⚠️ 구조 및 가독성: H2 5개로 개수는 적절하나 각 섹션이 500자 이상의 긴 단일 단락으로 구성되어 가독성 저하
-2026-12-29 23:06:00,410 [INFO] adsense_validator —   ⚠️ 이미지 정책: Pixabay 라이선스 이미지 1장 포함되어 저작권 문제는 없으나 이미지 수가 적어 warn 처리
-2026-12-29 23:06:00,410 [INFO] adsense_validator —   ⚠️ AI 생성 의심도: '~라고 알려져 있습니다/~라고 합니다' 류의 헤징 표현이 반복되어 패턴화된 톤 감지
-2026-12-29 23:06:00,883 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-29 23:06:25,379 [INFO] final_editor —   ✏️ 메타 설명 교정 (94자)
-2026-12-29 23:06:25,379 [INFO] final_editor —   ✅ 3차 최종 편집 완료 — 긴 문단을 2~4문장 단위로 분리하고 DC형·IRP 비교 표와 FAQ·주의사항 박스를 추가했으며, 이미지 3개의 alt text를 키워드 중심으로 구체화했습니다.
-2026-12-29 23:06:25,380 [INFO] shop_cta —   🛍️ 호구와트몰 링크 삽입 (blog3)
-2026-12-29 23:06:25,468 [INFO] related_posts — 내려간 글 25편을 관련 포스트 후보에서 제외
-2026-12-29 23:06:25,470 [INFO] related_posts — 관련 포스트 3개 섹션 생성
-2026-12-29 23:06:25,470 [INFO] blogger_uploader — ⚠️ 고위험(YMYL) 주제 업로드: '퇴직연금 ETF 위험자산 한도 70% 고용노동부' — 면책·팩트체크 확인 권장
-2026-12-29 23:06:25,470 [INFO] blogger_uploader — 업로드 대상 블로그: 금융NEWS (blog_id=3612975334194190709)
-2026-12-29 23:06:26,502 [INFO] blogger_uploader — 업로드 성공: https://hoguasset.blogspot.com/2026/12/2-etf-70.html
-2026-12-29 23:06:26,503 [INFO] main —   ✅ 편 2 업로드 완료: https://hoguasset.blogspot.com/2026/12/2-etf-70.html
-2026-12-29 23:06:29,506 [INFO] main — 
---- [3/3편] '퇴직연금 DC형 ETF 포트폴리오 사례' 생성 중 ---
-2026-12-29 23:06:29,506 [INFO] content_generator — 시리즈 포스트 생성: '퇴직연금 DC형 ETF 포트폴리오 사례' (3/3편)
-2026-12-29 23:06:37,469 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-29 23:06:37,470 [INFO] research_collector — 검색 의도: 퇴직연금 DC형 계좌에서 ETF로 포트폴리오를 구성한 실제 사례와 운용 전략을 알고 싶어하는 검색
-2026-12-29 23:06:52,575 [INFO] research_collector — 자료 조사: 8개 수집 (신뢰 도메인 2개) — '퇴직연금 DC형 ETF 포트폴리오 사례'
-2026-12-29 23:07:05,466 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-29 23:07:05,467 [INFO] evidence_builder — 자료팩 생성: 사실 6개 — '퇴직연금 DC형 ETF 포트폴리오 사례'
-2026-12-29 23:07:16,717 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-29 23:07:16,718 [INFO] source_validator — 출처 검증: 3/6개 통과, 등급 분포 {'B': 2, 'C': 1, 'X': 3}
-2026-12-29 23:07:16,719 [INFO] evidence_builder — 자료팩: 중요 사실 1개 제외 (A/B 등급 출처 없음)
-2026-12-29 23:07:16,719 [INFO] content_generator —   AI 제공자: CLAUDE (시도 1/3)
-2026-12-29 23:07:16,719 [WARNING] config — anthropic SDK가 'temperature' 인자를 받지 않아 제외하고 재시도합니다
-2026-12-29 23:07:17,238 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-29 23:08:13,018 [INFO] content_generator —   📌 핵심 요약 박스 삽입
-2026-12-29 23:08:13,019 [WARNING] content_generator — 컨텐츠 너무 짧음(2127자, 최소 2500자) — 재시도 1/3
-2026-12-29 23:08:16,019 [INFO] content_generator —   AI 제공자: CLAUDE (시도 2/3)
-2026-12-29 23:08:16,020 [WARNING] config — anthropic SDK가 'temperature' 인자를 받지 않아 제외하고 재시도합니다
-2026-12-29 23:08:16,575 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-29 23:09:11,758 [INFO] content_generator —   📌 핵심 요약 박스 삽입
-2026-12-29 23:09:11,760 [WARNING] content_generator — 읽기 난이도 기준 미달(['전문용어 1개(괴리율)가 쉬운 설명 없이 사용됨']) — 재작성 요청 2/3
-2026-12-29 23:09:13,760 [INFO] content_generator —   AI 제공자: CLAUDE (시도 3/3)
-2026-12-29 23:09:13,760 [WARNING] config — anthropic SDK가 'temperature' 인자를 받지 않아 제외하고 재시도합니다
-2026-12-29 23:09:14,277 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-29 23:10:09,710 [INFO] content_generator —   📌 핵심 요약 박스 삽입
-2026-12-29 23:10:10,793 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-29 23:10:23,379 [INFO] content_generator — 팩트체크: 통과
-2026-12-29 23:10:23,379 [INFO] content_generator — 이미지 계획 1건 사용: ['ETF portfolio chart laptop']
-2026-12-29 23:10:23,574 [INFO] image_fetcher — 이미지 수집 성공: 'ETF portfolio chart laptop' → 제목='stock-market / trading / smartphone / mo' (관련성=0.75)
-2026-12-29 23:10:23,751 [INFO] image_mirror — 🖼️ 이미지 자체 호스팅 1장 (docs/images)
-2026-12-29 23:10:23,751 [INFO] content_generator — 이미지 1장 수집 완료 (최소 1 / 최대 3)
-2026-12-29 23:10:23,757 [INFO] content_generator — 시리즈 포스트 생성 완료: 'DC형 퇴직연금 ETF 포트폴리오 사례 종합과 체크리스트' (2906자, 이미지 1개)
-2026-12-29 23:10:24,108 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-29 23:10:46,135 [WARNING] config — 응답이 max_tokens로 잘림 — 이어쓰기 요청
-2026-12-29 23:10:46,474 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-29 23:10:50,326 [INFO] adsense_validator — AdSense 검증 ✅ [UPLOAD] 점수: 84/100 — 'DC형 퇴직연금 ETF 포트폴리오 사례 종합과 체크리스트'
-2026-12-29 23:10:50,326 [INFO] adsense_validator —   ⚠️ 구조 및 가독성: H2 5개로 구조는 양호하나 '공개된 포트폴리오 구성 사례' 등 일부 단락이 500자 이상으로 길게 이어짐
-2026-12-29 23:10:50,326 [INFO] adsense_validator —   ⚠️ 이미지 정책: 이미지 1장(Pixabay 출처 표기, 저작권 문제 없음) 포함되었으나 정책상 기본값은 warn 처리
-2026-12-29 23:10:50,326 [INFO] adsense_validator —   ⚠️ AI 생성 의심도: '쉽게 말하면' 반복 사용과 '~라고 설명됩니다' 식 헤지 표현이 다수 반복되어 다소 정형화된 패턴이 보임
-2026-12-29 23:10:50,652 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-29 23:11:44,736 [INFO] final_editor —   ✏️ 제목 최종 교정: 'DC형 퇴직연금 ETF 포트폴리오 사례 종합과 체크리스트' → '[3편] DC형 퇴직연금 ETF 포트폴리오 사례'
-2026-12-29 23:11:44,737 [INFO] final_editor —   ✏️ 메타 설명 교정 (127자)
-2026-12-29 23:11:44,737 [INFO] final_editor —   ✅ 3차 최종 편집 완료 — 제목을 28자 이내로 축약하고 '[3편]' 접두어를 추가했으며, 메타 설명을 120~160자 범위로 재작성했습니다. 본문 긴 문단을 2~4문장 단위로 분리하고, 보수율·괴리율 비교표와 이미지 3곳, 주의사항·작성자 메모 블록을 추가해 발행 형식을 완성했습니다.
-2026-12-29 23:11:44,737 [INFO] shop_cta —   🛍️ 호구와트몰 링크 삽입 (blog3)
-2026-12-29 23:11:44,822 [INFO] related_posts — 내려간 글 25편을 관련 포스트 후보에서 제외
-2026-12-29 23:11:44,824 [INFO] related_posts — 관련 포스트 3개 섹션 생성
-2026-12-29 23:11:44,824 [INFO] blogger_uploader — ⚠️ 고위험(YMYL) 주제 업로드: '퇴직연금 DC형 ETF 포트폴리오 사례' — 면책·팩트체크 확인 권장
-2026-12-29 23:11:44,824 [INFO] blogger_uploader — 업로드 대상 블로그: 금융NEWS (blog_id=3612975334194190709)
-2026-12-29 23:11:45,866 [INFO] blogger_uploader — 업로드 성공: https://hoguasset.blogspot.com/2026/12/3-dc-etf.html
-2026-12-29 23:11:45,867 [INFO] main —   ✅ 편 3 업로드 완료: https://hoguasset.blogspot.com/2026/12/3-dc-etf.html
-2026-12-29 23:11:45,886 [INFO] dashboard_exporter —   검토 대기 저장: [1편] 퇴직연금 ETF 편입 한도 70% 룰 점검 (10997자 HTML)
-2026-12-29 23:11:45,933 [INFO] pending_store — 검토 대기 저장: 목록 71건 / 보관 207건 / 본문 72건
-2026-12-29 23:11:45,933 [INFO] dashboard_exporter — 검토 대기 포스트 저장 완료: 1개 추가 (총 278개)
-2026-12-29 23:11:45,961 [INFO] dashboard_exporter — 실행 이력 저장 완료 (총 177개)
-2026-12-29 23:11:45,971 [INFO] dashboard_exporter — 분석 필드 유지: 140/155개 (등급·조회수·수익)
-2026-12-29 23:11:45,990 [INFO] dashboard_exporter —   시리즈: 50개 내보내기 완료
-2026-12-29 23:11:46,006 [INFO] dashboard_exporter —   SNS 데이터: 50개 내보내기 완료
-2026-12-29 23:11:46,342 [INFO] gsc_fetcher — GSC 데이터 수집 완료: 0개 쿼리 / 0개 카테고리
-2026-12-29 23:11:46,786 [INFO] gsc_fetcher — GSC 데이터 수집 완료: 0개 쿼리 / 0개 카테고리
-2026-12-29 23:11:46,787 [INFO] gsc_fetcher — GSC 대시보드 데이터 저장: /home/runner/work/cli/cli/blog-automation/../docs/data/gsc.json
-2026-12-29 23:11:46,790 [INFO] dashboard_exporter —   학습 이력: 15주 내보내기 완료
-2026-12-29 23:11:46,793 [INFO] dashboard_exporter —   수리 이력: 50건 내보내기 완료
-2026-12-29 23:11:46,807 [INFO] post_manager —   포스트 레지스트리: 전체 300개 (게시 210 / 실패 0 / 대기 80)
-2026-12-29 23:11:46,807 [INFO] dashboard_exporter — 대시보드 데이터 내보내기 완료 → /home/runner/work/cli/cli/blog-automation/../docs/data
-2026-12-29 23:11:46,807 [INFO] dashboard_exporter —   포스트: 155개 / 실행 이력: 120개 / 블로그: 3개
-2026-12-29 23:11:46,808 [INFO] main — 대시보드 데이터 업데이트 완료
-2026-12-29 23:11:46,808 [INFO] main — 
-============================================================
-2026-12-29 23:11:46,809 [INFO] main — [금융NEWS] 시리즈 완료: 2/3편 성공
-2026-12-29 23:11:46,809 [INFO] main — ============================================================
-2026-12-29 23:11:46,809 [INFO] main — 단독 포스트 대상 키워드 0개: []
-2026-12-29 23:11:46,826 [INFO] post_manager — run_history 마이그레이션: 3개 포스트 추가
 2026-12-29 23:11:46,827 [INFO] main — 
 ============================================================
 2026-12-29 23:11:46,827 [INFO] main — [금융NEWS] 완료: 게시 0개 / 검토 대기 0개 / 실패 0개
@@ -584,3 +498,109 @@
 2026-12-30 22:38:52,808 [WARNING] main —    보류 사유: 사유 미기록 194건 · 팩트체크 미수정 62건 · 근거 없는 경험 주장 4건
 2026-12-30 22:38:52,808 [WARNING] main —    품질 게이트가 의도대로 막은 것입니다 — 대시보드 검토 대기에서 확인하세요
 2026-12-30 22:38:52,808 [WARNING] main — ============================================================
+2026-12-30 22:39:42,995 [INFO] main — ============================================================
+2026-12-30 22:39:42,995 [INFO] main — [HOGU 여행,스포츠,연예] 블로그 자동화 시작: 2026-12-30 22:39:42
+2026-12-30 22:39:42,995 [INFO] main — ============================================================
+2026-12-30 22:39:43,009 [INFO] keyword_collector — 타 블로그 최근 키워드 16개 중복 방지 코퍼스 합류
+2026-12-30 22:39:43,009 [INFO] keyword_collector — 포스팅 이력 코퍼스: 238개 항목 로드 (blog_id=blog2 중복 방지 기준)
+2026-12-30 22:39:43,078 [INFO] keyword_collector — 행사가 지난 시즌 예약 키워드 36개 제외: ['2026 추석 연휴 볼만한 영화 추천 방법', '10월 신작 드라마 OTT 비교 정리', '2026 가을 드라마 편성표 추천']...
+2026-12-30 22:39:43,079 [INFO] keyword_collector — 시즌 예약 키워드 1개 로드 (blog=blog2): ['2026 새해맞이 명소 직접 다녀온 후기']
+2026-12-30 22:39:48,296 [INFO] keyword_collector — Naver 실시간 뉴스 헤드라인 수집: 60개
+2026-12-30 22:39:53,481 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-30 22:39:53,489 [INFO] keyword_collector — Naver 뉴스 → 블로그 키워드 변환: 4개
+2026-12-30 22:39:53,489 [INFO] keyword_collector — 네이버 실시간 뉴스 키워드: 4개
+2026-12-30 22:39:54,307 [INFO] gsc_fetcher — GSC 데이터 수집 완료: 0개 쿼리 / 0개 카테고리
+2026-12-30 22:39:54,308 [INFO] gsc_fetcher — GSC 고성과 카테고리 순위: []
+2026-12-30 22:39:54,308 [INFO] keyword_collector — 시간대 기반 주제 우선순위 적용: morning → travel
+2026-12-30 22:39:54,316 [INFO] keyword_collector — 유사 주제 제외 5개: ['호텔 AI 컨시어지 서비스 도입 현황과 이용 후기 모음', '가을 단풍 골프장 추천 및 가을 라운딩 준비물', '부산 1박2일 혼자 여행 현실 비용 공개', '일본 오사카 여행 2026 달라진 점과 환전 꿀팁', '2027년형 AI TV 추천 기준과 스포츠 모드 비교']
+2026-12-30 22:39:54,316 [INFO] keyword_collector — 경험 주장형 키워드 제외 6개: ['2026 새해맞이 명소 직접 다녀온 후기', '제주도 여행 현지인처럼 즐기는 방법 솔직 후기', '강원도 캠핑 처음 해봤을 때 몰랐던 것들', '경주 당일치기 놓치면 후회하는 코스 직접 다녀와서', '국내 호캉스 가성비 호텔 실제 후기 비교']
+2026-12-30 22:39:54,317 [INFO] keyword_collector —   [fallback] 1개: ['설악산 단풍 트레킹 초보자가 가도 괜찮을까']
+2026-12-30 22:39:54,317 [INFO] keyword_collector —   [naver_realtime] 1개: ['2026년 재테크 결산으로 알아보는 2027년 투자 계획 세우기']
+2026-12-30 22:39:54,317 [INFO] keyword_collector — 최종 선정 키워드 2개: ['설악산 단풍 트레킹 초보자가 가도 괜찮을까', '2026년 재테크 결산으로 알아보는 2027년 투자 계획 세우기']
+2026-12-30 22:39:54,317 [INFO] main — 수집된 키워드 2개: ['설악산 단풍 트레킹 초보자가 가도 괜찮을까', '2026년 재테크 결산으로 알아보는 2027년 투자 계획 세우기']
+2026-12-30 22:39:54,320 [INFO] main — 자동 시리즈 대기 중 (마지막 시리즈 0일 전, 7일 후 활성화)
+2026-12-30 22:39:54,321 [INFO] main — 단독 포스트 대상 키워드 1개: ['설악산 단풍 트레킹 초보자가 가도 괜찮을까']
+2026-12-30 22:39:54,331 [INFO] main — 
+[1/1] 키워드: '설악산 단풍 트레킹 초보자가 가도 괜찮을까'
+2026-12-30 22:39:54,331 [INFO] content_generator — 포스트 생성 중: '설악산 단풍 트레킹 초보자가 가도 괜찮을까'
+2026-12-30 22:40:00,126 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-30 22:40:00,127 [INFO] research_collector — 검색 의도: 설악산 단풍 시즌 트레킹이 초보자도 안전하고 완주 가능한지 확인하려는 의도
+2026-12-30 22:40:13,681 [INFO] research_collector — 자료 조사: 8개 수집 (신뢰 도메인 8개) — '설악산 단풍 트레킹 초보자가 가도 괜찮을까'
+2026-12-30 22:40:24,617 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-30 22:40:24,618 [INFO] evidence_builder — 자료팩 생성: 사실 5개 — '설악산 단풍 트레킹 초보자가 가도 괜찮을까'
+2026-12-30 22:40:40,450 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-30 22:40:40,450 [INFO] source_validator — 출처 검증: 3/5개 통과, 등급 분포 {'B': 2, 'X': 2, 'D': 1}
+2026-12-30 22:40:40,452 [INFO] evidence_builder — 자료팩: 중요 사실 1개 제외 (A/B 등급 출처 없음)
+2026-12-30 22:40:40,460 [INFO] content_generator —   AI 제공자: CLAUDE (시도 1/3)
+2026-12-30 22:40:40,463 [WARNING] config — anthropic SDK가 'temperature' 인자를 받지 않아 제외하고 재시도합니다
+2026-12-30 22:40:41,734 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-30 22:41:56,965 [INFO] content_generator —   📌 핵심 요약 박스 삽입
+2026-12-30 22:41:56,966 [WARNING] content_generator — 컨텐츠 너무 짧음(2451자, 최소 2500자) — 재시도 1/3
+2026-12-30 22:41:59,966 [INFO] content_generator —   AI 제공자: CLAUDE (시도 2/3)
+2026-12-30 22:41:59,966 [WARNING] config — anthropic SDK가 'temperature' 인자를 받지 않아 제외하고 재시도합니다
+2026-12-30 22:42:01,167 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-30 22:43:05,600 [INFO] content_generator —   📌 핵심 요약 박스 삽입
+2026-12-30 22:43:06,295 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-30 22:43:31,899 [INFO] content_generator — 팩트체크: 이슈 3건 발견, 3건 자동 수정 적용
+2026-12-30 22:43:31,899 [INFO] content_generator — 이미지 계획 2건 사용: ['autumn hiking trail mountain foliage', 'waterfall autumn trail hikers']
+2026-12-30 22:43:32,136 [INFO] image_fetcher — 이미지 수집 성공: 'autumn hiking trail mountain foliage' → 제목='autumn / foliage / mountain / valley / f' (관련성=1.00)
+2026-12-30 22:43:32,342 [INFO] image_fetcher — 이미지 수집 성공: 'waterfall autumn trail hikers' → 제목='waterfall / trails / overcast / hiking /' (관련성=0.50)
+2026-12-30 22:43:34,822 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-30 22:43:35,613 [INFO] image_mirror — 🖼️ 이미지 자체 호스팅 2장 (docs/images)
+2026-12-30 22:43:35,613 [INFO] content_generator — 이미지 2장 수집 완료 (최소 1 / 최대 3)
+2026-12-30 22:43:35,618 [INFO] content_generator — 이미지 2개 본문 삽입 완료
+2026-12-30 22:43:35,619 [INFO] content_generator — 포스트 생성 완료: '설악산 단풍 트레킹 초보자 코스 정리' (2848자, 이미지 2개)
+2026-12-30 22:43:35,943 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-30 22:43:51,969 [INFO] adsense_validator — AdSense 검증 ✅ [UPLOAD] 점수: 90/100 — '설악산 단풍 트레킹 초보자 코스 정리'
+2026-12-30 22:43:51,969 [INFO] adsense_validator —   ⚠️ 구조 및 가독성: H2 5개로 구조는 양호하나 일부 단락이 500자 이상으로 길게 이어져 가독성이 다소 떨어짐
+2026-12-30 22:43:51,969 [INFO] adsense_validator —   ⚠️ 이미지 정책: Pixabay 라이선스 이미지로 저작권 문제는 없으나 alt 텍스트 명시 여부 불확실해 주의 필요
+2026-12-30 22:43:51,972 [INFO] internal_linker — 내부 링크 후보 5개 발견
+2026-12-30 22:43:51,975 [INFO] internal_linker — 내부 링크 삽입 대상 텍스트 없음 (키워드 미등장)
+2026-12-30 22:43:51,975 [INFO] main —   제목: 설악산 단풍 트레킹 초보자 코스 정리
+2026-12-30 22:43:51,975 [INFO] main —   이미지: 2개 삽입
+2026-12-30 22:43:51,975 [INFO] main —   글자 수: 2848자
+2026-12-30 22:43:52,325 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-30 22:44:07,594 [INFO] adsense_validator — AdSense 검증 ✅ [UPLOAD] 점수: 90/100 — '설악산 단풍 트레킹 초보자 코스 정리'
+2026-12-30 22:44:07,594 [INFO] adsense_validator —   ⚠️ 이미지 정책: Pixabay 라이선스 출처는 명시했으나 alt 텍스트 적용 여부가 본문상 확인되지 않음
+2026-12-30 22:44:07,594 [INFO] adsense_validator —   ⚠️ AI 생성 의심도: 핵심 요약 박스가 중복(📌/💡) 삽입되고 형식이 다소 정형화된 AI 템플릿 느낌을 줌
+2026-12-30 22:44:07,595 [INFO] main —   ✅ AdSense 검증 통과 (점수: 90/100) — 업로드
+2026-12-30 22:44:07,910 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-30 22:44:44,519 [INFO] final_editor —   ✏️ 메타 설명 교정 (123자)
+2026-12-30 22:44:44,519 [INFO] final_editor —   ✅ 3차 최종 편집 완료 — 제목·메타 설명·슬러그를 발행 기준에 맞게 정리하고, 긴 문단을 2~4문장 단위로 분할했으며 코스 비교 표와 FAQ, 주의사항, 작성자 메모를 추가해 발행 가능한 구조로 다듬었습니다.
+2026-12-30 22:44:44,519 [INFO] shop_cta —   🛍️ 호구와트몰 링크 삽입 (blog2)
+2026-12-30 22:44:44,645 [INFO] related_posts — 내려간 글 24편을 관련 포스트 후보에서 제외
+2026-12-30 22:44:44,646 [INFO] related_posts — 관련 포스트 3개 섹션 생성
+2026-12-30 22:44:44,646 [INFO] blogger_uploader — 업로드 대상 블로그: HOGU 여행,스포츠,연예 (blog_id=8903166932049624994)
+2026-12-30 22:44:45,453 [INFO] blogger_uploader — 업로드 성공: https://hogugolfntraval.blogspot.com/2026/12/blog-post_31.html
+2026-12-30 22:44:45,461 [INFO] main —   ✅ 업로드 성공: https://hogugolfntraval.blogspot.com/2026/12/blog-post_31.html
+2026-12-30 22:44:45,464 [INFO] main —   📱 소셜 콘텐츠 스위치 꺼짐 — 생성 건너뜀
+2026-12-30 22:44:45,467 [INFO] comment_manager — 
+🌱 씨앗 댓글 작성: '설악산 단풍 트레킹 초보자 코스 정리'
+2026-12-30 22:44:46,270 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-30 22:44:50,329 [INFO] comment_manager —   생성된 댓글: 용소폭포길처럼 완만한 코스라도 단풍철 주말엔 소공원 주차장이 오전 9시 전에 꽉 차는 경우가 많아서, 가능하면 셔틀버스나 대중교통 이용을 미리 ...
+2026-12-30 22:47:50,569 [WARNING] comment_manager —   ⚠️ 댓글 게시 실패 [404]: <!DOCTYPE html>
+<html lang=en>
+  <meta charset=utf-8>
+  <meta name=viewport content="initial-scale=1, minimum-scale=1, width=device-width">
+  <title>Error 404 (Not Found)!!1</title>
+  <style>
+    *{ma — 큐잉
+2026-12-30 22:47:50,570 [INFO] comment_manager —   📥 댓글 큐잉: pending_comments.json (1개)
+2026-12-30 22:47:50,570 [INFO] main — 
+============================================================
+2026-12-30 22:47:50,570 [INFO] main — [HOGU 여행,스포츠,연예] 완료: 게시 1개 / 검토 대기 0개 / 실패 0개
+2026-12-30 22:47:50,570 [INFO] main — ============================================================
+2026-12-30 22:47:50,588 [INFO] dashboard_exporter — 실행 이력 저장 완료 (총 184개)
+2026-12-30 22:47:50,594 [INFO] dashboard_exporter — 분석 필드 유지: 137/157개 (등급·조회수·수익)
+2026-12-30 22:47:50,606 [INFO] dashboard_exporter —   시리즈: 50개 내보내기 완료
+2026-12-30 22:47:50,614 [INFO] dashboard_exporter —   SNS 데이터: 50개 내보내기 완료
+2026-12-30 22:47:51,062 [INFO] gsc_fetcher — GSC 데이터 수집 완료: 0개 쿼리 / 0개 카테고리
+2026-12-30 22:47:51,584 [INFO] gsc_fetcher — GSC 데이터 수집 완료: 0개 쿼리 / 0개 카테고리
+2026-12-30 22:47:51,585 [INFO] gsc_fetcher — GSC 대시보드 데이터 저장: /home/runner/work/cli/cli/blog-automation/../docs/data/gsc.json
+2026-12-30 22:47:51,587 [INFO] dashboard_exporter —   학습 이력: 15주 내보내기 완료
+2026-12-30 22:47:51,588 [INFO] dashboard_exporter —   수리 이력: 50건 내보내기 완료
+2026-12-30 22:47:51,597 [INFO] post_manager —   포스트 레지스트리: 전체 300개 (게시 205 / 실패 0 / 대기 84)
+2026-12-30 22:47:51,597 [INFO] dashboard_exporter — 대시보드 데이터 내보내기 완료 → /home/runner/work/cli/cli/blog-automation/../docs/data
+2026-12-30 22:47:51,597 [INFO] dashboard_exporter —   포스트: 157개 / 실행 이력: 120개 / 블로그: 3개
+2026-12-30 22:47:51,598 [INFO] main — 대시보드 데이터 업데이트 완료
+2026-12-30 22:47:51,598 [INFO] main — 발행 요약: 게시 1건 / 검토 대기 0건 / 실패 0건

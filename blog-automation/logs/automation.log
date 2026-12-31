@@ -1,126 +1,3 @@
-2026-12-30 22:39:54,331 [INFO] content_generator — 포스트 생성 중: '설악산 단풍 트레킹 초보자가 가도 괜찮을까'
-2026-12-30 22:40:00,126 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-30 22:40:00,127 [INFO] research_collector — 검색 의도: 설악산 단풍 시즌 트레킹이 초보자도 안전하고 완주 가능한지 확인하려는 의도
-2026-12-30 22:40:13,681 [INFO] research_collector — 자료 조사: 8개 수집 (신뢰 도메인 8개) — '설악산 단풍 트레킹 초보자가 가도 괜찮을까'
-2026-12-30 22:40:24,617 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-30 22:40:24,618 [INFO] evidence_builder — 자료팩 생성: 사실 5개 — '설악산 단풍 트레킹 초보자가 가도 괜찮을까'
-2026-12-30 22:40:40,450 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-30 22:40:40,450 [INFO] source_validator — 출처 검증: 3/5개 통과, 등급 분포 {'B': 2, 'X': 2, 'D': 1}
-2026-12-30 22:40:40,452 [INFO] evidence_builder — 자료팩: 중요 사실 1개 제외 (A/B 등급 출처 없음)
-2026-12-30 22:40:40,460 [INFO] content_generator —   AI 제공자: CLAUDE (시도 1/3)
-2026-12-30 22:40:40,463 [WARNING] config — anthropic SDK가 'temperature' 인자를 받지 않아 제외하고 재시도합니다
-2026-12-30 22:40:41,734 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-30 22:41:56,965 [INFO] content_generator —   📌 핵심 요약 박스 삽입
-2026-12-30 22:41:56,966 [WARNING] content_generator — 컨텐츠 너무 짧음(2451자, 최소 2500자) — 재시도 1/3
-2026-12-30 22:41:59,966 [INFO] content_generator —   AI 제공자: CLAUDE (시도 2/3)
-2026-12-30 22:41:59,966 [WARNING] config — anthropic SDK가 'temperature' 인자를 받지 않아 제외하고 재시도합니다
-2026-12-30 22:42:01,167 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-30 22:43:05,600 [INFO] content_generator —   📌 핵심 요약 박스 삽입
-2026-12-30 22:43:06,295 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-30 22:43:31,899 [INFO] content_generator — 팩트체크: 이슈 3건 발견, 3건 자동 수정 적용
-2026-12-30 22:43:31,899 [INFO] content_generator — 이미지 계획 2건 사용: ['autumn hiking trail mountain foliage', 'waterfall autumn trail hikers']
-2026-12-30 22:43:32,136 [INFO] image_fetcher — 이미지 수집 성공: 'autumn hiking trail mountain foliage' → 제목='autumn / foliage / mountain / valley / f' (관련성=1.00)
-2026-12-30 22:43:32,342 [INFO] image_fetcher — 이미지 수집 성공: 'waterfall autumn trail hikers' → 제목='waterfall / trails / overcast / hiking /' (관련성=0.50)
-2026-12-30 22:43:34,822 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-30 22:43:35,613 [INFO] image_mirror — 🖼️ 이미지 자체 호스팅 2장 (docs/images)
-2026-12-30 22:43:35,613 [INFO] content_generator — 이미지 2장 수집 완료 (최소 1 / 최대 3)
-2026-12-30 22:43:35,618 [INFO] content_generator — 이미지 2개 본문 삽입 완료
-2026-12-30 22:43:35,619 [INFO] content_generator — 포스트 생성 완료: '설악산 단풍 트레킹 초보자 코스 정리' (2848자, 이미지 2개)
-2026-12-30 22:43:35,943 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-30 22:43:51,969 [INFO] adsense_validator — AdSense 검증 ✅ [UPLOAD] 점수: 90/100 — '설악산 단풍 트레킹 초보자 코스 정리'
-2026-12-30 22:43:51,969 [INFO] adsense_validator —   ⚠️ 구조 및 가독성: H2 5개로 구조는 양호하나 일부 단락이 500자 이상으로 길게 이어져 가독성이 다소 떨어짐
-2026-12-30 22:43:51,969 [INFO] adsense_validator —   ⚠️ 이미지 정책: Pixabay 라이선스 이미지로 저작권 문제는 없으나 alt 텍스트 명시 여부 불확실해 주의 필요
-2026-12-30 22:43:51,972 [INFO] internal_linker — 내부 링크 후보 5개 발견
-2026-12-30 22:43:51,975 [INFO] internal_linker — 내부 링크 삽입 대상 텍스트 없음 (키워드 미등장)
-2026-12-30 22:43:51,975 [INFO] main —   제목: 설악산 단풍 트레킹 초보자 코스 정리
-2026-12-30 22:43:51,975 [INFO] main —   이미지: 2개 삽입
-2026-12-30 22:43:51,975 [INFO] main —   글자 수: 2848자
-2026-12-30 22:43:52,325 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-30 22:44:07,594 [INFO] adsense_validator — AdSense 검증 ✅ [UPLOAD] 점수: 90/100 — '설악산 단풍 트레킹 초보자 코스 정리'
-2026-12-30 22:44:07,594 [INFO] adsense_validator —   ⚠️ 이미지 정책: Pixabay 라이선스 출처는 명시했으나 alt 텍스트 적용 여부가 본문상 확인되지 않음
-2026-12-30 22:44:07,594 [INFO] adsense_validator —   ⚠️ AI 생성 의심도: 핵심 요약 박스가 중복(📌/💡) 삽입되고 형식이 다소 정형화된 AI 템플릿 느낌을 줌
-2026-12-30 22:44:07,595 [INFO] main —   ✅ AdSense 검증 통과 (점수: 90/100) — 업로드
-2026-12-30 22:44:07,910 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-30 22:44:44,519 [INFO] final_editor —   ✏️ 메타 설명 교정 (123자)
-2026-12-30 22:44:44,519 [INFO] final_editor —   ✅ 3차 최종 편집 완료 — 제목·메타 설명·슬러그를 발행 기준에 맞게 정리하고, 긴 문단을 2~4문장 단위로 분할했으며 코스 비교 표와 FAQ, 주의사항, 작성자 메모를 추가해 발행 가능한 구조로 다듬었습니다.
-2026-12-30 22:44:44,519 [INFO] shop_cta —   🛍️ 호구와트몰 링크 삽입 (blog2)
-2026-12-30 22:44:44,645 [INFO] related_posts — 내려간 글 24편을 관련 포스트 후보에서 제외
-2026-12-30 22:44:44,646 [INFO] related_posts — 관련 포스트 3개 섹션 생성
-2026-12-30 22:44:44,646 [INFO] blogger_uploader — 업로드 대상 블로그: HOGU 여행,스포츠,연예 (blog_id=8903166932049624994)
-2026-12-30 22:44:45,453 [INFO] blogger_uploader — 업로드 성공: https://hogugolfntraval.blogspot.com/2026/12/blog-post_31.html
-2026-12-30 22:44:45,461 [INFO] main —   ✅ 업로드 성공: https://hogugolfntraval.blogspot.com/2026/12/blog-post_31.html
-2026-12-30 22:44:45,464 [INFO] main —   📱 소셜 콘텐츠 스위치 꺼짐 — 생성 건너뜀
-2026-12-30 22:44:45,467 [INFO] comment_manager — 
-🌱 씨앗 댓글 작성: '설악산 단풍 트레킹 초보자 코스 정리'
-2026-12-30 22:44:46,270 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-30 22:44:50,329 [INFO] comment_manager —   생성된 댓글: 용소폭포길처럼 완만한 코스라도 단풍철 주말엔 소공원 주차장이 오전 9시 전에 꽉 차는 경우가 많아서, 가능하면 셔틀버스나 대중교통 이용을 미리 ...
-2026-12-30 22:47:50,569 [WARNING] comment_manager —   ⚠️ 댓글 게시 실패 [404]: <!DOCTYPE html>
-<html lang=en>
-  <meta charset=utf-8>
-  <meta name=viewport content="initial-scale=1, minimum-scale=1, width=device-width">
-  <title>Error 404 (Not Found)!!1</title>
-  <style>
-    *{ma — 큐잉
-2026-12-30 22:47:50,570 [INFO] comment_manager —   📥 댓글 큐잉: pending_comments.json (1개)
-2026-12-30 22:47:50,570 [INFO] main — 
-============================================================
-2026-12-30 22:47:50,570 [INFO] main — [HOGU 여행,스포츠,연예] 완료: 게시 1개 / 검토 대기 0개 / 실패 0개
-2026-12-30 22:47:50,570 [INFO] main — ============================================================
-2026-12-30 22:47:50,588 [INFO] dashboard_exporter — 실행 이력 저장 완료 (총 184개)
-2026-12-30 22:47:50,594 [INFO] dashboard_exporter — 분석 필드 유지: 137/157개 (등급·조회수·수익)
-2026-12-30 22:47:50,606 [INFO] dashboard_exporter —   시리즈: 50개 내보내기 완료
-2026-12-30 22:47:50,614 [INFO] dashboard_exporter —   SNS 데이터: 50개 내보내기 완료
-2026-12-30 22:47:51,062 [INFO] gsc_fetcher — GSC 데이터 수집 완료: 0개 쿼리 / 0개 카테고리
-2026-12-30 22:47:51,584 [INFO] gsc_fetcher — GSC 데이터 수집 완료: 0개 쿼리 / 0개 카테고리
-2026-12-30 22:47:51,585 [INFO] gsc_fetcher — GSC 대시보드 데이터 저장: /home/runner/work/cli/cli/blog-automation/../docs/data/gsc.json
-2026-12-30 22:47:51,587 [INFO] dashboard_exporter —   학습 이력: 15주 내보내기 완료
-2026-12-30 22:47:51,588 [INFO] dashboard_exporter —   수리 이력: 50건 내보내기 완료
-2026-12-30 22:47:51,597 [INFO] post_manager —   포스트 레지스트리: 전체 300개 (게시 205 / 실패 0 / 대기 84)
-2026-12-30 22:47:51,597 [INFO] dashboard_exporter — 대시보드 데이터 내보내기 완료 → /home/runner/work/cli/cli/blog-automation/../docs/data
-2026-12-30 22:47:51,597 [INFO] dashboard_exporter —   포스트: 157개 / 실행 이력: 120개 / 블로그: 3개
-2026-12-30 22:47:51,598 [INFO] main — 대시보드 데이터 업데이트 완료
-2026-12-30 22:47:51,598 [INFO] main — 발행 요약: 게시 1건 / 검토 대기 0건 / 실패 0건
-2026-12-30 22:48:48,872 [INFO] main — ============================================================
-2026-12-30 22:48:48,872 [INFO] main — [금융NEWS] 블로그 자동화 시작: 2026-12-30 22:48:48
-2026-12-30 22:48:48,872 [INFO] main — ============================================================
-2026-12-30 22:48:48,884 [INFO] keyword_collector — 타 블로그 최근 키워드 22개 중복 방지 코퍼스 합류
-2026-12-30 22:48:48,885 [INFO] keyword_collector — 포스팅 이력 코퍼스: 249개 항목 로드 (blog_id=blog3 중복 방지 기준)
-2026-12-30 22:48:48,895 [INFO] keyword_collector — 행사가 지난 시즌 예약 키워드 36개 제외: ['2026 추석 연휴 볼만한 영화 추천 방법', '10월 신작 드라마 OTT 비교 정리', '2026 가을 드라마 편성표 추천']...
-2026-12-30 22:48:48,896 [INFO] keyword_collector — 시즌 예약 키워드 1개 로드 (blog=blog3): ['2026 새해맞이 명소 직접 다녀온 후기']
-2026-12-30 22:48:52,088 [INFO] keyword_collector — Naver 실시간 뉴스 헤드라인 수집: 40개
-2026-12-30 22:48:58,248 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-30 22:48:58,256 [INFO] keyword_collector — Naver 뉴스 → 블로그 키워드 변환: 4개
-2026-12-30 22:48:58,256 [INFO] keyword_collector — 네이버 실시간 뉴스 키워드: 4개
-2026-12-30 22:48:58,634 [INFO] keyword_collector — 고CPC 키워드 1개 주입 (blog_id=blog3): ['주택담보대출 금리 최저 은행 2026 직접 발품 팔아 비교']
-2026-12-30 22:48:58,989 [INFO] gsc_fetcher — GSC 데이터 수집 완료: 0개 쿼리 / 0개 카테고리
-2026-12-30 22:48:58,990 [INFO] gsc_fetcher — GSC 고성과 카테고리 순위: []
-2026-12-30 22:48:58,997 [INFO] keyword_collector — 유사 주제 제외 3개: ['주택담보대출 금리 최저 은행 2026 직접 발품 팔아 비교', 'ETF 분배금 비교로 보는 레버리지 투자 방법', '엔비디아 주가 전망 2026 반도체 투자 판단 기준']
-2026-12-30 22:48:58,997 [INFO] keyword_collector — 경험 주장형 키워드 제외 1개: ['2026 새해맞이 명소 직접 다녀온 후기']
-2026-12-30 22:48:58,998 [INFO] keyword_collector —   [naver_realtime] 2개: ['2026년 새해 달라지는 자본시장 제도 총정리', '은행 영업시간 변경 안내 고령층 금융 이용 가이드']
-2026-12-30 22:48:58,998 [INFO] keyword_collector — 최종 선정 키워드 2개: ['2026년 새해 달라지는 자본시장 제도 총정리', '은행 영업시간 변경 안내 고령층 금융 이용 가이드']
-2026-12-30 22:48:58,998 [INFO] main — 수집된 키워드 2개: ['2026년 새해 달라지는 자본시장 제도 총정리', '은행 영업시간 변경 안내 고령층 금융 이용 가이드']
-2026-12-30 22:48:59,001 [INFO] main — 자동 시리즈 대기 중 (마지막 시리즈 0일 전, 7일 후 활성화)
-2026-12-30 22:48:59,001 [INFO] main — 단독 포스트 대상 키워드 1개: ['2026년 새해 달라지는 자본시장 제도 총정리']
-2026-12-30 22:48:59,012 [INFO] main — 
-[1/1] 키워드: '2026년 새해 달라지는 자본시장 제도 총정리'
-2026-12-30 22:48:59,012 [INFO] content_generator — 포스트 생성 중: '2026년 새해 달라지는 자본시장 제도 총정리'
-2026-12-30 22:49:06,328 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-30 22:49:06,329 [INFO] research_collector — 검색 의도: 2026년부터 새롭게 시행되는 자본시장 관련 법규 및 제도 변화를 한눈에 파악하고 싶은 투자자 대상 정보 탐
-2026-12-30 22:49:20,079 [INFO] research_collector — 자료 조사: 8개 수집 (신뢰 도메인 8개) — '2026년 새해 달라지는 자본시장 제도 총정리'
-2026-12-30 22:49:36,333 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-30 22:49:36,334 [INFO] evidence_builder — 자료팩 생성: 사실 5개 — '2026년 새해 달라지는 자본시장 제도 총정리'
-2026-12-30 22:49:47,350 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-30 22:49:47,351 [INFO] source_validator — 출처 검증: 0/5개 통과, 등급 분포 {'X': 5}
-2026-12-30 22:49:47,352 [INFO] evidence_builder — 자료팩: 중요 사실 5개 제외 (A/B 등급 출처 없음)
-2026-12-30 22:49:47,359 [INFO] content_generator —   AI 제공자: CLAUDE (시도 1/3)
-2026-12-30 22:49:47,362 [WARNING] config — anthropic SDK가 'temperature' 인자를 받지 않아 제외하고 재시도합니다
-2026-12-30 22:49:47,802 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-30 22:50:58,840 [WARNING] content_generator — JSON 자동 복구 후 파싱 성공
-2026-12-30 22:50:58,841 [INFO] content_generator —   📌 핵심 요약 박스 삽입
-2026-12-30 22:50:59,367 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-30 22:51:26,374 [INFO] content_generator — 팩트체크 치환을 문장 단위로 적용 (삭제 요청): '(문장 삭제)'
-2026-12-30 22:51:26,375 [INFO] content_generator — 팩트체크 치환을 문장 단위로 적용 (삭제 요청): '(문장 삭제)'
-2026-12-30 22:51:26,375 [INFO] content_generator — 팩트체크 치환을 문장 단위로 적용 (삭제 요청): '(문장 삭제)'
 2026-12-30 22:51:26,375 [INFO] content_generator — 팩트체크: 이슈 5건 발견, 3건 자동 수정 적용
 2026-12-30 22:51:26,375 [INFO] content_generator — 이미지 계획 2건 사용: ['stock market new year chart', 'mobile stock trading app']
 2026-12-30 22:51:26,833 [INFO] image_fetcher — 이미지 수집 성공: 'stock market new year chart' → 제목='bull / statue / sculpture / wall-street ' (관련성=0.60)
@@ -621,3 +498,111 @@
 2026-12-31 22:48:39,279 [WARNING] main —    보류 사유: 사유 미기록 195건 · 팩트체크 미수정 64건 · 근거 없는 경험 주장 4건
 2026-12-31 22:48:39,279 [WARNING] main —    품질 게이트가 의도대로 막은 것입니다 — 대시보드 검토 대기에서 확인하세요
 2026-12-31 22:48:39,279 [WARNING] main — ============================================================
+2026-12-31 22:49:27,478 [INFO] main — ============================================================
+2026-12-31 22:49:27,478 [INFO] main — [금융NEWS] 블로그 자동화 시작: 2026-12-31 22:49:27
+2026-12-31 22:49:27,478 [INFO] main — ============================================================
+2026-12-31 22:49:27,491 [INFO] keyword_collector — 타 블로그 최근 키워드 16개 중복 방지 코퍼스 합류
+2026-12-31 22:49:27,491 [INFO] keyword_collector — 포스팅 이력 코퍼스: 246개 항목 로드 (blog_id=blog3 중복 방지 기준)
+2026-12-31 22:49:27,505 [INFO] keyword_collector — 행사가 지난 시즌 예약 키워드 36개 제외: ['2026 추석 연휴 볼만한 영화 추천 방법', '10월 신작 드라마 OTT 비교 정리', '2026 가을 드라마 편성표 추천']...
+2026-12-31 22:49:27,505 [INFO] keyword_collector — 시즌 예약 키워드 1개 로드 (blog=blog3): ['2026 새해맞이 명소 직접 다녀온 후기']
+2026-12-31 22:49:30,535 [INFO] keyword_collector — Naver 실시간 뉴스 헤드라인 수집: 40개
+2026-12-31 22:49:35,726 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-31 22:49:35,735 [INFO] keyword_collector — Naver 뉴스 → 블로그 키워드 변환: 4개
+2026-12-31 22:49:35,735 [INFO] keyword_collector — 네이버 실시간 뉴스 키워드: 4개
+2026-12-31 22:49:36,204 [INFO] keyword_collector — 고CPC 키워드 1개 주입 (blog_id=blog3): ['주택담보대출 금리 최저 은행 2026 직접 발품 팔아 비교']
+2026-12-31 22:49:36,562 [INFO] gsc_fetcher — GSC 데이터 수집 완료: 0개 쿼리 / 0개 카테고리
+2026-12-31 22:49:36,562 [INFO] gsc_fetcher — GSC 고성과 카테고리 순위: []
+2026-12-31 22:49:36,568 [INFO] keyword_collector — 유사 주제 제외 2개: ['주택담보대출 금리 최저 은행 2026 직접 발품 팔아 비교', '2027년 코스피 전망과 유망 업종 투자 전략']
+2026-12-31 22:49:36,568 [INFO] keyword_collector — 경험 주장형 키워드 제외 1개: ['2026 새해맞이 명소 직접 다녀온 후기']
+2026-12-31 22:49:36,569 [INFO] keyword_collector —   [naver_realtime] 2개: ['ISA 계좌 비과세 혜택 총정리 2027년 가입 방법', '금융권 AI 해킹 보안 위협 대응법 안전한 자산 관리']
+2026-12-31 22:49:36,569 [INFO] keyword_collector — 최종 선정 키워드 2개: ['ISA 계좌 비과세 혜택 총정리 2027년 가입 방법', '금융권 AI 해킹 보안 위협 대응법 안전한 자산 관리']
+2026-12-31 22:49:36,569 [INFO] main — 수집된 키워드 2개: ['ISA 계좌 비과세 혜택 총정리 2027년 가입 방법', '금융권 AI 해킹 보안 위협 대응법 안전한 자산 관리']
+2026-12-31 22:49:36,572 [INFO] main — 자동 시리즈 대기 중 (마지막 시리즈 1일 전, 6일 후 활성화)
+2026-12-31 22:49:36,573 [INFO] main — 단독 포스트 대상 키워드 1개: ['ISA 계좌 비과세 혜택 총정리 2027년 가입 방법']
+2026-12-31 22:49:36,583 [INFO] main — 
+[1/1] 키워드: 'ISA 계좌 비과세 혜택 총정리 2027년 가입 방법'
+2026-12-31 22:49:36,583 [INFO] content_generator — 포스트 생성 중: 'ISA 계좌 비과세 혜택 총정리 2027년 가입 방법'
+2026-12-31 22:49:41,808 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-31 22:49:41,808 [INFO] research_collector — 검색 의도: 2027년 기준 ISA 계좌의 비과세 혜택 내용과 신규 가입 방법을 알고 싶은 검색 의도
+2026-12-31 22:49:49,740 [INFO] research_collector — 자료 조사: 8개 수집 (신뢰 도메인 2개) — 'ISA 계좌 비과세 혜택 총정리 2027년 가입 방법'
+2026-12-31 22:50:09,951 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-31 22:50:09,952 [INFO] evidence_builder — 자료팩 생성: 사실 8개 — 'ISA 계좌 비과세 혜택 총정리 2027년 가입 방법'
+2026-12-31 22:50:31,456 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-31 22:50:31,457 [INFO] source_validator — 출처 검증: 5/8개 통과, 등급 분포 {'A': 3, 'X': 3, 'C': 2}
+2026-12-31 22:50:31,459 [INFO] evidence_builder — 자료팩: 중요 사실 2개 제외 (A/B 등급 출처 없음)
+2026-12-31 22:50:31,465 [INFO] content_generator —   AI 제공자: CLAUDE (시도 1/3)
+2026-12-31 22:50:31,468 [WARNING] config — anthropic SDK가 'temperature' 인자를 받지 않아 제외하고 재시도합니다
+2026-12-31 22:50:31,850 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-31 22:51:43,982 [INFO] content_generator —   📌 핵심 요약 박스 삽입
+2026-12-31 22:51:44,606 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-31 22:52:21,085 [WARNING] config — 응답이 max_tokens로 잘림 — 이어쓰기 요청
+2026-12-31 22:52:21,821 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-31 22:52:37,858 [INFO] content_generator — 팩트체크 치환을 문장 단위로 적용 (삭제 요청): '(문장 삭제)'
+2026-12-31 22:52:37,859 [INFO] content_generator — 팩트체크: 이슈 5건 발견, 5건 자동 수정 적용
+2026-12-31 22:52:37,859 [INFO] content_generator — 이미지 계획 2건 사용: ['mobile banking account opening', 'bank app account setup']
+2026-12-31 22:52:38,102 [INFO] image_fetcher — 이미지 수집 성공: 'mobile banking account opening' → 제목='hand / smartphone / touchscreen / mobile' (관련성=0.50)
+2026-12-31 22:52:38,297 [INFO] image_fetcher — 이미지 수집 성공: 'bank app account setup' → 제목='debit-card / bank-card / payment-card / ' (관련성=0.50)
+2026-12-31 22:52:39,762 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-31 22:52:39,763 [INFO] image_fetcher — 이미지 관련성 검증: 관련 이미지 없음 — 전체 제거
+2026-12-31 22:52:39,763 [INFO] image_fetcher — IMGBB_API_KEY 없음 — AI 생성 이미지 호스팅 불가, SVG 썸네일로 폴백
+2026-12-31 22:52:39,763 [INFO] image_fetcher — 제목 썸네일 생성: 'ISA 비과세 혜택 총정리, 2027년 가입법' (data URI, 1135B)
+2026-12-31 22:52:39,982 [INFO] image_fetcher — 썸네일 폴백 + 관련 이미지 추가: 'isa-khan / tomb / mausoleum / delhi / in'
+2026-12-31 22:52:40,421 [INFO] image_mirror — 🖼️ 이미지 자체 호스팅 2장 (docs/images)
+2026-12-31 22:52:40,421 [INFO] content_generator — 이미지 2장 수집 완료 (최소 1 / 최대 3)
+2026-12-31 22:52:40,426 [INFO] content_generator — 이미지 2개 본문 삽입 완료
+2026-12-31 22:52:40,428 [INFO] content_generator — 포스트 생성 완료: 'ISA 비과세 혜택 총정리, 2027년 가입법' (2623자, 이미지 2개)
+2026-12-31 22:52:40,791 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-31 22:52:59,192 [INFO] adsense_validator — AdSense 검증 ✅ [UPLOAD] 점수: 90/100 — 'ISA 비과세 혜택 총정리, 2027년 가입법'
+2026-12-31 22:52:59,192 [INFO] adsense_validator —   ⚠️ 이미지 정책: Pixabay 및 직접 제작 이미지로 저작권 위반은 없으나 정책상 기본 warn 처리
+2026-12-31 22:52:59,192 [INFO] adsense_validator —   ⚠️ AI 생성 의심도: 💡 핵심 포인트 박스, 단계별 번호 리스트, 표 등 정형화된 구조가 반복되어 AI 생성 패턴과 유사
+2026-12-31 22:52:59,195 [INFO] internal_linker — 내부 링크 후보 5개 발견
+2026-12-31 22:52:59,198 [INFO] internal_linker —   [1/5] 'ETF' -> https://hoguasset.blogspot.com/2026/12/2-etf.html
+2026-12-31 22:52:59,199 [INFO] internal_linker — 내부 링크 1개 삽입 완료
+2026-12-31 22:52:59,199 [INFO] main —   제목: ISA 비과세 혜택 총정리, 2027년 가입법
+2026-12-31 22:52:59,199 [INFO] main —   이미지: 2개 삽입
+2026-12-31 22:52:59,199 [INFO] main —   글자 수: 2623자
+2026-12-31 22:52:59,714 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-31 22:53:16,110 [INFO] adsense_validator — AdSense 검증 ✅ [UPLOAD] 점수: 90/100 — 'ISA 비과세 혜택 총정리, 2027년 가입법'
+2026-12-31 22:53:16,111 [INFO] adsense_validator —   ⚠️ 이미지 정책: Pixabay·직접제작 출처 명시로 저작권 문제는 없으나 alt 텍스트 확인 불가해 기본 warn 처리
+2026-12-31 22:53:16,111 [INFO] adsense_validator —   ⚠️ AI 생성 의심도: 핵심 요약 박스·이모지 포인트 등 전형적인 AI 블로그 포맷 패턴이 다소 반복적으로 사용됨
+2026-12-31 22:53:16,111 [INFO] main —   ✅ AdSense 검증 통과 (점수: 90/100) — 업로드
+2026-12-31 22:53:16,449 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-31 22:54:09,674 [INFO] final_editor —   ✏️ 메타 설명 교정 (135자)
+2026-12-31 22:54:09,674 [INFO] final_editor —   ✅ 3차 최종 편집 완료 — 제목·메타설명·슬러그를 SEO 기준에 맞게 정리하고, FAQ·주의사항·작성자 메모·내부 링크 언급을 추가해 발행 완성도를 높였습니다. 이미지 3개의 위치와 구체적 alt 텍스트를 지정했습니다.
+2026-12-31 22:54:09,674 [INFO] shop_cta —   🛍️ 호구와트몰 링크 삽입 (blog3)
+2026-12-31 22:54:09,790 [INFO] related_posts — 내려간 글 23편을 관련 포스트 후보에서 제외
+2026-12-31 22:54:09,792 [INFO] related_posts — 관련 포스트 3개 섹션 생성
+2026-12-31 22:54:09,792 [INFO] blogger_uploader — 업로드 대상 블로그: 금융NEWS (blog_id=3612975334194190709)
+2026-12-31 22:54:10,493 [INFO] blogger_uploader — 업로드 성공: https://hoguasset.blogspot.com/2027/01/isa-2027.html
+2026-12-31 22:54:10,502 [INFO] main —   ✅ 업로드 성공: https://hoguasset.blogspot.com/2027/01/isa-2027.html
+2026-12-31 22:54:10,505 [INFO] main —   📱 소셜 콘텐츠 스위치 꺼짐 — 생성 건너뜀
+2026-12-31 22:54:10,508 [INFO] comment_manager — 
+🌱 씨앗 댓글 작성: 'ISA 비과세 혜택 총정리, 2027년 가입법'
+2026-12-31 22:54:10,953 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-31 22:54:16,231 [INFO] comment_manager —   생성된 댓글: 추가로 많이들 헷갈려 하시는 부분이 '중개형 ISA'인데, 이건 증권사에서 국내 상장주식까지 직접 담을 수 있어서 펀드·ETF 위주인 신탁형·일...
+2026-12-31 22:57:16,372 [WARNING] comment_manager —   ⚠️ 댓글 게시 실패 [404]: <!DOCTYPE html>
+<html lang=en>
+  <meta charset=utf-8>
+  <meta name=viewport content="initial-scale=1, minimum-scale=1, width=device-width">
+  <title>Error 404 (Not Found)!!1</title>
+  <style>
+    *{ma — 큐잉
+2026-12-31 22:57:16,373 [INFO] comment_manager —   📥 댓글 큐잉: pending_comments.json (1개)
+2026-12-31 22:57:16,373 [INFO] main — 
+============================================================
+2026-12-31 22:57:16,373 [INFO] main — [금융NEWS] 완료: 게시 1개 / 검토 대기 0개 / 실패 0개
+2026-12-31 22:57:16,373 [INFO] main — ============================================================
+2026-12-31 22:57:16,392 [INFO] dashboard_exporter — 실행 이력 저장 완료 (총 190개)
+2026-12-31 22:57:16,402 [INFO] dashboard_exporter — 분석 필드 유지: 130/156개 (등급·조회수·수익)
+2026-12-31 22:57:16,414 [INFO] dashboard_exporter —   시리즈: 50개 내보내기 완료
+2026-12-31 22:57:16,426 [INFO] dashboard_exporter —   SNS 데이터: 50개 내보내기 완료
+2026-12-31 22:57:16,772 [INFO] gsc_fetcher — GSC 데이터 수집 완료: 0개 쿼리 / 0개 카테고리
+2026-12-31 22:57:17,075 [INFO] gsc_fetcher — GSC 데이터 수집 완료: 0개 쿼리 / 0개 카테고리
+2026-12-31 22:57:17,076 [INFO] gsc_fetcher — GSC 대시보드 데이터 저장: /home/runner/work/cli/cli/blog-automation/../docs/data/gsc.json
+2026-12-31 22:57:17,079 [INFO] dashboard_exporter —   학습 이력: 15주 내보내기 완료
+2026-12-31 22:57:17,083 [INFO] dashboard_exporter —   수리 이력: 50건 내보내기 완료
+2026-12-31 22:57:17,093 [INFO] post_manager —   포스트 레지스트리: 전체 300개 (게시 202 / 실패 0 / 대기 87)
+2026-12-31 22:57:17,093 [INFO] dashboard_exporter — 대시보드 데이터 내보내기 완료 → /home/runner/work/cli/cli/blog-automation/../docs/data
+2026-12-31 22:57:17,093 [INFO] dashboard_exporter —   포스트: 156개 / 실행 이력: 120개 / 블로그: 3개
+2026-12-31 22:57:17,094 [INFO] main — 대시보드 데이터 업데이트 완료
+2026-12-31 22:57:17,095 [INFO] main — 발행 요약: 게시 1건 / 검토 대기 0건 / 실패 0건

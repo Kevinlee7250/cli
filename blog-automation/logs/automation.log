@@ -1,111 +1,3 @@
-2026-12-30 22:51:26,375 [INFO] content_generator — 팩트체크: 이슈 5건 발견, 3건 자동 수정 적용
-2026-12-30 22:51:26,375 [INFO] content_generator — 이미지 계획 2건 사용: ['stock market new year chart', 'mobile stock trading app']
-2026-12-30 22:51:26,833 [INFO] image_fetcher — 이미지 수집 성공: 'stock market new year chart' → 제목='bull / statue / sculpture / wall-street ' (관련성=0.60)
-2026-12-30 22:51:27,069 [INFO] image_fetcher — 이미지 수집 성공: 'mobile stock trading app' → 제목='hand / smartphone / mobile / screen / ch' (관련성=1.00)
-2026-12-30 22:51:29,361 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-30 22:51:29,881 [INFO] image_mirror — 🖼️ 이미지 자체 호스팅 2장 (docs/images)
-2026-12-30 22:51:29,881 [INFO] content_generator — 이미지 2장 수집 완료 (최소 1 / 최대 3)
-2026-12-30 22:51:29,886 [INFO] content_generator — 이미지 2개 본문 삽입 완료
-2026-12-30 22:51:29,887 [INFO] content_generator — 포스트 생성 완료: '2026년 새해 자본시장 제도 변화 총정리' (3005자, 이미지 2개)
-2026-12-30 22:51:30,249 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-30 22:51:52,867 [WARNING] config — 응답이 max_tokens로 잘림 — 이어쓰기 요청
-2026-12-30 22:51:53,314 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-30 22:51:57,593 [INFO] adsense_validator — AdSense 검증 ✅ [UPLOAD] 점수: 84/100 — '2026년 새해 자본시장 제도 변화 총정리'
-2026-12-30 22:51:57,593 [INFO] adsense_validator —   ⚠️ 구조 및 가독성: H2 6개로 구조는 양호하나 일부 단락이 500자 이상으로 길게 이어져 가독성 개선 여지 있음
-2026-12-30 22:51:57,593 [INFO] adsense_validator —   ⚠️ 이미지 정책: Pixabay 출처 이미지 1장으로 저작권 문제는 없으나 alt 텍스트 명시 여부 불확실하고 이미지 수가 적음
-2026-12-30 22:51:57,593 [INFO] adsense_validator —   ⚠️ AI 생성 의심도: 핵심 요약 박스, '~짚어보겠습니다/넘어가 보겠습니다' 식의 반복적 전환 문구 등 전형적인 AI 작성 패턴이 다수 관찰됨
-2026-12-30 22:51:57,596 [INFO] internal_linker — 내부 링크 후보 5개 발견
-2026-12-30 22:51:57,597 [INFO] internal_linker —   [1/5] '체크리스트' -> https://www.hoguwhat.com/2026/12/2026_01331488923.html
-2026-12-30 22:51:57,600 [INFO] internal_linker — 내부 링크 1개 삽입 완료
-2026-12-30 22:51:57,600 [INFO] main —   제목: 2026년 새해 자본시장 제도 변화 총정리
-2026-12-30 22:51:57,600 [INFO] main —   이미지: 2개 삽입
-2026-12-30 22:51:57,600 [INFO] main —   글자 수: 3005자
-2026-12-30 22:51:57,600 [WARNING] main —   ⚠️ 팩트체크 이슈 2건을 고치지 못했습니다 — pending 저장: '2026년 새해 자본시장 제도 변화 총정리'
-2026-12-30 22:51:57,600 [WARNING] main —      자료팩이 확인한 2026년 자본시장 관련 실제 조치는 자기주식 공시 강화, 코너스톤투자자 제도, 합병가액 산; 자료팩에 없는 구체적 세제 정책 내용으로 검증 불가; 자료팩에 없는 구체적 제도 내용으로 검증 불가
-2026-12-30 22:51:57,619 [INFO] dashboard_exporter —   검토 대기 저장: 2026년 새해 자본시장 제도 변화 총정리 (11920자 HTML)
-2026-12-30 22:51:57,648 [INFO] pending_store — 검토 대기 저장: 목록 74건 / 보관 208건 / 본문 76건
-2026-12-30 22:51:57,648 [INFO] dashboard_exporter — 검토 대기 포스트 저장 완료: 1개 추가 (총 282개)
-2026-12-30 22:51:57,648 [INFO] main — 
-============================================================
-2026-12-30 22:51:57,648 [INFO] main — [금융NEWS] 완료: 게시 0개 / 검토 대기 1개 / 실패 0개
-2026-12-30 22:51:57,648 [INFO] main — ============================================================
-2026-12-30 22:51:57,663 [INFO] dashboard_exporter — 실행 이력 저장 완료 (총 185개)
-2026-12-30 22:51:57,669 [INFO] dashboard_exporter — 분석 필드 유지: 137/158개 (등급·조회수·수익)
-2026-12-30 22:51:57,683 [INFO] dashboard_exporter —   시리즈: 50개 내보내기 완료
-2026-12-30 22:51:57,692 [INFO] dashboard_exporter —   SNS 데이터: 50개 내보내기 완료
-2026-12-30 22:51:57,988 [INFO] gsc_fetcher — GSC 데이터 수집 완료: 0개 쿼리 / 0개 카테고리
-2026-12-30 22:51:58,277 [INFO] gsc_fetcher — GSC 데이터 수집 완료: 0개 쿼리 / 0개 카테고리
-2026-12-30 22:51:58,278 [INFO] gsc_fetcher — GSC 대시보드 데이터 저장: /home/runner/work/cli/cli/blog-automation/../docs/data/gsc.json
-2026-12-30 22:51:58,280 [INFO] dashboard_exporter —   학습 이력: 15주 내보내기 완료
-2026-12-30 22:51:58,281 [INFO] dashboard_exporter —   수리 이력: 50건 내보내기 완료
-2026-12-30 22:51:58,290 [INFO] post_manager —   포스트 레지스트리: 전체 300개 (게시 204 / 실패 0 / 대기 85)
-2026-12-30 22:51:58,290 [INFO] dashboard_exporter — 대시보드 데이터 내보내기 완료 → /home/runner/work/cli/cli/blog-automation/../docs/data
-2026-12-30 22:51:58,290 [INFO] dashboard_exporter —   포스트: 158개 / 실행 이력: 120개 / 블로그: 3개
-2026-12-30 22:51:58,291 [INFO] main — 대시보드 데이터 업데이트 완료
-2026-12-30 22:51:58,292 [WARNING] main — ============================================================
-2026-12-30 22:51:58,292 [WARNING] main — ⚠️ 게시 0건 — 생성은 됐지만 1건 모두 검토 대기로 빠졌습니다
-2026-12-30 22:51:58,303 [WARNING] main —    보류 사유: 사유 미기록 194건 · 팩트체크 미수정 63건 · 근거 없는 경험 주장 4건
-2026-12-30 22:51:58,303 [WARNING] main —    품질 게이트가 의도대로 막은 것입니다 — 대시보드 검토 대기에서 확인하세요
-2026-12-30 22:51:58,303 [WARNING] main — ============================================================
-2026-12-31 01:57:54,033 [INFO] main — ============================================================
-2026-12-31 01:57:54,033 [INFO] main — [HOGU What?] 블로그 자동화 시작: 2026-12-31 01:57:54
-2026-12-31 01:57:54,033 [INFO] main — ============================================================
-2026-12-31 01:57:54,050 [INFO] keyword_collector — 타 블로그 최근 키워드 30개 중복 방지 코퍼스 합류
-2026-12-31 01:57:54,050 [INFO] keyword_collector — 포스팅 이력 코퍼스: 107개 항목 로드 (blog_id=blog1 중복 방지 기준)
-2026-12-31 01:57:54,054 [INFO] keyword_collector — 행사가 지난 시즌 예약 키워드 36개 제외: ['2026 추석 연휴 볼만한 영화 추천 방법', '10월 신작 드라마 OTT 비교 정리', '2026 가을 드라마 편성표 추천']...
-2026-12-31 01:57:54,054 [INFO] keyword_collector — 시즌 예약 키워드 1개 로드 (blog=blog1): ['2026 새해맞이 명소 직접 다녀온 후기']
-2026-12-31 01:57:57,969 [INFO] keyword_collector — Naver 실시간 뉴스 헤드라인 수집: 40개
-2026-12-31 01:58:03,658 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-31 01:58:03,669 [INFO] keyword_collector — Naver 뉴스 → 블로그 키워드 변환: 4개
-2026-12-31 01:58:03,669 [INFO] keyword_collector — 네이버 실시간 뉴스 키워드: 4개
-2026-12-31 01:58:04,278 [INFO] keyword_collector — 고CPC 키워드 1개 주입 (blog_id=blog1): ['여행자보험 가입 꼭 해야 할까 실제 보상 경험 후기']
-2026-12-31 01:58:04,885 [INFO] gsc_fetcher — GSC 데이터 수집 완료: 0개 쿼리 / 0개 카테고리
-2026-12-31 01:58:04,885 [INFO] gsc_fetcher — GSC 고성과 카테고리 순위: []
-2026-12-31 01:58:04,886 [INFO] keyword_collector — 시간대 기반 주제 우선순위 적용: morning → travel
-2026-12-31 01:58:04,889 [INFO] keyword_collector — 유사 주제 제외 1개: ['겨울방학 스키 온천 여행 얼리버드 예약 꿀팁']
-2026-12-31 01:58:04,889 [INFO] keyword_collector — 경험 주장형 키워드 제외 2개: ['여행자보험 가입 꼭 해야 할까 실제 보상 경험 후기', '2026 새해맞이 명소 직접 다녀온 후기']
-2026-12-31 01:58:04,891 [INFO] keyword_collector —   [naver_realtime] 2개: ['여행자보험 보상범위 체크리스트 2026', '유럽 여행 항공권 저렴하게 구매하는 방법']
-2026-12-31 01:58:04,891 [INFO] keyword_collector — 최종 선정 키워드 2개: ['여행자보험 보상범위 체크리스트 2026', '유럽 여행 항공권 저렴하게 구매하는 방법']
-2026-12-31 01:58:04,891 [INFO] main — 수집된 키워드 2개: ['여행자보험 보상범위 체크리스트 2026', '유럽 여행 항공권 저렴하게 구매하는 방법']
-2026-12-31 01:58:04,896 [INFO] main — 자동 시리즈 대기 중 (마지막 시리즈 4일 전, 3일 후 활성화)
-2026-12-31 01:58:04,896 [INFO] main — 단독 포스트 대상 키워드 1개: ['여행자보험 보상범위 체크리스트 2026']
-2026-12-31 01:58:04,909 [INFO] main — 
-[1/1] 키워드: '여행자보험 보상범위 체크리스트 2026'
-2026-12-31 01:58:04,909 [INFO] content_generator — 포스트 생성 중: '여행자보험 보상범위 체크리스트 2026'
-2026-12-31 01:58:13,572 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-31 01:58:13,573 [INFO] research_collector — 검색 의도: 2026년 기준 여행자보험 보상 항목과 한도를 점검하여 가입 전 체크리스트로 활용하려는 의도
-2026-12-31 01:58:40,327 [INFO] research_collector — 자료 조사: 8개 수집 (신뢰 도메인 2개) — '여행자보험 보상범위 체크리스트 2026'
-2026-12-31 01:58:50,354 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-31 01:58:50,355 [INFO] evidence_builder — 자료팩 생성: 사실 5개 — '여행자보험 보상범위 체크리스트 2026'
-2026-12-31 01:58:58,849 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-31 01:58:58,850 [INFO] source_validator — 출처 검증: 0/5개 통과, 등급 분포 {'X': 5}
-2026-12-31 01:58:58,851 [INFO] evidence_builder — 자료팩: 중요 사실 3개 제외 (A/B 등급 출처 없음)
-2026-12-31 01:58:58,852 [INFO] content_generator —   AI 제공자: CLAUDE (시도 1/3)
-2026-12-31 01:58:58,856 [WARNING] config — anthropic SDK가 'temperature' 인자를 받지 않아 제외하고 재시도합니다
-2026-12-31 01:58:59,175 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-31 02:00:15,710 [INFO] content_generator —   📌 핵심 요약 박스 삽입
-2026-12-31 02:00:16,022 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-31 02:00:36,924 [INFO] content_generator — 팩트체크: 이슈 3건 발견, 3건 자동 수정 적용
-2026-12-31 02:00:36,924 [INFO] content_generator — 이미지 계획 3건 사용: ['airport traveler luggage passport', 'travel insurance document comparison', 'broken camera travel bag damage']
-2026-12-31 02:00:37,151 [INFO] image_fetcher — 이미지 수집 성공: 'airport traveler luggage passport' → 제목='passport / luggage / suitcase / travel /' (관련성=1.00)
-2026-12-31 02:00:37,376 [INFO] image_fetcher — 이미지 수집 성공: 'travel insurance document comparison' → 제목='house / key / document / mortgage / prop' (관련성=0.50)
-2026-12-31 02:00:37,618 [INFO] image_fetcher — 이미지 수집 성공: 'broken camera travel bag damage' → 제목='travel / vacation / journal / notebook /' (관련성=0.60)
-2026-12-31 02:00:39,270 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-31 02:00:39,271 [INFO] image_fetcher — 이미지 관련성 검증: 1개 제거, 2개 유지
-2026-12-31 02:00:39,783 [INFO] image_mirror — 🖼️ 이미지 자체 호스팅 2장 (docs/images)
-2026-12-31 02:00:39,783 [INFO] content_generator — 이미지 2장 수집 완료 (최소 1 / 최대 3)
-2026-12-31 02:00:39,790 [INFO] content_generator — 이미지 2개 본문 삽입 완료
-2026-12-31 02:00:39,792 [INFO] content_generator — 포스트 생성 완료: '여행자보험 보상범위 체크리스트 2026' (3176자, 이미지 2개)
-2026-12-31 02:00:40,363 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
-2026-12-31 02:00:56,509 [INFO] adsense_validator — AdSense 검증 ✅ [UPLOAD] 점수: 95/100 — '여행자보험 보상범위 체크리스트 2026'
-2026-12-31 02:00:56,510 [INFO] adsense_validator —   ⚠️ AI 생성 의심도: '이때 흔히 하는 실수는~' 패턴 반복과 📌💡 같은 정형화된 요약 박스가 AI 생성 특유의 템플릿 구조를 보임
-2026-12-31 02:00:56,514 [INFO] internal_linker — 내부 링크 후보 5개 발견
-2026-12-31 02:00:56,522 [INFO] internal_linker —   [1/5] '해외여행' -> https://www.hoguwhat.com/2026/12/2026_0348778457.html
-2026-12-31 02:00:56,522 [INFO] internal_linker — 내부 링크 1개 삽입 완료
-2026-12-31 02:00:56,522 [INFO] main —   제목: 여행자보험 보상범위 체크리스트 2026
-2026-12-31 02:00:56,522 [INFO] main —   이미지: 2개 삽입
-2026-12-31 02:00:56,522 [INFO] main —   글자 수: 3176자
-2026-12-31 02:00:57,172 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
 2026-12-31 02:01:11,992 [INFO] adsense_validator — AdSense 검증 ✅ [UPLOAD] 점수: 90/100 — '여행자보험 보상범위 체크리스트 2026'
 2026-12-31 02:01:11,992 [INFO] adsense_validator —   ⚠️ 이미지 정책: Pixabay 출처는 적절하나 alt 텍스트 명시 여부 확인 불가
 2026-12-31 02:01:11,992 [INFO] adsense_validator —   ⚠️ AI 생성 의심도: '이때 흔히 하는 실수는 ~' 문장이 5회 반복되는 등 템플릿형 패턴 다수
@@ -606,3 +498,108 @@
 2026-12-31 22:57:17,093 [INFO] dashboard_exporter —   포스트: 156개 / 실행 이력: 120개 / 블로그: 3개
 2026-12-31 22:57:17,094 [INFO] main — 대시보드 데이터 업데이트 완료
 2026-12-31 22:57:17,095 [INFO] main — 발행 요약: 게시 1건 / 검토 대기 0건 / 실패 0건
+2027-01-01 02:11:03,693 [INFO] main — ============================================================
+2027-01-01 02:11:03,693 [INFO] main — [HOGU What?] 블로그 자동화 시작: 2027-01-01 02:11:03
+2027-01-01 02:11:03,693 [INFO] main — ============================================================
+2027-01-01 02:11:03,708 [INFO] keyword_collector — 타 블로그 최근 키워드 24개 중복 방지 코퍼스 합류
+2027-01-01 02:11:03,708 [INFO] keyword_collector — 포스팅 이력 코퍼스: 102개 항목 로드 (blog_id=blog1 중복 방지 기준)
+2027-01-01 02:11:03,747 [INFO] keyword_collector — 행사가 지난 시즌 예약 키워드 36개 제외: ['2026 추석 연휴 볼만한 영화 추천 방법', '10월 신작 드라마 OTT 비교 정리', '2026 가을 드라마 편성표 추천']...
+2027-01-01 02:11:03,747 [INFO] keyword_collector — 시즌 예약 키워드 1개 로드 (blog=blog1): ['2026 새해맞이 명소 직접 다녀온 후기']
+2027-01-01 02:11:06,312 [INFO] keyword_collector — Naver 실시간 뉴스 헤드라인 수집: 40개
+2027-01-01 02:11:12,281 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2027-01-01 02:11:12,290 [INFO] keyword_collector — Naver 뉴스 → 블로그 키워드 변환: 4개
+2027-01-01 02:11:12,291 [INFO] keyword_collector — 네이버 실시간 뉴스 키워드: 4개
+2027-01-01 02:11:12,885 [INFO] keyword_collector — 고CPC 키워드 1개 주입 (blog_id=blog1): ['여행자보험 가입 꼭 해야 할까 실제 보상 경험 후기']
+2027-01-01 02:11:13,189 [INFO] gsc_fetcher — GSC 데이터 수집 완료: 0개 쿼리 / 0개 카테고리
+2027-01-01 02:11:13,190 [INFO] gsc_fetcher — GSC 고성과 카테고리 순위: []
+2027-01-01 02:11:13,190 [INFO] keyword_collector — 시간대 기반 주제 우선순위 적용: noon → sports
+2027-01-01 02:11:13,193 [INFO] keyword_collector — 유사 주제 제외 3개: ['여행자보험 보상범위 확인하는 방법 2026', '겨울방학 스키 온천 여행지 추천 및 설 연휴 얼리버드 예약 꿀팁', '연말연시 해외여행지 추천 홍콩 다낭 말레이시아 비교']
+2027-01-01 02:11:13,194 [INFO] keyword_collector — 경험 주장형 키워드 제외 10개: ['여행자보험 가입 꼭 해야 할까 실제 보상 경험 후기', '2026 새해맞이 명소 직접 다녀온 후기', '제주도 숨겨진 명소 현지인만 아는 곳 솔직 후기', '안동 하회마을 혼자 여행하기 좋을까 솔직 후기', '일본 오사카 항공권 가장 싸게 사는 방법 직접 비교']
+2027-01-01 02:11:13,195 [INFO] keyword_collector —   [naver_realtime] 1개: ['일본 프리미엄 여행 인기 이유와 항공권 예약 노하우']
+2027-01-01 02:11:13,195 [INFO] keyword_collector —   [fallback] 1개: ['걸그룹 보이그룹 데뷔 2026 신인 주목해야 할 이유']
+2027-01-01 02:11:13,195 [INFO] keyword_collector — 최종 선정 키워드 2개: ['일본 프리미엄 여행 인기 이유와 항공권 예약 노하우', '걸그룹 보이그룹 데뷔 2026 신인 주목해야 할 이유']
+2027-01-01 02:11:13,195 [INFO] main — 수집된 키워드 2개: ['일본 프리미엄 여행 인기 이유와 항공권 예약 노하우', '걸그룹 보이그룹 데뷔 2026 신인 주목해야 할 이유']
+2027-01-01 02:11:13,199 [INFO] main — 자동 시리즈 대기 중 (마지막 시리즈 5일 전, 2일 후 활성화)
+2027-01-01 02:11:13,199 [INFO] main — 단독 포스트 대상 키워드 1개: ['일본 프리미엄 여행 인기 이유와 항공권 예약 노하우']
+2027-01-01 02:11:13,212 [INFO] main — 
+[1/1] 키워드: '일본 프리미엄 여행 인기 이유와 항공권 예약 노하우'
+2027-01-01 02:11:13,212 [INFO] content_generator — 포스트 생성 중: '일본 프리미엄 여행 인기 이유와 항공권 예약 노하우'
+2027-01-01 02:11:18,613 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2027-01-01 02:11:18,614 [INFO] research_collector — 검색 의도: 일본 프리미엄 여행의 인기 요인을 이해하고 항공권을 저렴하고 효율적으로 예약하는 방법을 찾으려는 검색 의도
+2027-01-01 02:11:33,565 [INFO] research_collector — 자료 조사: 8개 수집 (신뢰 도메인 4개) — '일본 프리미엄 여행 인기 이유와 항공권 예약 노하우'
+2027-01-01 02:11:45,780 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2027-01-01 02:11:45,781 [INFO] evidence_builder — 자료팩 생성: 사실 3개 — '일본 프리미엄 여행 인기 이유와 항공권 예약 노하우'
+2027-01-01 02:11:48,685 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2027-01-01 02:11:48,686 [INFO] source_validator — 출처 검증: 0/3개 통과, 등급 분포 {'X': 3}
+2027-01-01 02:11:48,688 [INFO] evidence_builder — 자료팩: 중요 사실 3개 제외 (A/B 등급 출처 없음)
+2027-01-01 02:11:48,717 [INFO] content_generator —   AI 제공자: CLAUDE (시도 1/3)
+2027-01-01 02:11:48,721 [WARNING] config — anthropic SDK가 'temperature' 인자를 받지 않아 제외하고 재시도합니다
+2027-01-01 02:11:49,115 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2027-01-01 02:13:09,747 [INFO] content_generator —   📌 핵심 요약 박스 삽입
+2027-01-01 02:13:10,187 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2027-01-01 02:13:19,408 [INFO] content_generator — 팩트체크: 통과
+2027-01-01 02:13:19,408 [INFO] content_generator — 이미지 계획 2건 사용: ['traveler airport boarding gate', 'japanese ryokan onsen exterior']
+2027-01-01 02:13:19,705 [INFO] image_fetcher — 이미지 수집 성공: 'traveler airport boarding gate' → 제목='airport / airplane / aircraft / terminal' (관련성=1.00)
+2027-01-01 02:13:19,918 [INFO] image_fetcher — 이미지 수집 성공: 'japanese ryokan onsen exterior' → 제목='japan / japanese / washitsu / tatami / s' (관련성=0.50)
+2027-01-01 02:13:21,187 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2027-01-01 02:13:21,837 [INFO] image_mirror — 🖼️ 이미지 자체 호스팅 2장 (docs/images)
+2027-01-01 02:13:21,837 [INFO] content_generator — 이미지 2장 수집 완료 (최소 1 / 최대 3)
+2027-01-01 02:13:21,844 [INFO] content_generator — 이미지 2개 본문 삽입 완료
+2027-01-01 02:13:21,845 [INFO] content_generator — 포스트 생성 완료: '일본 프리미엄 여행 뜨는 이유와 항공권 예약 타이밍' (3052자, 이미지 2개)
+2027-01-01 02:13:22,192 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2027-01-01 02:13:44,509 [WARNING] config — 응답이 max_tokens로 잘림 — 이어쓰기 요청
+2027-01-01 02:13:44,834 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2027-01-01 02:13:47,024 [INFO] adsense_validator — AdSense 검증 ✅ [UPLOAD] 점수: 100/100 — '일본 프리미엄 여행 뜨는 이유와 항공권 예약 타이밍'
+2027-01-01 02:13:47,027 [INFO] internal_linker — 내부 링크 후보 5개 발견
+2027-01-01 02:13:47,031 [INFO] internal_linker —   [1/5] '항공권 비교' -> https://www.hoguwhat.com/2026/12/blog-post_15.html
+2027-01-01 02:13:47,032 [INFO] internal_linker —   [2/5] '저렴하게' -> https://www.hoguwhat.com/2026/12/2026_01862056410.html
+2027-01-01 02:13:47,033 [INFO] internal_linker — 내부 링크 2개 삽입 완료
+2027-01-01 02:13:47,034 [INFO] main —   제목: 일본 프리미엄 여행 뜨는 이유와 항공권 예약 타이밍
+2027-01-01 02:13:47,034 [INFO] main —   이미지: 2개 삽입
+2027-01-01 02:13:47,034 [INFO] main —   글자 수: 3052자
+2027-01-01 02:13:47,361 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2027-01-01 02:14:07,732 [INFO] adsense_validator — AdSense 검증 ✅ [UPLOAD] 점수: 90/100 — '일본 프리미엄 여행 뜨는 이유와 항공권 예약 타이밍'
+2027-01-01 02:14:07,732 [INFO] adsense_validator —   ⚠️ 구조 및 가독성: H2 7개로 구조는 양호하나 일부 단락(도입부·프리미엄 이유 설명)이 500자 이상으로 길게 이어짐
+2027-01-01 02:14:07,732 [INFO] adsense_validator —   ⚠️ 이미지 정책: Pixabay 출처와 설명 포함되어 저작권 문제는 없으나 정책상 기본 warn 처리
+2027-01-01 02:14:07,732 [INFO] main —   ✅ AdSense 검증 통과 (점수: 90/100) — 업로드
+2027-01-01 02:14:08,406 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2027-01-01 02:15:13,191 [WARNING] config — 응답이 max_tokens로 잘림 — 이어쓰기 요청
+2027-01-01 02:15:14,212 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2027-01-01 02:15:34,678 [INFO] final_editor —   ✏️ 메타 설명 교정 (103자)
+2027-01-01 02:15:34,678 [INFO] final_editor —   ✅ 3차 최종 편집 완료 — 문단을 2~4문장 단위로 잘게 나누고 요약 박스·자료 정리 메모·주의사항 박스를 표준 스타일로 정리했으며, FAQ 5개와 추천/비추천을 담은 마무리, 작성자 메모, 내부 링크 언급을 추가했습니다.
+2027-01-01 02:15:34,793 [INFO] related_posts — 내려간 글 23편을 관련 포스트 후보에서 제외
+2027-01-01 02:15:34,794 [INFO] related_posts — 관련 포스트 3개 섹션 생성
+2027-01-01 02:15:34,795 [INFO] blogger_uploader — 업로드 대상 블로그: HOGU What? (blog_id=4782599180249292575)
+2027-01-01 02:15:35,600 [INFO] blogger_uploader — 업로드 성공: https://blog.hoguwhat.com/2027/01/blog-post.html
+2027-01-01 02:15:35,610 [INFO] main —   ✅ 업로드 성공: https://blog.hoguwhat.com/2027/01/blog-post.html
+2027-01-01 02:15:35,613 [INFO] main —   📱 소셜 콘텐츠 스위치 꺼짐 — 생성 건너뜀
+2027-01-01 02:15:35,617 [INFO] comment_manager — 
+🌱 씨앗 댓글 작성: '일본 프리미엄 여행 뜨는 이유와 항공권 예약 타이밍'
+2027-01-01 02:15:35,951 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2027-01-01 02:15:38,741 [INFO] comment_manager —   생성된 댓글: 항공권 가격 변동 체크하실 때 시크릿 모드로 검색하시는 것도 은근 도움 돼요. 브라우저가 검색 기록 쌓인 걸 보고 가격을 슬쩍 올려서 보여준다는...
+2027-01-01 02:18:38,873 [WARNING] comment_manager —   ⚠️ 댓글 게시 실패 [404]: <!DOCTYPE html>
+<html lang=en>
+  <meta charset=utf-8>
+  <meta name=viewport content="initial-scale=1, minimum-scale=1, width=device-width">
+  <title>Error 404 (Not Found)!!1</title>
+  <style>
+    *{ma — 큐잉
+2027-01-01 02:18:38,874 [INFO] comment_manager —   📥 댓글 큐잉: pending_comments.json (1개)
+2027-01-01 02:18:38,874 [INFO] main — 
+============================================================
+2027-01-01 02:18:38,874 [INFO] main — [HOGU What?] 완료: 게시 1개 / 검토 대기 0개 / 실패 0개
+2027-01-01 02:18:38,874 [INFO] main — ============================================================
+2027-01-01 02:18:38,898 [INFO] dashboard_exporter — 실행 이력 저장 완료 (총 191개)
+2027-01-01 02:18:38,909 [INFO] dashboard_exporter — 분석 필드 유지: 130/157개 (등급·조회수·수익)
+2027-01-01 02:18:38,923 [INFO] dashboard_exporter —   시리즈: 50개 내보내기 완료
+2027-01-01 02:18:38,936 [INFO] dashboard_exporter —   SNS 데이터: 50개 내보내기 완료
+2027-01-01 02:18:39,230 [INFO] gsc_fetcher — GSC 데이터 수집 완료: 0개 쿼리 / 0개 카테고리
+2027-01-01 02:18:39,523 [INFO] gsc_fetcher — GSC 데이터 수집 완료: 0개 쿼리 / 0개 카테고리
+2027-01-01 02:18:39,525 [INFO] gsc_fetcher — GSC 대시보드 데이터 저장: /home/runner/work/cli/cli/blog-automation/../docs/data/gsc.json
+2027-01-01 02:18:39,527 [INFO] dashboard_exporter —   학습 이력: 15주 내보내기 완료
+2027-01-01 02:18:39,528 [INFO] dashboard_exporter —   수리 이력: 50건 내보내기 완료
+2027-01-01 02:18:39,541 [INFO] post_manager —   포스트 레지스트리: 전체 300개 (게시 202 / 실패 0 / 대기 87)
+2027-01-01 02:18:39,541 [INFO] dashboard_exporter — 대시보드 데이터 내보내기 완료 → /home/runner/work/cli/cli/blog-automation/../docs/data
+2027-01-01 02:18:39,541 [INFO] dashboard_exporter —   포스트: 157개 / 실행 이력: 120개 / 블로그: 3개
+2027-01-01 02:18:39,542 [INFO] main — 대시보드 데이터 업데이트 완료
+2027-01-01 02:18:39,543 [INFO] main — 발행 요약: 게시 1건 / 검토 대기 0건 / 실패 0건

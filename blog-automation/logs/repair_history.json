@@ -1,5 +1,35 @@
 [
   {
+    "timestamp": "2027-01-02T02:58:24.616919",
+    "health_score": 93,
+    "issues_found": 1,
+    "issues": [
+      {
+        "id": "posts_missing_url",
+        "level": "warning",
+        "message": "발행 URL 없는 글 65/145개 — 성과 추적 불가",
+        "context": {
+          "withoutUrl": 65,
+          "totalPosts": 145
+        },
+        "fix": null
+      }
+    ],
+    "repairs_applied": 0,
+    "repairs": [
+      {
+        "issue_id": "posts_missing_url",
+        "issue_level": "warning",
+        "issue_message": "발행 URL 없는 글 65/145개 — 성과 추적 불가",
+        "fix_applied": null,
+        "timestamp": "2027-01-02T02:58:24.616838",
+        "success": null,
+        "detail": "수동 조치 필요 (자동 수리 불가)"
+      }
+    ],
+    "dry_run": false
+  },
+  {
     "timestamp": "2027-01-02T02:14:12.635645",
     "health_score": 90,
     "issues_found": 2,
@@ -1825,36 +1855,6 @@
         "issue_message": "발행 URL 없는 글 54/129개 — 성과 추적 불가",
         "fix_applied": null,
         "timestamp": "2026-12-23T03:44:00.860648",
-        "success": null,
-        "detail": "수동 조치 필요 (자동 수리 불가)"
-      }
-    ],
-    "dry_run": false
-  },
-  {
-    "timestamp": "2026-12-23T03:04:49.656197",
-    "health_score": 93,
-    "issues_found": 1,
-    "issues": [
-      {
-        "id": "posts_missing_url",
-        "level": "warning",
-        "message": "발행 URL 없는 글 54/129개 — 성과 추적 불가",
-        "context": {
-          "withoutUrl": 54,
-          "totalPosts": 129
-        },
-        "fix": null
-      }
-    ],
-    "repairs_applied": 0,
-    "repairs": [
-      {
-        "issue_id": "posts_missing_url",
-        "issue_level": "warning",
-        "issue_message": "발행 URL 없는 글 54/129개 — 성과 추적 불가",
-        "fix_applied": null,
-        "timestamp": "2026-12-23T03:04:49.656131",
         "success": null,
         "detail": "수동 조치 필요 (자동 수리 불가)"
       }

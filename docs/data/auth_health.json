@@ -1,6 +1,6 @@
 {
-  "checked_at": "2027-01-02T02:14:12.516735+00:00",
-  "all_ok": false,
+  "checked_at": "2027-01-02T02:58:24.489890+00:00",
+  "all_ok": true,
   "checks": [
     {
       "name": "google_oauth",
@@ -10,7 +10,8 @@
     {
       "name": "ads_txt:HOGU What?",
       "ok": false,
-      "error": "요청 실패: HTTPSConnectionPool(host='www.hoguwhat.com', port=443): Max retries exceeded with url: /ads.txt (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1018)')))"
+      "transient": true,
+      "error": "HTTP 429 — 일시적 응답 제한으로 확인 못 함 (설정 문제 아님, 다음 실행에서 재확인)"
     },
     {
       "name": "ads_txt:HOGU 여행,스포츠,연예",

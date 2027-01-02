@@ -1,5 +1,57 @@
 [
   {
+    "timestamp": "2027-01-02T02:14:12.635645",
+    "health_score": 90,
+    "issues_found": 2,
+    "issues": [
+      {
+        "id": "posts_missing_url",
+        "level": "warning",
+        "message": "발행 URL 없는 글 65/145개 — 성과 추적 불가",
+        "context": {
+          "withoutUrl": 65,
+          "totalPosts": 145
+        },
+        "fix": null
+      },
+      {
+        "id": "stale_pending_posts",
+        "level": "low",
+        "message": "30일 이상 대기 중인 포스트 1개",
+        "context": {
+          "count": 1,
+          "titles": [
+            "해외여행 음원 요금 비교, 멜론·지니·유튜브뮤직"
+          ]
+        },
+        "fix": "expire_old_pending"
+      }
+    ],
+    "repairs_applied": 1,
+    "repairs": [
+      {
+        "issue_id": "posts_missing_url",
+        "issue_level": "warning",
+        "issue_message": "발행 URL 없는 글 65/145개 — 성과 추적 불가",
+        "fix_applied": null,
+        "timestamp": "2027-01-02T02:14:12.618441",
+        "success": null,
+        "detail": "수동 조치 필요 (자동 수리 불가)"
+      },
+      {
+        "issue_id": "stale_pending_posts",
+        "issue_level": "low",
+        "issue_message": "30일 이상 대기 중인 포스트 1개",
+        "fix_applied": "expire_old_pending",
+        "timestamp": "2027-01-02T02:14:12.618497",
+        "success": true,
+        "detail": "대기 포스트 1개 → expired 처리",
+        "expired": 1
+      }
+    ],
+    "dry_run": false
+  },
+  {
     "timestamp": "2027-01-01T23:06:43.864296",
     "health_score": 93,
     "issues_found": 1,
@@ -1805,58 +1857,6 @@
         "timestamp": "2026-12-23T03:04:49.656131",
         "success": null,
         "detail": "수동 조치 필요 (자동 수리 불가)"
-      }
-    ],
-    "dry_run": false
-  },
-  {
-    "timestamp": "2026-12-23T02:26:11.321351",
-    "health_score": 90,
-    "issues_found": 2,
-    "issues": [
-      {
-        "id": "posts_missing_url",
-        "level": "warning",
-        "message": "발행 URL 없는 글 54/129개 — 성과 추적 불가",
-        "context": {
-          "withoutUrl": 54,
-          "totalPosts": 129
-        },
-        "fix": null
-      },
-      {
-        "id": "stale_pending_posts",
-        "level": "low",
-        "message": "30일 이상 대기 중인 포스트 1개",
-        "context": {
-          "count": 1,
-          "titles": [
-            "2026 수능 이후 할 일 리스트, 금융·돈 관리 관점"
-          ]
-        },
-        "fix": "expire_old_pending"
-      }
-    ],
-    "repairs_applied": 1,
-    "repairs": [
-      {
-        "issue_id": "posts_missing_url",
-        "issue_level": "warning",
-        "issue_message": "발행 URL 없는 글 54/129개 — 성과 추적 불가",
-        "fix_applied": null,
-        "timestamp": "2026-12-23T02:26:11.306637",
-        "success": null,
-        "detail": "수동 조치 필요 (자동 수리 불가)"
-      },
-      {
-        "issue_id": "stale_pending_posts",
-        "issue_level": "low",
-        "issue_message": "30일 이상 대기 중인 포스트 1개",
-        "fix_applied": "expire_old_pending",
-        "timestamp": "2026-12-23T02:26:11.306693",
-        "success": true,
-        "detail": "대기 포스트 1개 → expired 처리",
-        "expired": 1
       }
     ],
     "dry_run": false

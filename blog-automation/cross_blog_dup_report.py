@@ -45,7 +45,9 @@ REGISTRY = os.path.join(HERE, "logs", "post_registry.json")
 LIVE = os.path.join(post_sources.DOCS_DATA, "live_posts.json")
 
 #: blog1은 커스텀 도메인과 blogspot 주소가 같은 글입니다.
-_ALIASES = {"://hoguwhat1.blogspot.com": "://www.hoguwhat.com"}
+#: 2027-01-02: 지금 주소는 blog.hoguwhat.com (12/28 도메인 변경). 옛 주소 둘을 모두 맞춥니다.
+_ALIASES = {"://hoguwhat1.blogspot.com": "://blog.hoguwhat.com",
+            "://www.hoguwhat.com": "://blog.hoguwhat.com"}
 
 
 def norm_url(u: str) -> str:

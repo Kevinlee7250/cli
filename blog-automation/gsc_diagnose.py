@@ -85,6 +85,9 @@ def list_properties(token: str) -> tuple[list[dict], str]:
             for s in r.json().get("siteEntry", [])], ""
 
 
+from site_hosts import registrable_domain
+
+
 def match_property(site_url: str, properties: list[dict]) -> str:
     """블로그 URL에 대응하는 GSC 속성을 찾습니다. 없으면 빈 문자열."""
     if not site_url:
@@ -94,7 +97,9 @@ def match_property(site_url: str, properties: list[dict]) -> str:
     known = {p["property"] for p in properties}
     for candidate in (site_url, site_url.rstrip("/") + "/",
                       f"https://{host}/", f"https://www.{bare}/",
-                      f"https://{bare}/", f"sc-domain:{bare}"):
+                      f"https://{bare}/", f"sc-domain:{bare}",
+                      # blog.hoguwhat.com 같은 하위 도메인은 sc-domain:hoguwhat.com 이 맞습니다
+                      f"sc-domain:{registrable_domain(host)}"):
         if candidate in known:
             return candidate
     return ""

@@ -70,7 +70,8 @@ def test_normalize_url_absorbs_www_scheme_slash():
     from blog_analytics import _normalize_url
     a = _normalize_url("https://www.hoguwhat.com/2026/08/a.html")
     b = _normalize_url("http://hoguwhat.com/2026/08/a.html/")
-    assert a == b == "hoguwhat.com/2026/08/a.html"
+    # 2027-01-02: 옛 주소는 지금 주소(blog.hoguwhat.com)로 맞춥니다 (site_hosts)
+    assert a == b == "blog.hoguwhat.com/2026/08/a.html"
 
 
 def test_normalize_url_handles_empty():

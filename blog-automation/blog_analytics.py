@@ -191,10 +191,10 @@ def fetch_gsc_page_data(
     # 커스텀 도메인이 "도메인 속성"(sc-domain:)으로 등록된 경우 URL-프리픽스 형식은
     # 403을 반환함 — netloc만 뽑아 sc-domain: 형식으로 한 번 더 시도.
     if resp is not None and resp.status_code == 403:
-        from urllib.parse import urlparse
-        netloc = urlparse(site_url).netloc.removeprefix("www.")
-        if netloc:
-            domain_property = f"sc-domain:{netloc}"
+        # 등록 도메인 기준 (blog.hoguwhat.com → sc-domain:hoguwhat.com). site_hosts 참고.
+        from site_hosts import domain_property_for
+        domain_property = domain_property_for(site_url)
+        if domain_property.startswith("sc-domain:"):
             logger.info(f"GSC URL-프리픽스 속성 403 — 도메인 속성으로 재시도: {domain_property}")
             retry_resp = _query(domain_property)
             if retry_resp is not None and retry_resp.status_code == 200:
@@ -243,7 +243,9 @@ def _normalize_url(url: str) -> str:
         p = urlparse(url.strip())
     except Exception:
         return url.strip().lower()
-    netloc = (p.netloc or "").lower().removeprefix("www.")
+    # 옛 주소(www.hoguwhat.com·hoguwhat1.blogspot.com)는 지금 주소로 맞춥니다 (2027-01-02)
+    from site_hosts import canonical_host
+    netloc = canonical_host(p.netloc or "").removeprefix("www.")
     path = (p.path or "").rstrip("/")
     return f"{netloc}{path}" if netloc else path
 

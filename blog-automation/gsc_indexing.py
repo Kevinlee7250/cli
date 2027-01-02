@@ -37,6 +37,9 @@ INSPECT_API = "https://searchconsole.googleapis.com/v1/urlInspection/index:inspe
 _DOCS_DATA = os.path.join(os.path.dirname(__file__), "..", "docs", "data")
 
 
+from site_hosts import canonical_url, domain_property_for
+
+
 def _access_token() -> str | None:
     from config import BLOGGER_CLIENT_ID, BLOGGER_CLIENT_SECRET, BLOGGER_REFRESH_TOKEN
     try:
@@ -57,6 +60,9 @@ def _access_token() -> str | None:
 def _site_url_for(cfg: dict) -> str:
     """블로그 설정에서 GSC 사이트 URL을 결정합니다."""
     site = (cfg.get("gsc_site_url") or cfg.get("url") or "").strip()
+    # 설정(BLOGS_CONFIG Secret 포함)에 옛 주소가 남아 있어도 지금 주소로 씁니다.
+    # 2026-12-28 blog1 도메인 변경 뒤 www 주소로 사이트맵·검사를 하던 문제 (site_hosts 참고)
+    site = canonical_url(site)
     if site and not site.endswith("/"):
         site += "/"
     return site
@@ -69,9 +75,10 @@ def _domain_property_for(site_url: str) -> str:
     (예: hoguwhat.com), URL-프리픽스 형식(https://www.hoguwhat.com/)으로
     호출하면 403이 남 — 이 경우 sc-domain: 형식으로 재시도해야 함.
     """
-    from urllib.parse import urlparse
-    netloc = urlparse(site_url).netloc.removeprefix("www.")
-    return f"sc-domain:{netloc}" if netloc else site_url
+    # 2027-01-02: 'www.'만 떼던 규칙은 blog.hoguwhat.com 을
+    # sc-domain:blog.hoguwhat.com 으로 만들어 실제 속성(sc-domain:hoguwhat.com)을
+    # 못 찾았습니다. 등록 도메인 기준으로 만듭니다.
+    return domain_property_for(site_url)
 
 
 def _is_scope_error(text: str) -> bool:
@@ -152,6 +159,28 @@ def submit_sitemaps(blogs: list[dict], token: str | None = None) -> dict:
     return {"submitted": submitted, "failed": failed, "scopeDenied": scope_denied}
 
 
+LIVE_POSTS_PATH = os.path.join(os.path.dirname(__file__), "..", "docs", "data", "live_posts.json")
+
+
+def _load_live_urls() -> set[str]:
+    """지금 '발행 상태'인 글 주소 (sync_live_posts.py가 만듭니다). 못 읽으면 빈 집합."""
+    try:
+        with open(os.path.normpath(LIVE_POSTS_PATH), encoding="utf-8") as f:
+            data = json.load(f)
+    except (OSError, ValueError):
+        return set()
+    urls = (data or {}).get("urls") if isinstance(data, dict) else None
+    if not isinstance(urls, list):
+        return set()
+    out = set()
+    for u in urls:
+        if isinstance(u, dict):
+            u = u.get("url")
+        if isinstance(u, str) and u.strip():
+            out.add(canonical_url(u.strip()).rstrip("/"))
+    return out
+
+
 def _recent_published(blogs: list[dict], limit: int) -> list[dict]:
     """레지스트리에서 최근 발행 글을 (블로그 설정과 함께) 반환합니다."""
     reg_path = os.path.join(os.path.dirname(__file__), "logs", "post_registry.json")
@@ -160,24 +189,36 @@ def _recent_published(blogs: list[dict], limit: int) -> list[dict]:
     except Exception:
         return []
     by_id = {b.get("id"): b for b in blogs}
+    live = _load_live_urls()
     items = []
+    skipped_not_live = 0
     for p in registry:
         if p.get("status") != "published" or not p.get("blogUrl"):
+            continue
+        # 기록에는 글을 올린 당시 주소가 남아 있습니다. 도메인을 바꾼 뒤에는
+        # 옛 주소가 열리지 않으므로 지금 주소로 물어야 합니다 (2027-01-02).
+        url = canonical_url(p["blogUrl"])
+        # 비공개·삭제된 글(404)은 색인될 수 없으니 검사 몫에서 뺍니다.
+        # 발행 상태 목록(live_posts.json)이 없거나 비어 있으면 거르지 않습니다.
+        if live and url.rstrip("/") not in live:
+            skipped_not_live += 1
             continue
         cfg = by_id.get(p.get("blogId")) or {}
         site = _site_url_for(cfg)
         if not site:
             # 블로그 매칭 실패 시 URL 도메인으로 추정
             from urllib.parse import urlparse
-            u = urlparse(p["blogUrl"])
+            u = urlparse(url)
             site = f"{u.scheme}://{u.netloc}/"
         items.append({
             "title": p.get("title", "")[:60],
-            "url": p["blogUrl"],
+            "url": url,
             "site": site,
             "blog": cfg.get("name") or p.get("blogId", "?"),
             "published_at": p.get("publishedAt") or p.get("createdAt", ""),
         })
+    if skipped_not_live:
+        logger.info(f"비공개·삭제된 글 {skipped_not_live}건은 색인 검사에서 뺐습니다")
     items.sort(key=lambda x: x.get("published_at") or "", reverse=True)
     pinned, rest = _split_watchlist(items)
     return pinned + _allocate_by_blog(rest, limit - len(pinned))
@@ -272,10 +313,11 @@ def _split_watchlist(items: list[dict]) -> tuple[list[dict], list[dict]]:
     알아보려고 직접 쓴 글이 이렇게 묻혔습니다. 목록에 적은 주소는 몫과
     무관하게 항상 검사합니다.
     """
-    watch = {u.rstrip("/") for u in load_watchlist()}
+    watch = {canonical_url(u).rstrip("/") for u in load_watchlist()}
     if not watch:
         return [], items
-    pinned = [it for it in items if (it.get("url") or "").rstrip("/") in watch]
+    pinned = [it for it in items
+              if canonical_url(it.get("url") or "").rstrip("/") in watch]
     pinned_ids = {id(it) for it in pinned}
     rest = [it for it in items if id(it) not in pinned_ids]
     return pinned, rest
@@ -378,13 +420,33 @@ def save_sitemap_status(result: dict, blogs: list[dict]) -> None:
     (2026-08-22 확인. 같은 패턴으로 발행 중단·검증 실패를 며칠씩 놓쳤습니다).
     """
     from datetime import datetime, timezone
-    payload = {
-        "checkedAt": datetime.now(timezone.utc).isoformat(),
-        "blogs": [b.get("name") or b.get("id", "") for b in blogs],
-        **result,
-        "ok": result.get("failed", 0) == 0 and result.get("submitted", 0) > 0,
-    }
+    now = datetime.now(timezone.utc).isoformat()
+    names = [b.get("name") or b.get("id", "") for b in blogs]
+    ok = result.get("failed", 0) == 0 and result.get("submitted", 0) > 0
     path = os.path.normpath(SITEMAP_STATUS_PATH)
+    # 블로그마다 따로 제출하면(blog-run.yml의 --blog blogN) 마지막 블로그 결과만
+    # 남아, 파일만 보면 blog1·blog2는 제출 기록이 없는 것처럼 보였습니다
+    # (2027-01-01 파일: '금융NEWS' 1곳뿐). 블로그별 마지막 결과를 쌓아 둡니다.
+    by_blog: dict = {}
+    try:
+        with open(path, encoding="utf-8") as f:
+            prev = json.load(f)
+        if isinstance(prev, dict) and isinstance(prev.get("byBlog"), dict):
+            by_blog = dict(prev["byBlog"])
+    except (OSError, ValueError):
+        pass
+    for n in names:
+        if n:
+            by_blog[n] = {"checkedAt": now, "ok": ok,
+                          "submitted": result.get("submitted", 0),
+                          "failed": result.get("failed", 0)}
+    payload = {
+        "checkedAt": now,
+        "blogs": names,
+        **result,
+        "ok": ok,
+        "byBlog": by_blog,
+    }
     try:
         os.makedirs(os.path.dirname(path), exist_ok=True)
         with open(path, "w", encoding="utf-8") as f:

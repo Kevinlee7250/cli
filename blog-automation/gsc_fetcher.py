@@ -81,9 +81,9 @@ def _domain_property_for(site_url: str) -> str:
 
     gsc_indexing._domain_property_for와 같은 규칙입니다.
     """
-    from urllib.parse import urlparse
-    netloc = urlparse(site_url).netloc.removeprefix("www.")
-    return f"sc-domain:{netloc}" if netloc else site_url
+    # 등록 도메인 기준 (blog.hoguwhat.com → sc-domain:hoguwhat.com). site_hosts 참고.
+    from site_hosts import domain_property_for
+    return domain_property_for(site_url)
 
 
 def fetch_search_analytics(site_url: str, days: int = 30, row_limit: int = 100) -> dict | None:
